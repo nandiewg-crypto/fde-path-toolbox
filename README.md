@@ -1,84 +1,148 @@
 # FDE Path & Toolbox
 
-**A field guide and a skill toolbox for Forward Deployed Engineers who take one AI agent from idea to production inside an enterprise.**
+**A field guide and a toolbox for Forward Deployed Engineers (FDEs) who take one AI agent from idea to production inside an enterprise.**
 
-The path follows the 5 phases and 13 steps that Anthropic's forward deployed engineering team published in *How Anthropic's engineers turn ideas into AI agents* (Dec 2026). Each step comes with:
+The path follows the **5 phases and 13 steps** of Anthropic's forward deployed engineering playbook, *[How Anthropic's engineers turn ideas into AI agents](https://claude.com/resources/articles/how-anthropics-engineers-turn-ideas-into-ai-agents)* (Abby Sticha, Dec 2026). For every step you get:
 
-1. **A step guide** (`path/`): why the step exists, what the FDE does, how to run it with the client's business, IT, risk and security teams, what you hand over, the exit gate, and the traps.
-2. **Tools** chosen per step: skills (`skills/`), Claude Code subagents pinned to a model (`agents/`), or plain checklists (`checklists/`). Skills are portable [Agent Skills](https://agentskills.io) packages (`SKILL.md` + scripts + templates + references), each with its **harness**: the connectors it reads from, the knowledge it retrieves (RAG management) and the instructions it follows. One source of truth, installable in **Claude** (Claude Code, Claude apps), **OpenAI** (Codex, ChatGPT) and **Google** (Gemini CLI).
+- **A step guide** (`path/`): why the step exists, its goals, what the FDE does, how to run it with the client's business, IT, risk and security teams, deliverables, exit gate and **pitfalls**.
+- **Tools** chosen for that step: portable **skills** ([Agent Skills](https://agentskills.io) format), Claude Code **subagents** pinned to a model, or plain **checklists**. Each skill declares its **harness**: the connectors it reads from, the knowledge it retrieves (RAG management) and the instructions it follows.
 
-```
-Phase 1 PRIORITIZE ─────────► 01 Prioritize the use case ............ fde-agent-shaping · readiness checklist · fde-roadmap
-Phase 2 DISCOVER & DESIGN ──► 02 Discover the use case .............. (draft)
-                              03 Design the agent architecture ...... (draft)
-                              04 Design the agent platform .......... (draft)
-                              05 Design the acceptance criteria ..... (draft)
-Phase 3 BUILD, EVALUATE,    ► 06 Build the agent prototype .......... (draft)
-        PROVE IN PROD         07 Create the evals ................... (draft)
-                              08 Hillclimb on the evals ............. (draft)
-                              09 Set up the prod environment ........ (draft)
-                              10 Run in production shadow mode ...... (draft)
-Phase 4 GO LIVE ────────────► 11 Finalize go-live sign-off .......... (draft)
-Phase 5 SUSTAIN ────────────► 12 Plan the rollout ................... (draft)
-                              13 Maintain the agent ................. (draft)
-                 ▲                                                      │
-                 └──── feedback loop: integration findings reopen discovery ┘
-```
+One source of truth, installable in **Claude** (Claude Code, Claude apps), **OpenAI** (Codex, ChatGPT) and **Google** (Gemini CLI).
 
-## Start here
+> **Status: v0.1.0.** Step 01 is built and tested. Steps 02–13 have draft guides; their tools are being designed step by step (see [Build method](#build-method)).
 
-| You are… | Read |
-|---|---|
-| New to the FDE role | [`docs/fde-role.md`](docs/fde-role.md): competencies, posture, the discovery ↔ integration loop |
-| Starting an engagement | [`path/README.md`](path/README.md), then step 01 |
-| Installing the skills | [`docs/installation.md`](docs/installation.md) |
-| Wiring connectors and knowledge | [`docs/harness.md`](docs/harness.md) |
-| Checking where the method comes from | [`docs/sources.md`](docs/sources.md) |
+---
 
-## Quick install
+## The path
+
+| Phase | Step | Tools | Status |
+|---|---|---|---|
+| **1 · Prioritize** | [01 Prioritize the use case](path/01-prioritize-use-case.md) | `fde-agent-shaping` · readiness checklist · `fde-roadmap` | ✅ Built |
+| **2 · Discover & design** | [02 Discover the use case](path/02-discover-use-case.md) | to be chosen | 📝 Draft |
+| | [03 Design the agent architecture](path/03-design-agent-architecture.md) | to be chosen | 📝 Draft |
+| | [04 Design the agent platform](path/04-design-agent-platform.md) | to be chosen | 📝 Draft |
+| | [05 Design the acceptance criteria](path/05-design-acceptance-criteria.md) | to be chosen | 📝 Draft |
+| **3 · Build, evaluate & prove in production** | [06 Build the agent prototype](path/06-build-prototype.md) | to be chosen | 📝 Draft |
+| | [07 Create the evals](path/07-create-evals.md) | to be chosen | 📝 Draft |
+| | [08 Hillclimb on the evals](path/08-hillclimb.md) | to be chosen | 📝 Draft |
+| | [09 Set up the prod environment](path/09-prod-environment.md) | to be chosen | 📝 Draft |
+| | [10 Run in production shadow mode](path/10-shadow-mode.md) | to be chosen | 📝 Draft |
+| **4 · Go live** | [11 Finalize go-live sign-off](path/11-go-live-signoff.md) | to be chosen | 📝 Draft |
+| **5 · Sustain** | [12 Plan the rollout](path/12-plan-rollout.md) | to be chosen | 📝 Draft |
+| | [13 Maintain the agent](path/13-maintain-agent.md) | to be chosen | 📝 Draft |
+
+The path is not strictly linear: integration findings regularly send you back to discovery. Budget for that loop (see [`docs/fde-role.md`](docs/fde-role.md)).
+
+---
+
+## Step 01 at a glance
+
+**Goal:** at least one use case routed **Build**, with a **named business DRI** and **access requests started**.
+
+Two checkpoints, four outcomes:
+
+| | Ready to build | Not ready |
+|---|---|---|
+| **Agent-shaped** | **Build**: dedicated team, go to phase 2 | **Delay**: close the listed gaps first |
+| **Not agent-shaped** | **Redirect**: another tool or solution (quick win) | **Backlog**: wait for models or the organization to evolve |
+
+| Tool | Type | Model | What it does |
+|---|---|---|---|
+| [`fde-agent-shaping`](skills/fde-agent-shaping/SKILL.md) | Skill + subagent | Claude Opus 5.5 | Challenges the FDE on every cheaper option (existing product, plain code, ML model, solver, single LLM call, fixed AI workflow) with its motivation; scores technical and business fit; recommends the simplest viable option; computes the route; produces a **3-slide exec summary** for the business owner (`.pptx`, plus Claude Slides on Claude) |
+| [`01-readiness-checklist.md`](checklists/01-readiness-checklist.md) | Checklist | — | Checkpoint 2 with the client: systems and environments, process knowledge, data access, people (DRI, sponsor, SMEs, connector engineer, agent owner and steward, human-in-the-loop), security and compliance, measurability; access-request tracker |
+| [`fde-roadmap`](skills/fde-roadmap/SKILL.md) | Skill + subagent | Claude Sonnet 5.5 | Interactive **Kanban** (Build · Delay · Redirect quick wins · Backlog) with a pop-up per use case: description, scores, reason for status |
+
+Try it on the fictional example:
 
 ```bash
-# Claude Code: the repo is a plugin marketplace
+pip install -r requirements.txt
+cd examples/claims-triage/engagement/00-intake
+python ../../../../skills/fde-agent-shaping/scripts/score_and_route.py use-cases.yaml --out triage-report.md
+python ../../../../skills/fde-agent-shaping/scripts/exec_summary.py use-cases.yaml UC-01 --lang fr
+python ../../../../skills/fde-roadmap/scripts/build_kanban.py triage.json --cases use-cases.yaml --out roadmap.html --lang fr
+```
+
+---
+
+## Install
+
+```bash
+# Claude Code: the repo is a plugin marketplace (skills + subagents)
 /plugin marketplace add <owner>/fde-path-toolbox
 /plugin install fde-toolbox@fde-path-toolbox
 
 # Gemini CLI: the repo is an extension
 gemini extensions install https://github.com/<owner>/fde-path-toolbox
 
-# Codex CLI / any Agent Skills client: copy the skills
-./install.sh --target codex      # → ~/.agents/skills
-./install.sh --target claude     # → ~/.claude/skills
+# Codex CLI, or any Agent Skills client
+./install.sh --target codex                # ~/.agents/skills
+./install.sh --target claude               # ~/.claude/skills + ~/.claude/agents
+./install.sh --target codex --project .    # repo-scoped install
 ```
 
-For Claude apps (claude.ai) and ChatGPT, upload the per-skill zips built by `python tools/build_adapters.py` (see `dist/`).
+Claude apps and ChatGPT: run `python tools/build_adapters.py` and upload `dist/<skill>.zip`. Details in [`docs/installation.md`](docs/installation.md).
+
+**About models.** A skill does not choose its model; the host does. On Claude Code, the subagents in `agents/` pin each skill to its recommended model. Elsewhere, the recommended model is listed in the skill metadata and in `AGENTS.md` / `GEMINI.md`.
+
+---
 
 ## Repository layout
 
 ```
-path/            13 step guides (step 01 built, 02-13 draft)
-skills/          skills in Agent Skills format
-agents/          Claude Code subagents that pin a skill to a model (Opus, Sonnet)
-checklists/      checklists used with the client
-  <skill>/SKILL.md            instructions + metadata (portable)
-  <skill>/references/         harness.md + domain references (loaded on demand)
-  <skill>/assets/             templates the skill fills in
-  <skill>/scripts/            deterministic helpers (Python 3.10+, stdlib + PyYAML)
-examples/        a fictional insurer (claims-triage) that runs every script end to end
-tools/           validate_skills.py, build_adapters.py
-.claude-plugin/  Claude Code plugin + marketplace manifests (generated)
-gemini-extension.json, GEMINI.md, AGENTS.md   Gemini and Codex entry points (generated)
+path/                 Step guides: README (method, timeline) + 01..13
+checklists/           Checklists used with the client
+skills/<skill>/
+  SKILL.md            Portable instructions + metadata
+  references/         harness.md (connectors, knowledge, model) + method references
+  assets/             Templates the skill fills in
+  scripts/            Deterministic helpers (Python 3.10+, PyYAML, python-pptx)
+agents/               Claude Code subagents pinning a skill to a model
+examples/             Fictional insurer running every script end to end
+docs/                 FDE role, harness, installation, sources
+tools/                validate_skills.py, build_adapters.py
+.claude-plugin/       Claude Code plugin + marketplace manifests  (generated)
+gemini-extension.json, GEMINI.md, AGENTS.md                      (generated)
 ```
 
-## Design principles
+Each engagement keeps its files in an `engagement/` folder (one subfolder per phase). Tools read the outputs of earlier steps from there; `use-cases.yaml` is the shared contract of step 01.
 
-- **Plain code first.** Step 01 routes work away from agents whenever rules, an ML model or a single API call would do.
-- **Evidence over opinion.** Acceptance criteria are locked before the build (05); every gate decision cites eval and shadow-mode evidence (07 → 11).
-- **Deterministic where possible.** Scripts compute scores, splits, smoke tests and decision records; the model drafts, the FDE and the client decide.
-- **Human-in-the-loop by default.** No skill writes to a client system. They draft, the FDE validates.
-- **Reusable platform.** MCP servers and runtime (04) are designed for the next agent, not only this one.
+---
+
+## Principles
+
+- **Plain code first.** An agent is the last resort, not the default.
+- **Computed, not argued.** Scores, routes and gates come from scripts; the model challenges, drafts and explains.
+- **Recommend, don't decide.** The FDE recommends; the business owner decides, and the decision is recorded.
+- **Sourced facts only.** Every client fact carries its source; missing information stays missing and becomes a question.
+- **Read-only on client systems.** Tools draft; the FDE posts.
+- **Pitfalls in every step.** Each guide names the traps before you meet them.
+
+---
+
+## Build method
+
+Each step is built in the same six moves:
+
+1. Name the phase and the step.
+2. Write the step text (always with pitfalls).
+3. The maintainer chooses the tools: skill, subagent, plugin or checklist.
+4. The maintainer states each tool's use, action and, when it matters, its model.
+5. Challenge: overlaps, data contracts between tools, portability, who decides.
+6. Build, test on the example, document.
 
 ## Contributing
 
-Run `python tools/validate_skills.py` before any PR. CI runs it on every push. Then run `python tools/build_adapters.py` to regenerate the manifests.
+```bash
+python tools/validate_skills.py   # Agent Skills spec + repo conventions (also run in CI)
+python tools/build_adapters.py    # regenerate Claude, Codex and Gemini entry points
+```
 
-License: Apache-2.0.
+`skills/` is the only source: never edit generated files by hand.
+
+## Sources
+
+Anthropic's FDE playbook (backbone), *FDE in the AI Ecosystem* (role and competencies), *FDE-Bench* (arXiv:2609.27571, deployment checks), Claude Hub's French summary, and Anthropic's Claude FDE learning path. Full list and mapping in [`docs/sources.md`](docs/sources.md).
+
+## License
+
+[Apache-2.0](LICENSE)
