@@ -1,0 +1,73 @@
+# One file per session or document: engagement/01-discovery/extractions/<session-id>.yaml
+# Every item needs `source`: "<session id> <timestamp or §>", e.g. "S01 12:40" or "SOP-v3 §4.2".
+# Use roles, never names (except the business DRI).
+session:
+  id: S01
+  date: "2026-12-15"
+  type: sme                # sme | engineer | observation | document
+  title: "Claims handlers deep dive"
+  participants: ["Senior claims handler", "Claims handler (6 months)", "Escalation lead"]
+  consent_to_record: true  # must be true for a recording; false → notes only
+  source_ref: "transcripts/S01.txt"
+
+workflow_steps:            # current state, in order
+  - id: W1
+    actor: "Claims handler"
+    input: "New claim notification + attachments"
+    action: "Checks the policy is active on the claim date"
+    output: "Coverage status"
+    system: "Policy admin"
+    source: "S01 03:10"
+
+decision_rules:            # explicit or stated rules
+  - rule: "Claims under 1,500 € with photos go to fast-track"
+    condition: "amount < 1500 and photos attached"
+    source: "S01 08:45"
+
+exceptions:                # cases that leave the normal path
+  - case: "Water damage reported more than 30 days after the event"
+    handling: "Escalated to adjuster with a late-declaration flag"
+    frequency: "about 1 in 20 water claims"
+    source: "S01 15:20"
+
+tacit_knowledge:           # "usually", "it depends", "you just know"
+  - statement: "Handlers check whether the same address claimed in the last 12 months"
+    why_it_matters: "Undocumented fraud signal"
+    source: "S01 21:05"
+
+pain_points:
+  - pain: "Re-keying claim data from PDF into the claims system"
+    metric: "≈6 min per claim"
+    source: "S01 25:30"
+
+systems:
+  - name: "Claims system"
+    used_for: "Claim record, routing"
+    access: "REST API (read), no write API"
+    owner: "IT claims platform team"
+    source: "S02 04:00"
+
+metrics:                   # baseline candidates
+  - name: "First-level triage time"
+    value: "18 min per claim"
+    period: "Nov 2026"
+    how_measured: "Handler estimate, to confirm with workflow logs"
+    source: "S01 26:10"
+
+divergences_from_sop:      # observed practice vs documented process
+  - topic: "Photo requirement"
+    sop_says: "Photos mandatory above 500 €"
+    practice: "Handlers accept without photos up to 1,500 € if the customer is long-standing"
+    source: "S01 09:30 vs SOP-v3 §2.1"
+
+contradictions:            # two people or sources disagree; never resolve, escalate
+  - topic: "Fast-track threshold"
+    version_a: {says: "1,500 €", source: "S01 08:45"}
+    version_b: {says: "1,000 €", source: "S03 05:10"}
+    owner: "Business DRI"  # who settles it
+    due: "2026-12-20"
+
+open_questions:
+  - question: "Is the fraud flag history available through the API?"
+    owner: "IT claims platform team"
+    due: "2026-12-19"

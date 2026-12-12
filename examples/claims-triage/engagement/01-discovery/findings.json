@@ -1,0 +1,210 @@
+{
+  "sessions": [
+    {
+      "id": "S01",
+      "date": "2026-12-15",
+      "type": "sme",
+      "title": "Claims handlers deep dive",
+      "participants": "Senior claims handler, Claims handler (6 months), Escalation lead"
+    },
+    {
+      "id": "S02",
+      "date": "2026-12-16",
+      "type": "engineer",
+      "title": "Claims and policy systems walkthrough",
+      "participants": "Claims platform engineer, Policy admin engineer"
+    }
+  ],
+  "findings": {
+    "workflow_steps": [
+      {
+        "id": "W1",
+        "actor": "Claims handler",
+        "input": "New claim in queue (form, photos or PDF quote)",
+        "action": "Opens the claim",
+        "output": "Claim to assess",
+        "system": "Claims system",
+        "source": "S01 01:10",
+        "session": "S01"
+      },
+      {
+        "id": "W2",
+        "actor": "Claims handler",
+        "input": "Claim",
+        "action": "Checks the policy was active on the event date",
+        "output": "Coverage status",
+        "system": "Policy admin",
+        "source": "S01 03:10",
+        "session": "S01"
+      },
+      {
+        "id": "W3",
+        "actor": "Claims handler",
+        "input": "Description and attachments",
+        "action": "Identifies the peril (water, fire, theft, storm)",
+        "output": "Peril type",
+        "system": "Claims system",
+        "source": "S01 05:40",
+        "session": "S01"
+      },
+      {
+        "id": "W4",
+        "actor": "Claims handler",
+        "input": "Amount, photos, peril",
+        "action": "Routes to fast-track or adjuster",
+        "output": "Routing decision",
+        "system": "Claims system",
+        "source": "S01 08:45",
+        "session": "S01"
+      }
+    ],
+    "decision_rules": [
+      {
+        "rule": "Under 1,500 € with photos → fast-track; otherwise adjuster",
+        "condition": "amount < 1500 and photos",
+        "source": "S01 08:45",
+        "session": "S01"
+      },
+      {
+        "rule": "Multi-peril claims always go to an adjuster",
+        "condition": "more than one peril",
+        "source": "S01 12:00",
+        "session": "S01"
+      }
+    ],
+    "exceptions": [
+      {
+        "case": "Water damage declared more than 30 days after the event",
+        "handling": "Adjuster with late-declaration flag",
+        "frequency": "about 1 in 20 water claims",
+        "source": "S01 15:20",
+        "session": "S01"
+      }
+    ],
+    "tacit_knowledge": [
+      {
+        "statement": "Handlers check whether the same address claimed in the last 12 months",
+        "why_it_matters": "Undocumented fraud signal",
+        "source": "S01 21:05",
+        "session": "S01"
+      }
+    ],
+    "pain_points": [
+      {
+        "pain": "Re-keying data from the PDF quote into the claims system",
+        "metric": "≈6 min per claim",
+        "source": "S01 25:30",
+        "session": "S01"
+      }
+    ],
+    "systems": [
+      {
+        "name": "Claims system",
+        "used_for": "Claim record, queue, routing",
+        "access": "REST API read; no write API (routing via UI)",
+        "owner": "IT claims platform team",
+        "source": "S02 04:00",
+        "session": "S02"
+      },
+      {
+        "name": "Policy admin",
+        "used_for": "Policy status and coverage",
+        "access": "SOAP API read",
+        "owner": "Policy admin team",
+        "source": "S02 11:30",
+        "session": "S02"
+      },
+      {
+        "name": "Document store",
+        "used_for": "Photos and PDF quotes",
+        "access": "S3-compatible, read with service account",
+        "owner": "IT claims platform team",
+        "source": "S02 16:20",
+        "session": "S02"
+      }
+    ],
+    "metrics": [
+      {
+        "name": "First-level triage time",
+        "value": "≈18 min per claim",
+        "period": "Nov 2026",
+        "how_measured": "estimate (handlers)",
+        "source": "S01 26:10",
+        "session": "S01"
+      },
+      {
+        "name": "Volume",
+        "value": "≈4,000 claims per month",
+        "period": "Nov 2026",
+        "how_measured": "estimate (handlers)",
+        "source": "S01 26:10",
+        "session": "S01"
+      },
+      {
+        "name": "Re-routing rate",
+        "value": "≈8%",
+        "period": "Nov 2026",
+        "how_measured": "estimate (escalation lead)",
+        "source": "S01 28:00",
+        "session": "S01"
+      },
+      {
+        "name": "Volume",
+        "value": "4,120 claims per month",
+        "period": "Nov 2026",
+        "how_measured": "claims system logs",
+        "source": "S02 07:45",
+        "session": "S02"
+      }
+    ],
+    "divergences_from_sop": [
+      {
+        "topic": "Photo requirement",
+        "sop_says": "Photos mandatory above 500 €",
+        "practice": "Accepted without photos up to 1,500 € for long-standing customers",
+        "source": "S01 09:30 vs SOP-v3 §2.1",
+        "session": "S01"
+      }
+    ],
+    "contradictions": [
+      {
+        "topic": "Fast-track threshold",
+        "version_a": {
+          "says": "1,500 €",
+          "source": "S01 08:45"
+        },
+        "version_b": {
+          "says": "1,000 € since the October policy update",
+          "source": "S02 09:10"
+        },
+        "owner": "Business DRI",
+        "due": "2026-12-19",
+        "session": "S02"
+      }
+    ],
+    "open_questions": [
+      {
+        "question": "Confirm volume, triage time and re-routing rate with claims system logs",
+        "owner": "Claims operations analyst",
+        "due": "2026-12-22",
+        "session": "S01"
+      },
+      {
+        "question": "Is the fraud flag history exposed by the claims API?",
+        "owner": "IT claims platform team",
+        "due": "2026-12-19",
+        "session": "S02"
+      },
+      {
+        "question": "Can routing be written back through an API, or only through the UI?",
+        "owner": "IT claims platform team",
+        "due": "2026-12-22",
+        "session": "S02"
+      }
+    ]
+  },
+  "cross_session_conflicts": [
+    "Metric 'volume' differs: ≈4,000 claims per month [S01 26:10]; 4,120 claims per month [S02 07:45]"
+  ],
+  "issues": []
+}

@@ -1,0 +1,13 @@
+[Fictional transcript, S01, 2026-12-15, claims handlers deep dive. Consent to record given by all participants.]
+[00:30] FDE: Can you show me the last claim you handled, step by step, on your screen?
+[01:10] Senior claims handler: Sure. A new claim lands in the claims system queue, with the customer's form and usually some photos or a PDF quote.
+[03:10] Senior claims handler: First I open the policy admin screen and check the policy was active on the date of the event.
+[05:40] Senior claims handler: Then I read the description and the attachments to understand what happened: water, fire, theft, storm.
+[08:45] Senior claims handler: If it's under 1,500 euros and there are photos, it goes to fast-track. Otherwise to an adjuster.
+[09:30] Senior claims handler: The SOP says photos are mandatory above 500, but honestly for long-standing customers we accept up to 1,500 without photos.
+[12:00] Claims handler (6 months): What I found hard at the start is multi-peril claims, like a storm that also caused water damage. Those always go to an adjuster.
+[15:20] Escalation lead: Water damage declared more than 30 days after the event goes to an adjuster with a late-declaration flag. It's about 1 in 20 water claims.
+[21:05] Senior claims handler: I always check if the same address already claimed in the last 12 months. It's not in the SOP, but that's how you spot fraud.
+[25:30] Claims handler (6 months): The worst part is re-keying data from the PDF quote into the claims system. Around 6 minutes per claim.
+[26:10] Senior claims handler: All in all, first-level triage takes us about 18 minutes per claim. We get roughly 4,000 claims a month.
+[28:00] Escalation lead: Around 8% of claims get re-routed after triage because the first routing was wrong.

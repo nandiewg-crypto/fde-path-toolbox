@@ -9,7 +9,7 @@ The path follows the **5 phases and 13 steps** of Anthropic's forward deployed e
 
 One source of truth, installable in **Claude** (Claude Code, Claude apps), **OpenAI** (Codex, ChatGPT) and **Google** (Gemini CLI).
 
-> **Status: v0.1.0.** Step 01 is built and tested. Steps 02–13 have draft guides; their tools are being designed step by step (see [Build method](#build-method)).
+> **Status: v0.2.0.** Steps 01 and 02 are built and tested. Steps 03–13 have draft guides; their tools are being designed step by step (see [Build method](#build-method)).
 
 ---
 
@@ -18,7 +18,7 @@ One source of truth, installable in **Claude** (Claude Code, Claude apps), **Ope
 | Phase | Step | Tools | Status |
 |---|---|---|---|
 | **1 · Prioritize** | [01 Prioritize the use case](path/01-prioritize-use-case.md) | `fde-agent-shaping` · readiness checklist · `fde-roadmap` | ✅ Built |
-| **2 · Discover & design** | [02 Discover the use case](path/02-discover-use-case.md) | to be chosen | 📝 Draft |
+| **2 · Discover & design** | [02 Discover the use case](path/02-discover-use-case.md) | `fde-ard-writer` · `fde-intent-note` | ✅ Built |
 | | [03 Design the agent architecture](path/03-design-agent-architecture.md) | to be chosen | 📝 Draft |
 | | [04 Design the agent platform](path/04-design-agent-platform.md) | to be chosen | 📝 Draft |
 | | [05 Design the acceptance criteria](path/05-design-acceptance-criteria.md) | to be chosen | 📝 Draft |
@@ -61,6 +61,17 @@ python ../../../../skills/fde-agent-shaping/scripts/score_and_route.py use-cases
 python ../../../../skills/fde-agent-shaping/scripts/exec_summary.py use-cases.yaml UC-01 --lang fr
 python ../../../../skills/fde-roadmap/scripts/build_kanban.py triage.json --cases use-cases.yaml --out roadmap.html --lang fr
 ```
+
+## Step 02 at a glance
+
+**Goal:** ARD started on day one and reviewed by the business DRI, baseline recorded, every open question owned and dated, then a one-page Deployment Intent Note for sponsors. The step guide includes **best practices for deep-dive sessions** with SMEs and engineers.
+
+| Tool | Type | Model | What it does |
+|---|---|---|---|
+| [`fde-ard-writer`](skills/fde-ard-writer/SKILL.md) | Skill + subagent | Claude Sonnet 5.5 | Extracts sourced findings from recorded sessions and SOPs (workflow, rules, exceptions, tacit knowledge, SOP divergences, systems, metrics, contradictions, open questions); consolidates them and flags cross-session conflicts; writes and maintains the 7-section **ARD** with its baseline; checks the exit gate |
+| [`fde-intent-note`](skills/fde-intent-note/SKILL.md) | Skill + subagent | Claude Sonnet 5.5 | Writes the one-page **Deployment Intent Note** from the DRI-reviewed ARD and the findings; checks one page, seven sections, a dated decision and that **every figure is traceable** |
+
+Both output Markdown, plus a Doc on Claude.
 
 ---
 

@@ -15,3 +15,9 @@ jobs:
           python ../../../../skills/fde-agent-shaping/scripts/score_and_route.py use-cases.yaml --out /tmp/report.md
           python ../../../../skills/fde-agent-shaping/scripts/exec_summary.py use-cases.yaml UC-01 --triage triage.json --out /tmp/x.pptx
           python ../../../../skills/fde-roadmap/scripts/build_kanban.py triage.json --cases use-cases.yaml --out /tmp/roadmap.html
+      - name: Run step 02 example end to end
+        working-directory: examples/claims-triage/engagement/01-discovery
+        run: |
+          python ../../../../skills/fde-ard-writer/scripts/consolidate.py extractions --out /tmp/findings.md --json /tmp/findings.json
+          python ../../../../skills/fde-ard-writer/scripts/ard_check.py ard.md
+          python ../../../../skills/fde-intent-note/scripts/note_check.py intent-note.md --ard ard.md --findings /tmp/findings.json

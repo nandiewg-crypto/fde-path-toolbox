@@ -1,0 +1,23 @@
+session:
+  id: S02
+  date: "2026-12-16"
+  type: engineer
+  title: "Claims and policy systems walkthrough"
+  participants: ["Claims platform engineer", "Policy admin engineer"]
+  consent_to_record: true
+  source_ref: "transcripts/S02.txt"
+systems:
+  - {name: "Claims system", used_for: "Claim record, queue, routing", access: "REST API read; no write API (routing via UI)", owner: "IT claims platform team", source: "S02 04:00"}
+  - {name: "Policy admin", used_for: "Policy status and coverage", access: "SOAP API read", owner: "Policy admin team", source: "S02 11:30"}
+  - {name: "Document store", used_for: "Photos and PDF quotes", access: "S3-compatible, read with service account", owner: "IT claims platform team", source: "S02 16:20"}
+metrics:
+  - {name: "Volume", value: "4,120 claims per month", period: "Nov 2026", how_measured: "claims system logs", source: "S02 07:45"}
+contradictions:
+  - topic: "Fast-track threshold"
+    version_a: {says: "1,500 €", source: "S01 08:45"}
+    version_b: {says: "1,000 € since the October policy update", source: "S02 09:10"}
+    owner: "Business DRI"
+    due: "2026-12-19"
+open_questions:
+  - {question: "Is the fraud flag history exposed by the claims API?", owner: "IT claims platform team", due: "2026-12-19"}
+  - {question: "Can routing be written back through an API, or only through the UI?", owner: "IT claims platform team", due: "2026-12-22"}

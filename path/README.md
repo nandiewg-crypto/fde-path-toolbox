@@ -13,7 +13,8 @@ Every step guide has the same shape: **Why** · **Goals** · **What the FDE does
 | Step | Status |
 |---|---|
 | 01 | ✅ built: fde-agent-shaping, readiness checklist, fde-roadmap |
-| 02–13 | 📝 draft text, tools to be chosen |
+| 02 | ✅ built: fde-ard-writer, fde-intent-note |
+| 03–13 | 📝 draft text, tools to be chosen |
 
 | Phase | Step | Exit gate | Tools |
 |---|---|---|---|
@@ -46,7 +47,7 @@ Anthropic's FDEs observe that a prototype takes days while production takes much
 |---|---|
 | Model (LLM) choice | Step 03, re-validated in 08 and on every model upgrade in 13 |
 | Agentic workflow vs single call vs plain code | Step 01 (should it be an agent?), step 03 (which pattern) |
-| Deployment intent note (for sponsors) | Step 02: one-page summary generated from the ARD |
+| Deployment intent note (for sponsors) | Step 02: `fde-intent-note`, written after the DRI review of the ARD |
 | Evaluation and observability metrics | Steps 05 (targets), 07–08 (offline), 10 (shadow), 13 (production) |
 | Security and governance | Steps 02 (ARD §6), 04, 05 (entitlements), 09, 11 |
 | Change management | Steps 02 (who is affected), 12 (training, overrides as expected) |
