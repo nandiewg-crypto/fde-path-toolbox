@@ -19,7 +19,7 @@ Every step guide has the same shape: **Why** · **Goals** · **What the FDE does
 | Phase | Step | Exit gate | Tools |
 |---|---|---|---|
 | 1. Prioritize | [01 Prioritize the use case](01-prioritize-use-case.md) | Routing decision: Build / Delay / Redirect / Backlog | `fde-agent-shaping`, checklist, `fde-roadmap` |
-| 2. Discover & design | [02 Discover the use case](02-discover-use-case.md) | ARD v1 reviewed by business DRI, baseline metrics recorded | _to be chosen_ |
+| 2. Discover & design | [02 Discover the use case](02-discover-use-case.md) | ARD v1 reviewed by business DRI, baseline recorded, questions owned | `fde-ard-writer`, `fde-intent-note` |
 | | [03 Design the agent architecture](03-design-agent-architecture.md) | SMEs validate target state against current state | _to be chosen_ |
 | | [04 Design the agent platform](04-design-agent-platform.md) | Platform design approved by IT and security | _to be chosen_ |
 | | [05 Design the acceptance criteria](05-design-acceptance-criteria.md) | Criteria signed and locked | _to be chosen_ |
