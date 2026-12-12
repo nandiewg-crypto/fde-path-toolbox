@@ -8,6 +8,8 @@ The path is a structured reading of three sources. Step guides paraphrase them; 
 | S2 | Muhammad Faisal Laiq, *Forward Deployed Engineer (FDE) in the AI Ecosystem* (preprint) | FDE definition, technical and client-facing competency framework, the Discovery → Prototype → Integration → Handoff lifecycle with its feedback loop, the handoff failure mode |
 | S3 | W. Ding, J. Zhan, Y. Li, Q. Guo, *FDE-Bench: Evaluating LLM Agents for Deployment Environment Configuration*, arXiv:2609.27571, Sep 2026 | Four gated, programmatic check layers (build → readiness → behavior → conformance) reused in step 09; rejecting eval tasks that a do-nothing or stub submission passes, reused in step 07; evidence that an engineer directing an agent beats the agent alone |
 | S4 | Anthropic, *Building effective agents* (2024) | Workflow vs agent patterns referenced in step 03 |
+| S6 | Claude Hub, *Des idées aux agents IA : la méthode Anthropic*, https://www.claudehub.fr/veille/des-idees-aux-agents-ia-methode-anthropic/ | French terminology; reading of Redirect / Backlog and the quadrant labels of the technical × commercial grid |
+| S7 | Anthropic Partners, *Claude FDE learning path* (Skilljar), https://anthropic-partners.skilljar.com/path/claude-fde | Training path for FDEs (platform, Claude Code, MCP, Agent Skills, Delivery Methodology, enterprise adoption); recommended onboarding |
 | S5 | Agent Skills specification, https://agentskills.io/specification | Skill packaging format used for every skill |
 
 ## Mapping

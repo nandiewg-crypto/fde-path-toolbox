@@ -17,6 +17,12 @@ COMM = ["business_value", "volume", "error_tolerance", "compensating_controls", 
 READY = ["systems", "process_knowledge", "data_access", "people", "security", "measurability"]
 REDIRECT_OPTIONS = ["existing_product", "plain_code", "ml_model", "solver"]
 ROUTES = ["Build", "Delay", "Redirect", "Backlog"]
+QUADRANTS = {  # (strong technical, strong commercial)
+    (True, True): "Top priority",
+    (False, True): "Prove it technically (over-engineering risk)",
+    (True, False): "Prove it economically (with human controls)",
+    (False, False): "Deprioritize",
+}
 FITS = {"yes", "partial", "no", "unknown"}
 
 
@@ -56,28 +62,34 @@ def route(uc):
         if fit not in FITS:
             raise ValueError(f"{uid}: options.{name}.fit={fit!r} must be one of {sorted(FITS)}")
     reasons, blockers = [], []
-    redirect_to = [k for k in REDIRECT_OPTIONS if (options.get(k) or {}).get("fit") == "yes"]
+    cheaper = [k for k in REDIRECT_OPTIONS if (options.get(k) or {}).get("fit") == "yes"]
 
-    if redirect_to:
-        auto = "Redirect"
-        reasons.append("Cheaper option fits: " + ", ".join(redirect_to) + " (quick win).")
-    elif t_mean < 1.5 or t["definability"] == 0 or t["verifiable_output"] == 0:
-        auto = "Redirect"
-        reasons.append(f"Not agent-shaped: technical fit {t_mean:.1f}/3, definability "
-                       f"{t['definability']:.0f}, verifiable output {t['verifiable_output']:.0f}.")
-    elif c_mean < 1.5:
-        auto = "Backlog"
-        reasons.append(f"Business fit too low for now ({c_mean:.1f}/3).")
-    else:
-        if c["error_tolerance"] == 0 and c["compensating_controls"] == 0:
-            blockers.append("Zero error tolerance and no compensating control: design a control first.")
-        for k in READY:
-            if r[k] <= 1:
-                note = (uc.get("blockers") or {}).get(k, "no unblock plan written")
-                blockers.append(f"{k.replace('_', ' ')} {r[k]:.0f}/3: {note}")
-        auto = "Delay" if blockers else "Build"
-        reasons.append("Agent-shaped and valuable" + (", but blocked." if blockers else ", ready to build."))
+    # Checkpoint 1: agent-shaped = technical shape AND commercial shape, and no cheaper option fits
+    tech_ok = t_mean >= 1.5 and t["definability"] > 0 and t["verifiable_output"] > 0
+    comm_ok = c_mean >= 1.5
+    shaped = tech_ok and comm_ok and not cheaper
+    if cheaper:
+        reasons.append("Not an agent: a cheaper option fits (" + ", ".join(cheaper) + ").")
+    if not tech_ok:
+        reasons.append(f"Weak technical shape ({t_mean:.1f}/3; definability {t['definability']:.0f}, "
+                       f"verifiable output {t['verifiable_output']:.0f}).")
+    if not comm_ok:
+        reasons.append(f"Weak commercial shape ({c_mean:.1f}/3).")
+    if shaped:
+        reasons.append("Agent-shaped: strong technical and commercial shape.")
 
+    # Checkpoint 2: ready to build = no readiness block at 1/3 or below
+    for k in READY:
+        if r[k] <= 1:
+            note = (uc.get("blockers") or {}).get(k, "no unblock plan written")
+            blockers.append(f"{k.replace('_', ' ')} {r[k]:.0f}/3: {note}")
+    ready = not blockers
+    reasons.append("Ready to build." if ready else "Not ready: gaps to close first.")
+
+    # Four outcomes (Anthropic FDE playbook, step 01)
+    auto = {(True, True): "Build", (True, False): "Delay",
+            (False, True): "Redirect", (False, False): "Backlog"}[(shaped, ready)]
+    quadrant = QUADRANTS[(t_mean >= 1.5, c_mean >= 1.5)]
     final = auto
     ov = uc.get("override")
     if ov:
@@ -98,7 +110,7 @@ def route(uc):
     return {
         "id": uid, "name": uc.get("name", ""), "owner": uc.get("owner", ""),
         "business_dri": uc.get("business_dri"), "description": uc.get("description", ""),
-        "route": final, "auto_route": auto,
+        "route": final, "auto_route": auto, "agent_shaped": shaped, "ready": ready, "quadrant": quadrant,
         "priority": round(0.5 * c_mean + 0.2 * t_mean + 0.3 * r_mean, 2),
         "technical": round(t_mean, 2), "business": round(c_mean, 2), "readiness": round(r_mean, 2),
         "technical_detail": t, "business_detail": c, "readiness_detail": r,
@@ -120,6 +132,7 @@ def report(res):
     L += ["", "## Rationale"]
     for x in res:
         L.append(f"### {x['id']} {x['name']}: {x['route']}")
+        L.append(f"- Quadrant (technical × commercial): {x['quadrant']}")
         L += [f"- {r}" for r in x["reasons"]] + [f"- Blocker: {b}" for b in x["blockers"]]
         if x["recommendation"].get("option"):
             L.append(f"- Recommended option: **{x['recommendation']['option']}**. {x['recommendation'].get('rationale', '')}")

@@ -88,7 +88,7 @@ function open(x){const dl=document.getElementById('dlg');document.getElementById
 document.getElementById('dtitle').textContent=`${x.name}`;document.getElementById('dsub').textContent=`${x.id} · ${L[x.route]} · ${L.owner}: ${x.owner||L.tbd}`;
 const b=document.getElementById('dbody');b.replaceChildren(el('p',null,x.description||''));
 const s=el('div','scores');for(const [k,v] of [[L.priority,x.priority],[L.tech,x.technical],[L.bus,x.business],[L.ready,x.readiness]]){
-const c=el('div','score');c.append(el('b',null,v==null?'?':v),el('span',null,k));s.append(c)}b.append(s);
+const c=el('div','score');c.append(el('b',null,v==null?'?':v),el('span',null,k));s.append(c)}b.append(s);if(x.quadrant)b.append(el('p','meta',x.quadrant));
 b.append(sec(L.reason,x.reason.length>1?list(x.reason):el('p',null,x.reason[0]||'')));
 if(x.blockers.length)b.append(sec(L.blockers,list(x.blockers)));
 if(x.rec)b.append(sec(L.rec,el('p',null,x.rec+(x.recRationale?' — '+x.recRationale:''))));
@@ -132,7 +132,7 @@ def main():
         reason = [reasons_override[x["id"]]] if x["id"] in reasons_override else (x.get("reasons") or [])
         cases.append({
             "id": x["id"], "name": x["name"], "owner": x.get("owner") or "", "description": x.get("description") or "",
-            "route": x["route"], "priority": x.get("priority"), "technical": x.get("technical"),
+            "route": x["route"], "quadrant": x.get("quadrant", ""), "priority": x.get("priority"), "technical": x.get("technical"),
             "business": x.get("business"), "readiness": x.get("readiness"), "reason": reason,
             "blockers": x.get("blockers") or [], "dri": x.get("business_dri"),
             "rec": OPTION_LABELS.get(rec.get("option"), rec.get("option")), "recRationale": rec.get("rationale") or "",

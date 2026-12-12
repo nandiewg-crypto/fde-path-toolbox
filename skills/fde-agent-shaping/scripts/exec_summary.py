@@ -74,7 +74,7 @@ def build_content(uc, tri, lang):
                    "sources": f.get("sources") or []},
         "slide3": {"title": t["s3"], "technical": tri.get("technical_detail") or {}, "business": tri.get("business_detail") or {},
                    "technical_mean": tri.get("technical"), "business_mean": tri.get("business"), "readiness_mean": tri.get("readiness"),
-                   "status": tri.get("route", "?"), "reasons": tri.get("reasons", []), "missing": tri.get("missing", []),
+                   "status": tri.get("route", "?"), "quadrant": tri.get("quadrant", ""), "reasons": tri.get("reasons", []), "missing": tri.get("missing", []),
                    "recommended": OPTION_LABELS.get(rec, rec) if rec else t["tbd"],
                    "rationale": (uc.get("recommendation") or {}).get("rationale", ""),
                    "decision_by": uc.get("owner") or t["tbd"]},
@@ -170,7 +170,8 @@ def render_pptx(c, out):
     box = s.shapes.add_shape(MSO_SHAPE.ROUNDED_RECTANGLE, Inches(0.6), Inches(4.35), Inches(12.1), Inches(2.45))
     box.fill.solid(); box.fill.fore_color.rgb = rgb("F4F7FB"); box.line.color.rgb = rgb("C9D6E6")
     text(s, 0.9, 4.5, 3.5, 0.5, f"{t['status']}: {s3['status']}", 20, True, STATUS_COLORS.get(s3["status"], "1F1F1F"))
-    text(s, 4.6, 4.55, 4.0, 0.5, f"{t['ready']}: {s3['readiness_mean'] if s3['readiness_mean'] is not None else '?'}/3", 14, True, "1F3A5F")
+    text(s, 8.2, 4.55, 4.4, 0.5, s3["quadrant"], 13, True, "555555")
+    text(s, 4.6, 4.55, 3.4, 0.5, f"{t['ready']}: {s3['readiness_mean'] if s3['readiness_mean'] is not None else '?'}/3", 14, True, "1F3A5F")
     text(s, 0.9, 5.1, 11.5, 0.5, f"{t['recopt']}: {s3['recommended']}", 16, True, "1F3A5F")
     text(s, 0.9, 5.55, 11.5, 0.7, s3["rationale"] or " ".join(s3["reasons"]), 12)
     foot = f"{t['decision']}: {s3['decision_by']}"
