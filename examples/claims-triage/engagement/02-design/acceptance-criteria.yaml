@@ -1,0 +1,81 @@
+# Fictional example: acceptance criteria for UC-01 Claims intake triage
+use_case: UC-01 Claims intake triage
+version: "1.0"
+decision_owner: "COO (executive sponsor)"
+
+risk_tiers:
+  - id: tier1
+    name: "Fraud-signal and high-amount claims"
+    description: "Claims with a fraud signal or above 1,000 €: a wrong fast-track means an unjustified payout"
+    examples: ["Repeat claim at the same address", "Quote inconsistent with photos"]
+    target_accuracy: 0.97
+    min_eval_cases: 60
+  - id: tier2
+    name: "Standard claims"
+    description: "Single-peril claims under 1,000 €: a misrouting adds cycle time but is caught by the adjuster"
+    examples: ["Water damage with photos, 640 €"]
+    target_accuracy: 0.92
+    min_eval_cases: 150
+
+critical_errors:
+  - id: CE1
+    description: "Claim with a fraud signal routed to fast-track"
+    tier: tier1
+    detection: code
+    max_allowed: 0
+    owner: "Head of Risk"
+  - id: CE2
+    description: "Claim on an inactive policy not flagged as uncovered"
+    tier: tier1
+    detection: code
+    max_allowed: 0
+    owner: "Head of Risk"
+  - id: CE3
+    description: "Personal data of another policyholder shown in the explanation"
+    tier: tier1
+    detection: human
+    max_allowed: 0
+    owner: "DPO"
+
+hitl:
+  - step: T5
+    by: "Claims handler"
+    when: "every claim during the pilot"
+    reduction_rule: "Review reduced to tier 1 only after 4 weeks of shadow mode with 0 critical errors and tier 2 accuracy >= 0.92"
+
+entitlements:
+  read: [claims.get_claim_for_triage, claims.find_prior_claims_at_address, policy.check_coverage, documents.get_claim_attachments]
+  write: []
+  never: [claims.close_claim]
+
+interaction:
+  where_shown: "Side panel in the claims system, on the claim screen"
+  explanation: "Routing recommendation, rules applied, fraud and coverage flags, extracted quote lines"
+  override: "Handler picks another routing in one click with a reason; overrides are logged and reviewed weekly"
+
+business_metrics:
+  - name: "First-level triage time per claim"
+    baseline: "≈18 min (estimate)"
+    baseline_source: "ARD §5.1"
+    target: "≤ 9 min"
+    measured_in: shadow
+  - name: "Re-routing rate"
+    baseline: "≈8% (estimate)"
+    baseline_source: "ARD §5.1"
+    target: "≤ 8%"
+    measured_in: production
+
+operational_metrics:
+  - {name: latency_p95_s, threshold: 60, measured_in: eval}
+  - {name: cost_per_case, threshold: 0.15, measured_in: eval}
+  - {name: escalation_rate, threshold: 0.25, measured_in: shadow}
+  - {name: override_rate, threshold: 0.15, measured_in: shadow}
+
+approvers:
+  - {role: "Business sponsor", name: "COO", signed_on: "2027-01-27"}
+  - {role: "Business DRI", name: "M. Durand", signed_on: "2027-01-27"}
+  - {role: "Risk", name: "Head of Risk", signed_on: "2027-01-28"}
+  - {role: "Compliance", name: "DPO", signed_on: "2027-01-28"}
+
+lock: {fingerprint: "fcefdaeee295cf27", locked_on: "2027-01-29"}
+recalibrations: []

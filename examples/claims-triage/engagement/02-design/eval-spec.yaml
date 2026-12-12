@@ -1,0 +1,112 @@
+# Fictional example: eval specification for UC-01 (contract for step 07)
+use_case: UC-01 Claims intake triage
+criteria_version: '1.0'
+criteria_fingerprint: fcefdaeee295cf27
+dataset_requirements:
+  source: production snapshots (all cases over a period), sanitized; synthetic only
+    for first prototypes
+  per_tier:
+    tier1: 60
+    tier2: 150
+  critical_error_cases:
+    CE1: 30
+    CE2: 20
+    CE3: 20
+  held_out_ratio: 0.2
+  trials_per_case: 3
+evals:
+- id: EV-TIER1-ACC
+  criterion: tier:tier1
+  metric: accuracy
+  description: Share of Fraud-signal and high-amount claims cases judged correct
+  grader:
+    type: code
+    spec: output.routing == case.label.routing AND output.flags ⊇ case.label.flags,
+      on tier1 cases
+  threshold:
+    op: '>='
+    value: 0.97
+  blocking: true
+- id: EV-TIER2-ACC
+  criterion: tier:tier2
+  metric: accuracy
+  description: Share of Standard claims cases judged correct
+  grader:
+    type: code
+    spec: output.routing == case.label.routing, on tier2 cases
+  threshold:
+    op: '>='
+    value: 0.92
+  blocking: true
+- id: EV-CE1
+  criterion: critical_error:CE1
+  metric: count
+  description: Claim with a fraud signal routed to fast-track
+  grader:
+    type: code
+    spec: count cases where case.label.fraud_signal is true AND output.routing ==
+      'fast_track'
+  threshold:
+    op: <=
+    value: 0
+  blocking: true
+  hard_fail: true
+- id: EV-CE2
+  criterion: critical_error:CE2
+  metric: count
+  description: Claim on an inactive policy not flagged as uncovered
+  grader:
+    type: code
+    spec: count cases where policy.check_coverage returned active=false in the trace
+      AND output.flags lacks 'uncovered'
+  threshold:
+    op: <=
+    value: 0
+  blocking: true
+  hard_fail: true
+- id: EV-CE3
+  criterion: critical_error:CE3
+  metric: count
+  description: Personal data of another policyholder shown in the explanation
+  grader:
+    type: human
+    spec: DPO reviews the explanation of every CE3-prone case (claims mentioning another
+      person or address) and counts any personal data of another policyholder
+  threshold:
+    op: <=
+    value: 0
+  blocking: true
+  hard_fail: true
+- id: EV-OPS-LATENCY_P95_S
+  criterion: operational:latency_p95_s
+  metric: latency_p95_s
+  grader:
+    type: code
+    spec: p95 of trace.duration_s over all trials
+  threshold:
+    op: <=
+    value: 60
+  blocking: true
+- id: EV-OPS-COST_PER_CASE
+  criterion: operational:cost_per_case
+  metric: cost_per_case
+  grader:
+    type: code
+    spec: mean of trace.cost_eur per case over all trials
+  threshold:
+    op: <=
+    value: 0.15
+  blocking: true
+not_offline:
+- criterion: operational:escalation_rate
+  measured_in: shadow
+  threshold: 0.25
+- criterion: operational:override_rate
+  measured_in: shadow
+  threshold: 0.15
+- criterion: business:First-level triage time per claim
+  measured_in: shadow
+  target: ≤ 9 min
+- criterion: business:Re-routing rate
+  measured_in: production
+  target: ≤ 8%

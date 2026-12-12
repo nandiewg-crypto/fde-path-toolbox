@@ -1,0 +1,60 @@
+# Acceptance criteria: engagement/02-design/acceptance-criteria.yaml
+# Locked by fingerprint once signed. Changing anything except approvals/lock/recalibrations requires a re-sign.
+use_case: UC-XX
+version: "0.1"
+decision_owner: null              # single named go-live decision owner (role + name)
+
+risk_tiers:                       # classify outputs by cost of error
+  - id: tier1
+    name: "High risk"
+    description: "Outputs whose error causes financial, legal or customer harm"
+    examples: []
+    target_accuracy: null         # 0-1, measured on the golden set for this tier
+    min_eval_cases: 50            # cases of this tier required in the eval set
+
+critical_errors:                  # block go-live whatever the average
+  - id: CE1
+    description: ""
+    tier: tier1
+    detection: code               # code | human   (never an LLM judge alone)
+    max_allowed: 0
+    owner: null                   # who confirms it (risk, compliance)
+
+hitl:                             # human-in-the-loop checkpoints
+  - step: T5                      # target-state step id
+    by: null
+    when: "every case during pilot"
+    reduction_rule: "Evidence required before reducing review (e.g. 4 weeks shadow, 0 critical errors)"
+
+entitlements:                     # binding; must match tools.yaml
+  read: []                        # "server.tool"
+  write: []
+  never: []
+
+interaction:
+  where_shown: ""                 # tool / screen where users see the agent output
+  explanation: ""                 # what the agent shows to justify its output
+  override: ""                    # how a user overrides, and how overrides are logged
+
+business_metrics:                 # against ARD §5.1 baseline
+  - name: ""
+    baseline: ""
+    baseline_source: "ARD §5.1"
+    target: ""
+    measured_in: shadow           # shadow | production
+
+operational_metrics:
+  - {name: latency_p95_s, threshold: null, measured_in: eval}
+  - {name: cost_per_case, threshold: null, measured_in: eval}
+  - {name: escalation_rate, threshold: null, measured_in: shadow}
+  - {name: override_rate, threshold: null, measured_in: shadow}
+
+approvers:                        # all must sign before lock
+  - {role: "Business sponsor", name: null, signed_on: null}
+  - {role: "Business DRI", name: null, signed_on: null}
+  - {role: "Risk", name: null, signed_on: null}
+  - {role: "Compliance", name: null, signed_on: null}
+
+lock: {fingerprint: null, locked_on: null}
+recalibrations: []                # at most one, after the first eval run on real data:
+                                  # - {date, reason, previous_fingerprint, new_fingerprint, eval_run}
