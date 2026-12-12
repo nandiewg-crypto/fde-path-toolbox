@@ -4,7 +4,7 @@ The skills follow the open [Agent Skills](https://agentskills.io/specification) 
 
 ## Claude Code (plugin: skills + subagents pinned to a model)
 ```bash
-/plugin marketplace add <owner>/fde-path-toolbox
+/plugin marketplace add nandiewg-crypto/fde-path-toolbox
 /plugin install fde-toolbox@fde-path-toolbox
 ```
 Installs the skills and the subagents in `agents/` (`agent-shaping` on Opus, `fde-roadmap` on Sonnet). Alternative without the plugin: `./install.sh --target claude`.
@@ -24,7 +24,7 @@ Upload `dist/<skill>.zip` as a skill where your workspace allows it, or package 
 
 ## Gemini CLI
 ```bash
-gemini extensions install https://github.com/<owner>/fde-path-toolbox
+gemini extensions install https://github.com/nandiewg-crypto/fde-path-toolbox
 ```
 The repository root is the extension (`gemini-extension.json`); skills in `skills/` are discovered automatically. Agent Skills may need to be enabled in Gemini CLI settings depending on your version. Alternative: `./install.sh --target gemini`.
 

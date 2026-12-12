@@ -68,11 +68,11 @@ python ../../../../skills/fde-roadmap/scripts/build_kanban.py triage.json --case
 
 ```bash
 # Claude Code: the repo is a plugin marketplace (skills + subagents)
-/plugin marketplace add <owner>/fde-path-toolbox
+/plugin marketplace add nandiewg-crypto/fde-path-toolbox
 /plugin install fde-toolbox@fde-path-toolbox
 
 # Gemini CLI: the repo is an extension
-gemini extensions install https://github.com/<owner>/fde-path-toolbox
+gemini extensions install https://github.com/nandiewg-crypto/fde-path-toolbox
 
 # Codex CLI, or any Agent Skills client
 ./install.sh --target codex                # ~/.agents/skills
