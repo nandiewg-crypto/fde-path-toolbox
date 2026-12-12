@@ -1,0 +1,77 @@
+# Fictional example: an insurer's AI backlog (all names and figures invented)
+use_cases:
+  - id: UC-01
+    name: Claims intake triage
+    owner: "Head of Claims Operations"
+    business_dri: "M. Durand, Head of Claims Operations"
+    description: "Read new property claims and attachments, check coverage, route to fast-track, adjuster or fraud review"
+    facts:
+      volume: "≈4,000 new claims/month (source: ops dashboard, Oct-Nov)"
+      error_cost: "Misrouted claim adds 6 days of cycle time; wrong fast-track payout avg 2.3 k€ (source: finance)"
+      systems: ["Claims system", "Policy admin", "Document store"]
+      current_pain: "12 handlers spend 40% of their time on first-level triage"
+      sources: ["JIRA AI-42", "Confluence: Claims triage SOP v3"]
+    options:
+      existing_product: {fit: "no", motivation: "Current claims suite has no document reading or coverage reasoning", evidence: "Vendor roadmap review, Nov"}
+      plain_code: {fit: partial, motivation: "Rules cover simple cases (≈30%) but not free-text damage descriptions", evidence: "SOP v3 analysis"}
+      ml_model: {fit: "no", motivation: "Decision depends on reading attachments and policy wording, not structured fields", evidence: "SME session 1"}
+      solver: {fit: "no", motivation: "Not an optimization problem", evidence: ""}
+      single_call: {fit: "no", motivation: "Needs policy lookup and document checks across 3 systems", evidence: ""}
+      ai_workflow: {fit: partial, motivation: "Fixed chain works for standard claims, not for multi-peril cases", evidence: "Sample of 50 claims"}
+      agent: {fit: "yes", motivation: "Path varies by claim type and attachments; judgment needed; output verifiable against handler decisions", evidence: "Historical routing decisions available"}
+    technical: {orchestration: 3, judgment: 3, steerability: 3, verifiable_output: 3, definability: 2}
+    commercial: {business_value: 3, volume: 3, error_tolerance: 1, compensating_controls: 3, durability: 3}
+    readiness: {systems: 2, process_knowledge: 3, data_access: 2, people: 3, security: 2, measurability: 3}
+    access_requests:
+      - {system: "Claims API (read)", status: filed, ticket: "IT-1182", date: "2026-12-14"}
+      - {system: "Historical claims export", status: filed, ticket: "DATA-77", date: "2026-12-14"}
+    recommendation:
+      option: agent
+      rationale: "Hybrid: rules pre-filter the 30% simple claims, an agent handles the rest with handler review on fraud signals."
+    decision: {status: pending, by: null, date: null}
+  - id: UC-02
+    name: Policy renewal reminders
+    owner: "CRM lead"
+    business_dri: null
+    description: "Send renewal reminders 30 days before expiry"
+    options:
+      plain_code: {fit: "yes", motivation: "Fully deterministic: a scheduled CRM campaign does it", evidence: "CRM has native scheduling"}
+      agent: {fit: "no", motivation: "No judgment involved", evidence: ""}
+    technical: {orchestration: 1, judgment: 0, steerability: 3, verifiable_output: 3, definability: 3}
+    commercial: {business_value: 2, volume: 3, error_tolerance: 2, compensating_controls: 2, durability: 3}
+    readiness: {systems: 3, process_knowledge: 3, data_access: 3, people: 2, security: 3, measurability: 3}
+    recommendation: {option: plain_code, rationale: "Configure a scheduled campaign in the CRM."}
+  - id: UC-03
+    name: Subrogation recovery assistant
+    owner: "Recovery team manager"
+    business_dri: "Recovery team manager"
+    description: "Identify recoverable claims and draft recovery letters to third-party insurers"
+    options:
+      ai_workflow: {fit: partial, motivation: "Letter drafting is a fixed chain; identification needs judgment", evidence: ""}
+      agent: {fit: "yes", motivation: "Identification requires reading claim files and liability rules", evidence: "SME interview"}
+    technical: {orchestration: 2, judgment: 3, steerability: 2, verifiable_output: 2, definability: 2}
+    commercial: {business_value: 3, volume: 2, error_tolerance: 2, compensating_controls: 2, durability: 3}
+    readiness: {systems: 1, process_knowledge: 2, data_access: 1, people: 2, security: 2, measurability: 2}
+    blockers:
+      systems: "Recovery tool has no API; vendor export planned for Q2"
+      data_access: "Historical letters are scanned PDFs, no export yet"
+    recommendation: {option: agent, rationale: "Agent for identification, fixed workflow for letters, once data is accessible."}
+  - id: UC-04
+    name: HR policy Q&A
+    owner: "HR operations"
+    description: "Answer employee questions about leave policies"
+    options:
+      existing_product: {fit: "yes", motivation: "The licensed intranet assistant already answers from HR pages", evidence: "IT inventory"}
+    technical: {orchestration: 1, judgment: 1, steerability: 3, verifiable_output: 2, definability: 2}
+    commercial: {business_value: 1, volume: 2, error_tolerance: 2, compensating_controls: 1, durability: 2}
+    readiness: {systems: 3, process_knowledge: 3, data_access: 3, people: 2, security: 3, measurability: 2}
+    recommendation: {option: existing_product, rationale: "Load the leave policies into the existing intranet assistant."}
+  - id: UC-05
+    name: Broker email summarization
+    owner: "Broker relations"
+    description: "Summarize weekly broker emails for account managers"
+    options:
+      single_call: {fit: partial, motivation: "One summarization call per thread would do", evidence: ""}
+    technical: {orchestration: 1, judgment: 2, steerability: 2, verifiable_output: 2, definability: 2}
+    commercial: {business_value: 1, volume: 0, error_tolerance: 3, compensating_controls: 1, durability: 2}
+    readiness: {systems: 2, process_knowledge: 2, data_access: 2, people: 1, security: 2, measurability: 1}

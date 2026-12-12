@@ -1,0 +1,17 @@
+name: validate
+on: [push, pull_request]
+jobs:
+  validate:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: {python-version: "3.12"}
+      - run: pip install -r requirements.txt
+      - run: python tools/validate_skills.py
+      - name: Run step 01 example end to end
+        working-directory: examples/claims-triage/engagement/00-intake
+        run: |
+          python ../../../../skills/fde-agent-shaping/scripts/score_and_route.py use-cases.yaml --out /tmp/report.md
+          python ../../../../skills/fde-agent-shaping/scripts/exec_summary.py use-cases.yaml UC-01 --triage triage.json --out /tmp/x.pptx
+          python ../../../../skills/fde-roadmap/scripts/build_kanban.py triage.json --cases use-cases.yaml --out /tmp/roadmap.html

@@ -1,0 +1,273 @@
+{
+  "gate_01_passed": true,
+  "use_cases": [
+    {
+      "id": "UC-01",
+      "name": "Claims intake triage",
+      "owner": "Head of Claims Operations",
+      "business_dri": "M. Durand, Head of Claims Operations",
+      "description": "Read new property claims and attachments, check coverage, route to fast-track, adjuster or fraud review",
+      "route": "Build",
+      "auto_route": "Build",
+      "priority": 2.61,
+      "technical": 2.8,
+      "business": 2.6,
+      "readiness": 2.5,
+      "technical_detail": {
+        "orchestration": 3.0,
+        "judgment": 3.0,
+        "steerability": 3.0,
+        "verifiable_output": 3.0,
+        "definability": 2.0
+      },
+      "business_detail": {
+        "business_value": 3.0,
+        "volume": 3.0,
+        "error_tolerance": 1.0,
+        "compensating_controls": 3.0,
+        "durability": 3.0
+      },
+      "readiness_detail": {
+        "systems": 2.0,
+        "process_knowledge": 3.0,
+        "data_access": 2.0,
+        "people": 3.0,
+        "security": 2.0,
+        "measurability": 3.0
+      },
+      "reasons": [
+        "Agent-shaped and valuable, ready to build."
+      ],
+      "blockers": [],
+      "missing": [],
+      "recommendation": {
+        "option": "agent",
+        "rationale": "Hybrid: rules pre-filter the 30% simple claims, an agent handles the rest with handler review on fraud signals."
+      },
+      "decision": {
+        "status": "pending",
+        "by": null,
+        "date": null
+      },
+      "access_requests": [
+        {
+          "system": "Claims API (read)",
+          "status": "filed",
+          "ticket": "IT-1182",
+          "date": "2026-12-14"
+        },
+        {
+          "system": "Historical claims export",
+          "status": "filed",
+          "ticket": "DATA-77",
+          "date": "2026-12-14"
+        }
+      ],
+      "status_reason": "",
+      "goal": {
+        "business_dri": true,
+        "access_requests_started": true
+      }
+    },
+    {
+      "id": "UC-02",
+      "name": "Policy renewal reminders",
+      "owner": "CRM lead",
+      "business_dri": null,
+      "description": "Send renewal reminders 30 days before expiry",
+      "route": "Redirect",
+      "auto_route": "Redirect",
+      "priority": 2.45,
+      "technical": 2.0,
+      "business": 2.4,
+      "readiness": 2.83,
+      "technical_detail": {
+        "orchestration": 1.0,
+        "judgment": 0.0,
+        "steerability": 3.0,
+        "verifiable_output": 3.0,
+        "definability": 3.0
+      },
+      "business_detail": {
+        "business_value": 2.0,
+        "volume": 3.0,
+        "error_tolerance": 2.0,
+        "compensating_controls": 2.0,
+        "durability": 3.0
+      },
+      "readiness_detail": {
+        "systems": 3.0,
+        "process_knowledge": 3.0,
+        "data_access": 3.0,
+        "people": 2.0,
+        "security": 3.0,
+        "measurability": 3.0
+      },
+      "reasons": [
+        "Cheaper option fits: plain_code (quick win)."
+      ],
+      "blockers": [],
+      "missing": [],
+      "recommendation": {
+        "option": "plain_code",
+        "rationale": "Configure a scheduled campaign in the CRM."
+      },
+      "decision": {
+        "status": "pending"
+      },
+      "access_requests": [],
+      "status_reason": "",
+      "goal": null
+    },
+    {
+      "id": "UC-03",
+      "name": "Subrogation recovery assistant",
+      "owner": "Recovery team manager",
+      "business_dri": "Recovery team manager",
+      "description": "Identify recoverable claims and draft recovery letters to third-party insurers",
+      "route": "Delay",
+      "auto_route": "Delay",
+      "priority": 2.14,
+      "technical": 2.2,
+      "business": 2.4,
+      "readiness": 1.67,
+      "technical_detail": {
+        "orchestration": 2.0,
+        "judgment": 3.0,
+        "steerability": 2.0,
+        "verifiable_output": 2.0,
+        "definability": 2.0
+      },
+      "business_detail": {
+        "business_value": 3.0,
+        "volume": 2.0,
+        "error_tolerance": 2.0,
+        "compensating_controls": 2.0,
+        "durability": 3.0
+      },
+      "readiness_detail": {
+        "systems": 1.0,
+        "process_knowledge": 2.0,
+        "data_access": 1.0,
+        "people": 2.0,
+        "security": 2.0,
+        "measurability": 2.0
+      },
+      "reasons": [
+        "Agent-shaped and valuable, but blocked."
+      ],
+      "blockers": [
+        "systems 1/3: Recovery tool has no API; vendor export planned for Q2",
+        "data access 1/3: Historical letters are scanned PDFs, no export yet"
+      ],
+      "missing": [],
+      "recommendation": {
+        "option": "agent",
+        "rationale": "Agent for identification, fixed workflow for letters, once data is accessible."
+      },
+      "decision": {
+        "status": "pending"
+      },
+      "access_requests": [],
+      "status_reason": "",
+      "goal": null
+    },
+    {
+      "id": "UC-04",
+      "name": "HR policy Q&A",
+      "owner": "HR operations",
+      "business_dri": null,
+      "description": "Answer employee questions about leave policies",
+      "route": "Redirect",
+      "auto_route": "Redirect",
+      "priority": 1.96,
+      "technical": 1.8,
+      "business": 1.6,
+      "readiness": 2.67,
+      "technical_detail": {
+        "orchestration": 1.0,
+        "judgment": 1.0,
+        "steerability": 3.0,
+        "verifiable_output": 2.0,
+        "definability": 2.0
+      },
+      "business_detail": {
+        "business_value": 1.0,
+        "volume": 2.0,
+        "error_tolerance": 2.0,
+        "compensating_controls": 1.0,
+        "durability": 2.0
+      },
+      "readiness_detail": {
+        "systems": 3.0,
+        "process_knowledge": 3.0,
+        "data_access": 3.0,
+        "people": 2.0,
+        "security": 3.0,
+        "measurability": 2.0
+      },
+      "reasons": [
+        "Cheaper option fits: existing_product (quick win)."
+      ],
+      "blockers": [],
+      "missing": [],
+      "recommendation": {
+        "option": "existing_product",
+        "rationale": "Load the leave policies into the existing intranet assistant."
+      },
+      "decision": {
+        "status": "pending"
+      },
+      "access_requests": [],
+      "status_reason": "",
+      "goal": null
+    },
+    {
+      "id": "UC-05",
+      "name": "Broker email summarization",
+      "owner": "Broker relations",
+      "business_dri": null,
+      "description": "Summarize weekly broker emails for account managers",
+      "route": "Backlog",
+      "auto_route": "Backlog",
+      "priority": 1.56,
+      "technical": 1.8,
+      "business": 1.4,
+      "readiness": 1.67,
+      "technical_detail": {
+        "orchestration": 1.0,
+        "judgment": 2.0,
+        "steerability": 2.0,
+        "verifiable_output": 2.0,
+        "definability": 2.0
+      },
+      "business_detail": {
+        "business_value": 1.0,
+        "volume": 0.0,
+        "error_tolerance": 3.0,
+        "compensating_controls": 1.0,
+        "durability": 2.0
+      },
+      "readiness_detail": {
+        "systems": 2.0,
+        "process_knowledge": 2.0,
+        "data_access": 2.0,
+        "people": 1.0,
+        "security": 2.0,
+        "measurability": 1.0
+      },
+      "reasons": [
+        "Business fit too low for now (1.4/3)."
+      ],
+      "blockers": [],
+      "missing": [],
+      "recommendation": {},
+      "decision": {
+        "status": "pending"
+      },
+      "access_requests": [],
+      "status_reason": "",
+      "goal": null
+    }
+  ]
+}

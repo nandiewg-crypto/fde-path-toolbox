@@ -1,0 +1,54 @@
+# Step 01 shared data file: engagement/00-intake/use-cases.yaml
+# Written by: fde-agent-shaping (options, technical, commercial, recommendation)
+#             readiness checklist (readiness, business_dri, access_requests)
+# Read by:    score_and_route.py (status), fde-roadmap (Kanban)
+use_cases:
+  - id: UC-01
+    name: "Short name"
+    owner: "Business owner (role)"
+    business_dri: null              # named person accountable; required for the step 01 goal
+    description: "One line, in the client's words"
+    facts:                          # sourced facts gathered during the challenge
+      volume: "e.g. 4,000 claims/month (source: ops dashboard, Nov)"
+      error_cost: "e.g. wrong payout avg 2.3 k€ (source: finance)"
+      systems: ["Claims system", "Policy admin", "Document store"]
+      current_pain: ""
+      sources: []                   # links to tickets, pages, transcripts
+    options:                        # cheaper options first; fit: yes | partial | no | unknown
+      existing_product: {fit: unknown, motivation: "", evidence: ""}
+      ml_model:         {fit: unknown, motivation: "", evidence: ""}
+      solver:           {fit: unknown, motivation: "", evidence: ""}
+      plain_code:       {fit: unknown, motivation: "", evidence: ""}
+      single_call:      {fit: unknown, motivation: "", evidence: ""}
+      ai_workflow:      {fit: unknown, motivation: "", evidence: ""}   # fixed chain of LLM calls, no autonomy
+      agent:            {fit: unknown, motivation: "", evidence: ""}
+    technical:                      # 0-3, see references/scoring.md
+      orchestration: null
+      judgment: null
+      steerability: null
+      verifiable_output: null
+      definability: null
+    commercial:
+      business_value: null
+      volume: null
+      error_tolerance: null
+      compensating_controls: null
+      durability: null
+    readiness:                      # 0-3 from checklists/01-readiness-checklist.md
+      systems: null
+      process_knowledge: null
+      data_access: null
+      people: null
+      security: null
+      measurability: null
+    blockers: {}                    # e.g. data_access: "No export before Q2"
+    access_requests: []             # - {system: "Claims API", status: filed, ticket: "IT-123", date: "2026-12-14"}
+    recommendation:
+      option: null                  # one key of `options`
+      rationale: ""
+    decision:
+      status: pending               # pending | accepted | rejected
+      by: null
+      date: null
+    status_reason: ""               # 1-2 sentences for the roadmap card (drafted by fde-roadmap)
+    override: null                  # {route: Build, reason: "..."} only with a written reason

@@ -1,0 +1,14 @@
+{
+  "name": "fde-path-toolbox",
+  "owner": {
+    "name": "FDE Path & Toolbox contributors"
+  },
+  "plugins": [
+    {
+      "name": "fde-toolbox",
+      "source": "./",
+      "description": "Forward Deployed Engineer path and toolbox: step-by-step skills to take an enterprise AI agent from idea to production.",
+      "version": "0.1.0"
+    }
+  ]
+}
