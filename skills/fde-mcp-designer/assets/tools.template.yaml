@@ -1,0 +1,27 @@
+# Tool catalogue: engagement/02-design/tools.yaml
+# Written by fde-mcp-designer, read by fde-mcp-scaffolder. Tool references in target-state.yaml use "<server>.<tool>".
+platform:
+  name: "<client>-agent-platform"
+  shared: true                      # one platform per enterprise / business unit, reused by later agents
+servers:
+  - name: claims                    # lowercase, one per source system
+    system: "Claims system"         # as named in ARD §2.6
+    owner: "IT claims platform team"
+    existing: {status: api, ref: "REST API v3"}   # none | api | mcp (reuse question)
+    auth: {type: service_account, secret_ref: "env:CLAIMS_API_TOKEN"}
+    tools:
+      - name: get_claim_for_triage
+        description: "Returns the claim with policyholder, event date, declared perils, amount and attachment IDs. Use at the start of triage. Does not return payment data."
+        entitlement: read           # read | write | never
+        used_by: [T1]               # target-state step IDs
+        inputs:
+          claim_id: {type: string, description: "Claim ID from the queue", required: true}
+        output: "claim_id, policy_id, event_date, perils[], amount, attachment_ids[]"
+        backend: "GET /claims/{id} + GET /claims/{id}/attachments"
+        audit: false
+        side_effects: ""
+      - name: close_claim
+        description: "Closes a claim."
+        entitlement: never
+        reason: "Closing or rejecting a claim stays with people (ARD §4)"
+        used_by: []

@@ -1,0 +1,17 @@
+[
+  {
+    "args": {
+      "policy_id": "example",
+      "event_date": "example"
+    },
+    "response": {
+      "note": "replace with a recorded response: active (bool), covered_perils[], exclusions[]"
+    }
+  },
+  {
+    "default": true,
+    "response": {
+      "status": "not_found"
+    }
+  }
+]

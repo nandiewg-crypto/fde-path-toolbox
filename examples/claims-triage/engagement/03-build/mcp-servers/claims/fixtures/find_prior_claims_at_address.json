@@ -1,0 +1,16 @@
+[
+  {
+    "args": {
+      "address_id": "example"
+    },
+    "response": {
+      "note": "replace with a recorded response: prior_claims[]: {claim_id, date, peril}"
+    }
+  },
+  {
+    "default": true,
+    "response": {
+      "status": "not_found"
+    }
+  }
+]

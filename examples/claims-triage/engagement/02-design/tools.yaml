@@ -1,0 +1,62 @@
+# Fictional example: MCP tool catalogue for UC-01 Claims intake triage
+platform:
+  name: insurer-agent-platform
+  shared: true
+servers:
+  - name: claims
+    system: "Claims system"
+    owner: "IT claims platform team"
+    existing: {status: api, ref: "Claims REST API (read only)"}
+    auth: {type: service_account, secret_ref: "env:CLAIMS_API_TOKEN"}
+    tools:
+      - name: get_claim_for_triage
+        description: "Returns the claim with policy ID, event date, declared perils, amount and attachment IDs. Use at the start of triage, once per claim. Does not return payment data."
+        entitlement: read
+        used_by: [T1]
+        inputs:
+          claim_id: {type: string, description: "Claim ID from the queue", required: true}
+        output: "claim_id, policy_id, event_date, perils[], amount, attachment_ids[]"
+        backend: "GET /claims/{id} + GET /claims/{id}/attachments"
+      - name: find_prior_claims_at_address
+        description: "Lists claims filed at the same address in the last N months (default 12). Use in routing to apply the prior-claims fraud rule. Returns IDs and dates only."
+        entitlement: read
+        used_by: [T3]
+        inputs:
+          address_id: {type: string, description: "Normalized address ID from the claim", required: true}
+          months: {type: integer, description: "Look-back window in months", required: false}
+        output: "prior_claims[]: {claim_id, date, peril}"
+        backend: "GET /claims?address_id=&since="
+      - name: close_claim
+        description: "Closes a claim."
+        entitlement: never
+        reason: "Closing, rejecting or paying a claim stays with people (ARD §4)"
+        used_by: []
+  - name: policy
+    system: "Policy admin"
+    owner: "Policy admin team"
+    existing: {status: api, ref: "Policy SOAP API"}
+    auth: {type: service_account, secret_ref: "env:POLICY_API_TOKEN"}
+    tools:
+      - name: check_coverage
+        description: "Checks whether a policy was active on the event date and which perils it covers. Use right after loading the claim. Returns a coverage verdict, not the full contract."
+        entitlement: read
+        used_by: [T1]
+        inputs:
+          policy_id: {type: string, description: "Policy ID from the claim", required: true}
+          event_date: {type: string, description: "Event date, ISO 8601", required: true}
+        output: "active (bool), covered_perils[], exclusions[]"
+        backend: "SOAP PolicyService.GetPolicyStatus"
+  - name: documents
+    system: "Document store"
+    owner: "IT claims platform team"
+    existing: {status: none}
+    auth: {type: service_account, secret_ref: "vault:claims/document-store-reader"}
+    tools:
+      - name: get_claim_attachments
+        description: "Returns the photos and PDF quotes attached to a claim as text (OCR) and image references. Use when reading the damage description and the quote. Read only."
+        entitlement: read
+        used_by: [T2, T4]
+        inputs:
+          claim_id: {type: string, description: "Claim ID", required: true}
+        output: "attachments[]: {id, type, text, image_ref}"
+        backend: "S3 GET claims/{id}/* + OCR service"

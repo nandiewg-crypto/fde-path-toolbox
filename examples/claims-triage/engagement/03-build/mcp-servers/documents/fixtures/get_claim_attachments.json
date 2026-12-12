@@ -1,0 +1,16 @@
+[
+  {
+    "args": {
+      "claim_id": "example"
+    },
+    "response": {
+      "note": "replace with a recorded response: attachments[]: {id, type, text, image_ref}"
+    }
+  },
+  {
+    "default": true,
+    "response": {
+      "status": "not_found"
+    }
+  }
+]

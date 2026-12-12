@@ -20,10 +20,10 @@ Simpler patterns rejected:
 
 | ID | Step | Owner | Tools | Model role | Escalation / review |
 |---|---|---|---|---|---|
-| T1 | Fetch claim and check coverage | code | claims_api.get_claim, policy_api.get_policy_status | — | — |
-| T2 | Read description and attachments | agent | document_store.get_attachments | extractor | → Claims handler when attachment unreadable or confidence low |
-| T3 | Apply routing rules | code | claims_api.get_address_history | — | — |
-| T4 | Check quote consistency | agent | — | judge | → Fraud review team when quote inconsistent with damage described |
+| T1 | Fetch claim and check coverage | code | claims.get_claim_for_triage, policy.check_coverage | — | — |
+| T2 | Read description and attachments | agent | documents.get_claim_attachments | extractor | → Claims handler when attachment unreadable or confidence low |
+| T3 | Apply routing rules | code | claims.find_prior_claims_at_address | — | — |
+| T4 | Check quote consistency | agent | documents.get_claim_attachments | judge | → Fraud review team when quote inconsistent with damage described |
 | T5 | Handler confirms routing | human_review | — | — | review by Claims handler (every claim during the pilot) |
 
 ## Diagram
@@ -52,6 +52,6 @@ flowchart TD
 ```
 
 ## Coverage check
-Owners: human 0 · code 2 · agent 2 · human_review 1
+Owners: human_review 1 · agent 2 · human 0 · code 2
 
 **Gate 03 (design coverage): PASSED**

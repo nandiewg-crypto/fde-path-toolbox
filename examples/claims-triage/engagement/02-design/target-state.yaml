@@ -15,7 +15,7 @@ steps:
     owner: code
     input: "Claim ID from queue"
     output: "Claim record + coverage status"
-    tools: [claims_api.get_claim, policy_api.get_policy_status]
+    tools: [claims.get_claim_for_triage, policy.check_coverage]
     decision_points: ["Policy active on the event date (ARD 2.1 W2)"]
     next: [T2]
   - id: T2
@@ -24,7 +24,7 @@ steps:
     owner: agent
     input: "Description, photos, PDF quote"
     output: "Perils, amounts, quote lines (structured)"
-    tools: [document_store.get_attachments]
+    tools: [documents.get_claim_attachments]
     model_role: extractor
     decision_points: ["Identify every peril, not only the first one (multi-peril rule)"]
     escalation: {when: "attachment unreadable or confidence low", to: "Claims handler"}
@@ -35,7 +35,7 @@ steps:
     owner: code
     input: "Structured claim"
     output: "Routing recommendation + flags"
-    tools: [claims_api.get_address_history]
+    tools: [claims.find_prior_claims_at_address]
     decision_points:
       - "Fast-track threshold with photos (ARD 2.2)"
       - "Multi-peril goes to adjuster (ARD 2.2)"
@@ -48,6 +48,7 @@ steps:
     owner: agent
     input: "Quote lines + description + photos"
     output: "Consistency verdict with reasons"
+    tools: [documents.get_claim_attachments]
     model_role: judge
     escalation: {when: "quote inconsistent with damage described", to: "Fraud review team"}
     next: [T5]

@@ -15,14 +15,15 @@ Every step guide has the same shape: **Why** · **Goals** · **What the FDE does
 | 01 | ✅ built: fde-agent-shaping, readiness checklist, fde-roadmap |
 | 02 | ✅ built: fde-ard-writer, fde-intent-note |
 | 03 | ✅ built: fde-target-state, fde-model-selection |
-| 04–13 | 📝 draft text, tools to be chosen |
+| 04 | ✅ built: fde-mcp-designer, fde-mcp-scaffolder, security & runtime checklist |
+| 05–13 | 📝 draft text, tools to be chosen |
 
 | Phase | Step | Exit gate | Tools |
 |---|---|---|---|
 | 1. Prioritize | [01 Prioritize the use case](01-prioritize-use-case.md) | Routing decision: Build / Delay / Redirect / Backlog | `fde-agent-shaping`, checklist, `fde-roadmap` |
 | 2. Discover & design | [02 Discover the use case](02-discover-use-case.md) | ARD v1 reviewed by business DRI, baseline recorded, questions owned | `fde-ard-writer`, `fde-intent-note` |
 | | [03 Design the agent architecture](03-design-agent-architecture.md) | SMEs validate target state; model shortlist with locked weights | `fde-target-state`, `fde-model-selection` |
-| | [04 Design the agent platform](04-design-agent-platform.md) | Platform design approved by IT and security | _to be chosen_ |
+| | [04 Design the agent platform](04-design-agent-platform.md) | Catalogue covers target state; platform approved by IT and security; hosting decided | `fde-mcp-designer`, `fde-mcp-scaffolder`, checklist |
 | | [05 Design the acceptance criteria](05-design-acceptance-criteria.md) | Criteria signed and locked | _to be chosen_ |
 | 3. Build, evaluate, prove | [06 Build the agent prototype](06-build-prototype.md) | SME demo feedback captured | _to be chosen_ |
 | | [07 Create the evals](07-create-evals.md) | Golden + held-out sets frozen, graders pass the null-baseline gate | _to be chosen_ |

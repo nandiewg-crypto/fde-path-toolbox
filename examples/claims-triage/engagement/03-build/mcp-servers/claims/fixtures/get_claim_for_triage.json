@@ -1,0 +1,16 @@
+[
+  {
+    "args": {
+      "claim_id": "example"
+    },
+    "response": {
+      "note": "replace with a recorded response: claim_id, policy_id, event_date, perils[], amount, attachment_ids[]"
+    }
+  },
+  {
+    "default": true,
+    "response": {
+      "status": "not_found"
+    }
+  }
+]

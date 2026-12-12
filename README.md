@@ -9,7 +9,7 @@ The path follows the **5 phases and 13 steps** of Anthropic's forward deployed e
 
 One source of truth, installable in **Claude** (Claude Code, Claude apps), **OpenAI** (Codex, ChatGPT) and **Google** (Gemini CLI).
 
-> **Status: v0.3.0.** Steps 01 to 03 are built and tested. Steps 04–13 have draft guides; their tools are being designed step by step (see [Build method](#build-method)).
+> **Status: v0.4.0.** Steps 01 to 04 are built and tested. Steps 05–13 have draft guides; their tools are being designed step by step (see [Build method](#build-method)).
 
 ---
 
@@ -20,7 +20,7 @@ One source of truth, installable in **Claude** (Claude Code, Claude apps), **Ope
 | **1 · Prioritize** | [01 Prioritize the use case](path/01-prioritize-use-case.md) | `fde-agent-shaping` · readiness checklist · `fde-roadmap` | ✅ Built |
 | **2 · Discover & design** | [02 Discover the use case](path/02-discover-use-case.md) | `fde-ard-writer` · `fde-intent-note` | ✅ Built |
 | | [03 Design the agent architecture](path/03-design-agent-architecture.md) | `fde-target-state` · `fde-model-selection` | ✅ Built |
-| | [04 Design the agent platform](path/04-design-agent-platform.md) | to be chosen | 📝 Draft |
+| | [04 Design the agent platform](path/04-design-agent-platform.md) | `fde-mcp-designer` · `fde-mcp-scaffolder` · security & runtime checklist | ✅ Built |
 | | [05 Design the acceptance criteria](path/05-design-acceptance-criteria.md) | to be chosen | 📝 Draft |
 | **3 · Build, evaluate & prove in production** | [06 Build the agent prototype](path/06-build-prototype.md) | to be chosen | 📝 Draft |
 | | [07 Create the evals](path/07-create-evals.md) | to be chosen | 📝 Draft |
@@ -81,6 +81,16 @@ Both output Markdown, plus a Doc on Claude.
 |---|---|---|---|
 | [`fde-target-state`](skills/fde-target-state/SKILL.md) | Skill + subagent | Claude Opus 5.5 | Redesigns the workflow from the ARD; code / agent / human review / human per step; climbs the **pattern ladder** only as far as needed; blocks design on open contradictions; checks every current step is mapped or dropped with an approver; renders the architecture document with a **Mermaid diagram** (Whiteboard on Claude) |
 | [`fde-model-selection`](skills/fde-model-selection/SKILL.md) | Skill + subagent | Claude Sonnet 5.5 | **Live LLM watch** on the web (sourced, dated catalogue); client constraints filter first; weights **locked before scores**; cost per case and per month at real volume; weighted matrix, **provisional until a pilot on client cases**; weekly watch prompt for a scheduled task with a catalogue diff |
+
+## Step 04 at a glance
+
+**Goal:** one shared platform: task-oriented MCP tools with an entitlement each, a sandboxed runtime, hosting decided, IT and security approval, and mocks ready for the prototype and evals.
+
+| Tool | Type | Model | What it does |
+|---|---|---|---|
+| [`fde-mcp-designer`](skills/fde-mcp-designer/SKILL.md) | Skill + subagent | Claude Opus 5.5 | Designs one MCP server per system with **task-oriented tools** (descriptions that say when to use them, typed inputs, backend mapping), **entitlements** read / write / never, audit for writes, secret references, the reuse question; checks the catalogue covers the target state and nothing more |
+| [`fde-mcp-scaffolder`](skills/fde-mcp-scaffolder/SKILL.md) | Skill + subagent | Claude Sonnet 5.5 | Generates **MCP server skeletons** (Python SDK 1.x and 2.x) with read/write annotations and audit log, **fixture-based mocks** with production-like latency and errors, and an in-process test per server |
+| [`04-security-runtime-checklist.md`](checklists/04-security-runtime-checklist.md) | Checklist | — | Identity, isolation, network, data protection, observability, **hosting decision**, environment requests and sign-off with security and IT |
 
 ---
 
