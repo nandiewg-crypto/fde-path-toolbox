@@ -1,0 +1,63 @@
+# Fictional example: target state for UC-01 Claims intake triage
+use_case: UC-01 Claims intake triage
+ard: ../01-discovery/ard.md
+trigger: "New property claim enters the claims queue"
+pattern:
+  chosen: routing
+  rationale: "Claims split into distinct paths (fast-track, adjuster, fraud review) by rules once the documents are read; the reading needs a model, the routing does not."
+  rejected_simpler:
+    - {pattern: single_call, why_not: "Needs policy lookup, document reading and several checks across 3 systems"}
+    - {pattern: prompt_chain, why_not: "Paths differ by peril, amount and fraud signals; a single fixed chain would treat all claims alike"}
+steps:
+  - id: T1
+    name: Fetch claim and check coverage
+    from_current: [W1, W2]
+    owner: code
+    input: "Claim ID from queue"
+    output: "Claim record + coverage status"
+    tools: [claims_api.get_claim, policy_api.get_policy_status]
+    decision_points: ["Policy active on the event date (ARD 2.1 W2)"]
+    next: [T2]
+  - id: T2
+    name: Read description and attachments
+    from_current: [W3]
+    owner: agent
+    input: "Description, photos, PDF quote"
+    output: "Perils, amounts, quote lines (structured)"
+    tools: [document_store.get_attachments]
+    model_role: extractor
+    decision_points: ["Identify every peril, not only the first one (multi-peril rule)"]
+    escalation: {when: "attachment unreadable or confidence low", to: "Claims handler"}
+    next: [T3]
+  - id: T3
+    name: Apply routing rules
+    from_current: [W4]
+    owner: code
+    input: "Structured claim"
+    output: "Routing recommendation + flags"
+    tools: [claims_api.get_address_history]
+    decision_points:
+      - "Fast-track threshold with photos (ARD 2.2)"
+      - "Multi-peril goes to adjuster (ARD 2.2)"
+      - "Water declared after 30 days goes to adjuster with late flag (ARD 2.3)"
+      - "Same address claimed in last 12 months goes to fraud review (ARD 2.4, now explicit)"
+    next: [T4]
+  - id: T4
+    name: Check quote consistency
+    from_current: []
+    owner: agent
+    input: "Quote lines + description + photos"
+    output: "Consistency verdict with reasons"
+    model_role: judge
+    escalation: {when: "quote inconsistent with damage described", to: "Fraud review team"}
+    next: [T5]
+  - id: T5
+    name: Handler confirms routing
+    from_current: [W4]
+    owner: human_review
+    input: "Recommendation, flags, extracted data"
+    output: "Confirmed routing in the claims system"
+    review: {by: "Claims handler", when: "every claim during the pilot"}
+    next: [end]
+dropped: []
+sub_agents: []

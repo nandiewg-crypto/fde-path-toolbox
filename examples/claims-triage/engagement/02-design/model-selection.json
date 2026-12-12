@@ -1,0 +1,79 @@
+{
+  "provisional": false,
+  "fingerprint": "90f5c6c1ce35",
+  "ranking": [
+    {
+      "id": "vendor-a-large",
+      "vendor": "Vendor A",
+      "quality_client_cases": 0.93,
+      "benchmark_signal": 5,
+      "tool_use_reliability": 5,
+      "cost_per_case": 0.094,
+      "latency_p50_s": 8.5,
+      "vendor_terms": 4,
+      "currency": "EUR",
+      "monthly_cost": 387.28,
+      "n_quality_client_cases": 1.0,
+      "n_benchmark_signal": 1.0,
+      "n_tool_use_reliability": 1.0,
+      "n_cost_per_case": 0.0,
+      "n_latency_p50_s": 0.0,
+      "n_vendor_terms": 1.0,
+      "score": 0.7,
+      "missing": []
+    },
+    {
+      "id": "vendor-a-medium",
+      "vendor": "Vendor A",
+      "quality_client_cases": 0.9,
+      "benchmark_signal": 4,
+      "tool_use_reliability": 4,
+      "cost_per_case": 0.0366,
+      "latency_p50_s": 3.8,
+      "vendor_terms": 4,
+      "currency": "EUR",
+      "monthly_cost": 150.792,
+      "n_quality_client_cases": 0.6666666666666666,
+      "n_benchmark_signal": 0.0,
+      "n_tool_use_reliability": 0.5,
+      "n_cost_per_case": 0.9191353082465973,
+      "n_latency_p50_s": 0.8867924528301887,
+      "n_vendor_terms": 1.0,
+      "score": 0.681,
+      "missing": []
+    },
+    {
+      "id": "vendor-b-medium",
+      "vendor": "Vendor B",
+      "quality_client_cases": 0.84,
+      "benchmark_signal": 4,
+      "tool_use_reliability": 3,
+      "cost_per_case": 0.03155,
+      "latency_p50_s": 3.2,
+      "vendor_terms": 3,
+      "currency": "EUR",
+      "monthly_cost": 129.98600000000002,
+      "n_quality_client_cases": 0.0,
+      "n_benchmark_signal": 0.0,
+      "n_tool_use_reliability": 0.0,
+      "n_cost_per_case": 1.0,
+      "n_latency_p50_s": 1.0,
+      "n_vendor_terms": 0.0,
+      "score": 0.3,
+      "missing": []
+    }
+  ],
+  "excluded": [
+    [
+      "vendor-c-small",
+      "region eu unavailable; missing vision"
+    ],
+    [
+      "vendor-b-next",
+      "region eu unavailable; status preview"
+    ]
+  ],
+  "warnings": [
+    "vendor-a-medium: benchmark_signal is 81 days old, refresh before deciding"
+  ]
+}

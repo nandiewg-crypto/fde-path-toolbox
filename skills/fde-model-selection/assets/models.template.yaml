@@ -1,0 +1,20 @@
+# Model catalogue: engagement/02-design/models.yaml (refreshed live; never from memory)
+updated_at: "YYYY-MM-DD"
+models:
+  - id: "vendor-model-id"
+    vendor: "Vendor"
+    status: ga                       # ga | preview | deprecated
+    end_of_life: null                # date if announced
+    price_per_mtok: {input: 0.0, output: 0.0, currency: USD}
+    context_tokens: 0
+    max_output_tokens: 0
+    regions: ["us", "eu"]
+    capabilities: ["tool_use", "vision", "structured_output"]
+    benchmark_signal: null           # 1-5 for the task's main capability
+    tool_use_reliability: null       # 1-5
+    latency_p50_s: null
+    sources:                         # every value above traces to one of these
+      - {field: price_per_mtok, url: "https://…", retrieved_at: "YYYY-MM-DD"}
+      - {field: context_tokens, url: "https://…", retrieved_at: "YYYY-MM-DD"}
+      - {field: benchmark_signal, url: "https://…", retrieved_at: "YYYY-MM-DD", note: "leaderboard name, capability"}
+    notes: ""

@@ -27,7 +27,7 @@ Twelve claims handlers spend a large share of their time on first-level triage o
 ### 2.2 Decision rules
 | Rule | Condition | Source |
 |---|---|---|
-| Fast-track below threshold with photos, otherwise adjuster (threshold disputed, see contradictions) | amount < threshold and photos | [S01 08:45] |
+| Fast-track below 1,000 € with photos, otherwise adjuster (threshold settled by DRI on 2026-12-19) | amount < 1000 and photos | [S01 08:45], [S02 09:10] |
 | Multi-peril claims always go to an adjuster | more than one peril | [S01 12:00] |
 
 ### 2.3 Exceptions and escalations
@@ -99,7 +99,7 @@ Architecture (step 03) and platform design (step 04) in January; acceptance crit
 ## Contradictions to settle
 | Topic | Version A (source) | Version B (source) | Owner | Due | Resolution |
 |---|---|---|---|---|---|
-| Fast-track threshold | 1,500 € [S01 08:45] | 1,000 € since October policy update [S02 09:10] | Business DRI | 2026-12-19 | |
+| Fast-track threshold | 1,500 € [S01 08:45] | 1,000 € since October policy update [S02 09:10] | Business DRI | 2026-12-19 | 1,000 € confirmed by DRI on 2026-12-19 |
 
 ## Open questions
 | # | Question | Owner | Due | Status |
@@ -114,3 +114,4 @@ Architecture (step 03) and platform design (step 04) in January; acceptance crit
 | 2026-12-15 | 0.1 | ARD opened from triage | Step 01 |
 | 2026-12-17 | 0.2 | Workflow, systems and baseline from S01, S02 | Sessions S01, S02 |
 | 2026-12-18 | 1.0 | Reviewed by business DRI | DRI review |
+| 2026-12-19 | 1.1 | Fast-track threshold settled at 1,000 € | DRI decision |

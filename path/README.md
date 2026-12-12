@@ -14,13 +14,14 @@ Every step guide has the same shape: **Why** · **Goals** · **What the FDE does
 |---|---|
 | 01 | ✅ built: fde-agent-shaping, readiness checklist, fde-roadmap |
 | 02 | ✅ built: fde-ard-writer, fde-intent-note |
-| 03–13 | 📝 draft text, tools to be chosen |
+| 03 | ✅ built: fde-target-state, fde-model-selection |
+| 04–13 | 📝 draft text, tools to be chosen |
 
 | Phase | Step | Exit gate | Tools |
 |---|---|---|---|
 | 1. Prioritize | [01 Prioritize the use case](01-prioritize-use-case.md) | Routing decision: Build / Delay / Redirect / Backlog | `fde-agent-shaping`, checklist, `fde-roadmap` |
 | 2. Discover & design | [02 Discover the use case](02-discover-use-case.md) | ARD v1 reviewed by business DRI, baseline recorded, questions owned | `fde-ard-writer`, `fde-intent-note` |
-| | [03 Design the agent architecture](03-design-agent-architecture.md) | SMEs validate target state against current state | _to be chosen_ |
+| | [03 Design the agent architecture](03-design-agent-architecture.md) | SMEs validate target state; model shortlist with locked weights | `fde-target-state`, `fde-model-selection` |
 | | [04 Design the agent platform](04-design-agent-platform.md) | Platform design approved by IT and security | _to be chosen_ |
 | | [05 Design the acceptance criteria](05-design-acceptance-criteria.md) | Criteria signed and locked | _to be chosen_ |
 | 3. Build, evaluate, prove | [06 Build the agent prototype](06-build-prototype.md) | SME demo feedback captured | _to be chosen_ |
@@ -45,7 +46,7 @@ Anthropic's FDEs observe that a prototype takes days while production takes much
 
 | Topic | Where it lives |
 |---|---|
-| Model (LLM) choice | Step 03, re-validated in 08 and on every model upgrade in 13 |
+| Model (LLM) choice | Step 03 `fde-model-selection` (live watch, pilot), re-validated in 08 and on every model upgrade in 13 |
 | Agentic workflow vs single call vs plain code | Step 01 (should it be an agent?), step 03 (which pattern) |
 | Deployment intent note (for sponsors) | Step 02: `fde-intent-note`, written after the DRI review of the ARD |
 | Evaluation and observability metrics | Steps 05 (targets), 07–08 (offline), 10 (shadow), 13 (production) |

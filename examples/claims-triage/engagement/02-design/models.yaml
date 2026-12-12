@@ -1,0 +1,65 @@
+# FICTIONAL catalogue for the example: vendors, model names, prices and scores are invented.
+# A real catalogue is filled live from vendor pages and independent leaderboards (see references/sources.md).
+updated_at: "2026-12-20"
+models:
+  - id: vendor-a-large
+    vendor: Vendor A
+    status: ga
+    price_per_mtok: {input: 5.0, output: 25.0, currency: EUR}
+    context_tokens: 400000
+    regions: [us, eu]
+    capabilities: [tool_use, vision, structured_output]
+    benchmark_signal: 5
+    tool_use_reliability: 5
+    latency_p50_s: 9.0
+    sources:
+      - {field: price_per_mtok, url: "https://example.com/vendor-a/pricing", retrieved_at: "2026-12-20"}
+      - {field: benchmark_signal, url: "https://example.com/leaderboard", retrieved_at: "2026-12-20"}
+  - id: vendor-a-medium
+    vendor: Vendor A
+    status: ga
+    price_per_mtok: {input: 2.0, output: 10.0, currency: EUR}
+    context_tokens: 400000
+    regions: [us, eu]
+    capabilities: [tool_use, vision, structured_output]
+    benchmark_signal: 4
+    tool_use_reliability: 4
+    latency_p50_s: 4.0
+    sources:
+      - {field: price_per_mtok, url: "https://example.com/vendor-a/pricing", retrieved_at: "2026-12-20"}
+      - {field: benchmark_signal, url: "https://example.com/leaderboard", retrieved_at: "2026-10-01"}
+  - id: vendor-b-medium
+    vendor: Vendor B
+    status: ga
+    price_per_mtok: {input: 1.5, output: 8.0, currency: EUR}
+    context_tokens: 200000
+    regions: [us, eu]
+    capabilities: [tool_use, vision, structured_output]
+    benchmark_signal: 4
+    tool_use_reliability: 3
+    latency_p50_s: 3.5
+    sources:
+      - {field: price_per_mtok, url: "https://example.com/vendor-b/pricing", retrieved_at: "2026-12-20"}
+  - id: vendor-c-small
+    vendor: Vendor C
+    status: ga
+    price_per_mtok: {input: 0.3, output: 1.2, currency: EUR}
+    context_tokens: 128000
+    regions: [us]
+    capabilities: [tool_use, structured_output]
+    benchmark_signal: 3
+    tool_use_reliability: 3
+    latency_p50_s: 1.5
+    sources:
+      - {field: price_per_mtok, url: "https://example.com/vendor-c/pricing", retrieved_at: "2026-12-20"}
+  - id: vendor-b-next
+    vendor: Vendor B
+    status: preview
+    price_per_mtok: {input: 2.0, output: 9.0, currency: EUR}
+    context_tokens: 500000
+    regions: [us]
+    capabilities: [tool_use, vision, structured_output]
+    benchmark_signal: 5
+    tool_use_reliability: 4
+    sources:
+      - {field: status, url: "https://example.com/vendor-b/models", retrieved_at: "2026-12-20"}

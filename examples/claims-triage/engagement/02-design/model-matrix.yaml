@@ -1,0 +1,28 @@
+# Fictional example: model selection for UC-01
+use_case: UC-01 Claims intake triage
+volume_per_month: 4120            # ARD §5.1 (claims system logs)
+tokens_per_case: {input: 12000, output: 1500, source: "estimate from 10 sample claims, to replace with pilot"}
+constraints:
+  allowed_vendors: [Vendor A, Vendor B, Vendor C]
+  required_regions: [eu]          # ARD §6: data stays in the EU
+  min_context_tokens: 100000
+  required_capabilities: [tool_use, vision]
+  exclude_status: [preview, deprecated]
+weights:
+  quality_client_cases: 0.35
+  benchmark_signal: 0.10
+  tool_use_reliability: 0.15
+  cost_per_case: 0.20
+  latency_p50_s: 0.10
+  vendor_terms: 0.10
+weights_locked: {by: "COO and Head of Claims Operations", date: "2026-12-21"}
+vendor_terms: {vendor-a-large: 4, vendor-a-medium: 4, vendor-b-medium: 3}
+pilot:
+  sample_size: 80
+  results:
+    vendor-a-large:  {accuracy: 0.93, latency_p50_s: 8.5, input_tokens: 11800, output_tokens: 1400}
+    vendor-a-medium: {accuracy: 0.90, latency_p50_s: 3.8, input_tokens: 11800, output_tokens: 1300}
+    vendor-b-medium: {accuracy: 0.84, latency_p50_s: 3.2, input_tokens: 12500, output_tokens: 1600}
+roles:
+  extractor: vendor-a-medium
+  judge: vendor-a-large

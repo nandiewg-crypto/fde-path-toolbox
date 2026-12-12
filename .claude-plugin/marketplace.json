@@ -8,7 +8,7 @@
       "name": "fde-toolbox",
       "source": "./",
       "description": "Forward Deployed Engineer path and toolbox: step-by-step skills to take an enterprise AI agent from idea to production.",
-      "version": "0.2.0"
+      "version": "0.3.0"
     }
   ]
 }

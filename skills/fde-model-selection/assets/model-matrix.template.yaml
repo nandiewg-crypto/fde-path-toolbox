@@ -1,0 +1,24 @@
+# Model selection matrix: engagement/02-design/model-matrix.yaml
+use_case: UC-XX
+volume_per_month: null            # from ARD §5.1 baseline
+tokens_per_case: {input: null, output: null, source: "pilot | estimate"}
+constraints:
+  allowed_vendors: []             # empty = all
+  required_regions: []            # e.g. ["eu"]
+  min_context_tokens: 0
+  required_capabilities: []       # e.g. ["tool_use", "vision"]
+  exclude_status: ["preview", "deprecated"]
+weights:                          # sum = 1; agreed with the client BEFORE scores are shown
+  quality_client_cases: 0.35
+  benchmark_signal: 0.10
+  tool_use_reliability: 0.15
+  cost_per_case: 0.20
+  latency_p50_s: 0.10
+  vendor_terms: 0.10
+weights_locked: {by: null, date: null}
+vendor_terms: {}                  # model_id: 1-5 (procurement / legal)
+pilot:                            # results on the client's own cases
+  sample_size: null
+  results: {}                     # model_id: {accuracy: 0.0-1.0, latency_p50_s: 0.0, input_tokens: 0, output_tokens: 0}
+roles:                            # optional tiering: which model for which step
+  default: null

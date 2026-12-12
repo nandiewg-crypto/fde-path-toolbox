@@ -9,7 +9,7 @@ The path follows the **5 phases and 13 steps** of Anthropic's forward deployed e
 
 One source of truth, installable in **Claude** (Claude Code, Claude apps), **OpenAI** (Codex, ChatGPT) and **Google** (Gemini CLI).
 
-> **Status: v0.2.0.** Steps 01 and 02 are built and tested. Steps 03–13 have draft guides; their tools are being designed step by step (see [Build method](#build-method)).
+> **Status: v0.3.0.** Steps 01 to 03 are built and tested. Steps 04–13 have draft guides; their tools are being designed step by step (see [Build method](#build-method)).
 
 ---
 
@@ -19,7 +19,7 @@ One source of truth, installable in **Claude** (Claude Code, Claude apps), **Ope
 |---|---|---|---|
 | **1 · Prioritize** | [01 Prioritize the use case](path/01-prioritize-use-case.md) | `fde-agent-shaping` · readiness checklist · `fde-roadmap` | ✅ Built |
 | **2 · Discover & design** | [02 Discover the use case](path/02-discover-use-case.md) | `fde-ard-writer` · `fde-intent-note` | ✅ Built |
-| | [03 Design the agent architecture](path/03-design-agent-architecture.md) | to be chosen | 📝 Draft |
+| | [03 Design the agent architecture](path/03-design-agent-architecture.md) | `fde-target-state` · `fde-model-selection` | ✅ Built |
 | | [04 Design the agent platform](path/04-design-agent-platform.md) | to be chosen | 📝 Draft |
 | | [05 Design the acceptance criteria](path/05-design-acceptance-criteria.md) | to be chosen | 📝 Draft |
 | **3 · Build, evaluate & prove in production** | [06 Build the agent prototype](path/06-build-prototype.md) | to be chosen | 📝 Draft |
@@ -72,6 +72,15 @@ python ../../../../skills/fde-roadmap/scripts/build_kanban.py triage.json --case
 | [`fde-intent-note`](skills/fde-intent-note/SKILL.md) | Skill + subagent | Claude Sonnet 5.5 | Writes the one-page **Deployment Intent Note** from the DRI-reviewed ARD and the findings; checks one page, seven sections, a dated decision and that **every figure is traceable** |
 
 Both output Markdown, plus a Doc on Claude.
+
+## Step 03 at a glance
+
+**Goal:** target-state workflow validated by SMEs with nothing silently dropped, the simplest agentic pattern that holds, human review points seen by risk, and a model choice decided on the client's own cases.
+
+| Tool | Type | Model | What it does |
+|---|---|---|---|
+| [`fde-target-state`](skills/fde-target-state/SKILL.md) | Skill + subagent | Claude Opus 5.5 | Redesigns the workflow from the ARD; code / agent / human review / human per step; climbs the **pattern ladder** only as far as needed; blocks design on open contradictions; checks every current step is mapped or dropped with an approver; renders the architecture document with a **Mermaid diagram** (Whiteboard on Claude) |
+| [`fde-model-selection`](skills/fde-model-selection/SKILL.md) | Skill + subagent | Claude Sonnet 5.5 | **Live LLM watch** on the web (sourced, dated catalogue); client constraints filter first; weights **locked before scores**; cost per case and per month at real volume; weighted matrix, **provisional until a pilot on client cases**; weekly watch prompt for a scheduled task with a catalogue diff |
 
 ---
 
