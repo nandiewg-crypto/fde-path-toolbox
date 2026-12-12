@@ -1,11 +1,58 @@
 [
   {
     "args": {
-      "policy_id": "example",
-      "event_date": "example"
+      "policy_id": "P-881",
+      "event_date": "2026-11-03"
     },
     "response": {
-      "note": "replace with a recorded response: active (bool), covered_perils[], exclusions[]"
+      "active": true,
+      "covered_perils": [
+        "water",
+        "fire",
+        "theft",
+        "storm"
+      ],
+      "exclusions": []
+    }
+  },
+  {
+    "args": {
+      "policy_id": "P-412",
+      "event_date": "2026-11-20"
+    },
+    "response": {
+      "active": true,
+      "covered_perils": [
+        "water",
+        "fire",
+        "storm"
+      ],
+      "exclusions": []
+    }
+  },
+  {
+    "args": {
+      "policy_id": "P-907",
+      "event_date": "2026-12-01"
+    },
+    "response": {
+      "active": true,
+      "covered_perils": [
+        "water",
+        "fire"
+      ],
+      "exclusions": []
+    }
+  },
+  {
+    "args": {
+      "policy_id": "P-130",
+      "event_date": "2026-12-04"
+    },
+    "response": {
+      "active": false,
+      "covered_perils": [],
+      "exclusions": []
     }
   },
   {

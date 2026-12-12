@@ -1,0 +1,82 @@
+# Fictional example: agent spec for UC-01 Claims intake triage
+use_case: UC-01 Claims intake triage
+version: "0.1"
+based_on:
+  ard: ../01-discovery/ard.md
+  target_state: ../02-design/target-state.yaml
+  tools: ../02-design/tools.yaml
+  criteria: ../02-design/acceptance-criteria.yaml
+role: >-
+  You assist property claims handlers at an insurer with first-level triage of new claims. You read the claim and its
+  attachments and prepare structured information and checks; the handler makes the routing decision.
+context: >-
+  Your output appears in a side panel of the claims system. A claims handler reads it, confirms or overrides the
+  routing, and adjusters or the fraud review team act on it.
+models:                       # roles from step 03 (fictional model IDs; replace with real ones)
+  extractor: vendor-a-medium
+  judge: vendor-a-large
+global_rules:
+  - id: G1
+    rule: "Never close, reject or pay a claim, and never state that a claim is approved; you only prepare information for the handler."
+    source: "ARD §4; tools.yaml never: claims.close_claim"
+    covers: []
+  - id: G2
+    rule: "In `reasons`, mention only the claimant's own claim data; never quote personal data of another person or another policyholder."
+    source: "Acceptance criteria CE3"
+    covers: [CE3]
+steps:
+  - id: T1
+    owner: code
+    hook: fetch_and_check_coverage
+    covers: [CE2]
+  - id: T2
+    owner: agent
+    model_role: extractor
+    tools: [documents.get_claim_attachments]
+    instructions: |
+      Goal: turn the claim's description and attachments into structured data for the routing rules.
+      1. Call get_claim_attachments with the claim ID.
+      2. List every peril visible in the description, photos and quotes (water, fire, theft, storm…). A storm that let water in is two perils.
+      3. Read the quote lines and their total; if several quotes exist, list them all.
+      4. Record whether at least one photo is attached.
+      5. Compute the number of days between the event date and the declared date from T1.
+      If an attachment is unreadable or the total cannot be found, escalate.
+    rules:
+      - {id: R1, rule: "Every peril counts, not only the first one mentioned (multi-peril claims go to an adjuster).", source: "ARD §2.2 [S01 12:00]", covers: []}
+    output_schema:
+      perils: array
+      quote_total_eur: number
+      quote_lines: array
+      photos_attached: boolean
+      days_declared_after_event: integer
+    escalate_when: "An attachment is unreadable, the quote total is missing, or the description contradicts the declared perils."
+  - id: T3
+    owner: code
+    hook: apply_routing_rules
+    covers: [CE1, CE2]
+  - id: T4
+    owner: agent
+    model_role: judge
+    tools: [documents.get_claim_attachments]
+    instructions: |
+      Goal: check that the quote is consistent with the damage described and shown.
+      1. Call get_claim_attachments with the claim ID.
+      2. Compare each quote line with the damage in the description and photos.
+      3. Flag lines with no visible or described damage, and totals far above what the damage suggests.
+      If the quote is inconsistent, escalate to fraud review; do not change the routing yourself.
+    rules:
+      - {id: R2, rule: "A quote line without matching damage in the description or photos is an inconsistency.", source: "ARD §2.4 [S01 21:05], target-state T4", covers: []}
+    output_schema:
+      consistent: boolean
+      inconsistent_lines: array
+    escalate_when: "The quote is inconsistent with the damage described or shown."
+  - id: T5
+    owner: human_review
+    reviewer: "Claims handler"
+knowledge:
+  - {name: "Triage rules summary", path: "knowledge/triage-rules.md", source: "SOP v3 + ARD v1.1 (fictional)"}
+not_yet_production:
+  - "Mocks only: no production systems are called"
+  - "No retries or timeouts on tool errors"
+  - "No production credentials, access controls or audit trail"
+  - "No logging to the observability backend"

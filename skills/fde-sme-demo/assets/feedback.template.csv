@@ -1,0 +1,3 @@
+case_id,step,sme_role,verdict,sme_expected,rationale,ard_ref,severity
+C-0000,T3,Senior claims handler,ok,,,,
+C-0000,T2,Senior claims handler,wrong,"{""perils"": [""storm"", ""water""]}",Water came in through the roof: two perils,ARD 2.2,major

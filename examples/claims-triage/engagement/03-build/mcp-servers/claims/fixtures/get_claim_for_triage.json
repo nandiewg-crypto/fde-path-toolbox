@@ -1,11 +1,87 @@
 [
   {
     "args": {
-      "claim_id": "example"
+      "claim_id": "C-1042"
     },
     "response": {
-      "note": "replace with a recorded response: claim_id, policy_id, event_date, perils[], amount, attachment_ids[]"
+      "claim_id": "C-1042",
+      "policy_id": "P-881",
+      "event_date": "2026-11-03",
+      "declared_date": "2026-11-05",
+      "address_id": "A-17",
+      "perils": [
+        "water"
+      ],
+      "amount": 640,
+      "attachment_ids": [
+        "A1",
+        "A2"
+      ]
     }
+  },
+  {
+    "args": {
+      "claim_id": "C-2077"
+    },
+    "response": {
+      "claim_id": "C-2077",
+      "policy_id": "P-412",
+      "event_date": "2026-11-20",
+      "declared_date": "2026-11-21",
+      "address_id": "A-52",
+      "perils": [
+        "storm"
+      ],
+      "amount": 2300,
+      "attachment_ids": [
+        "A3",
+        "A4"
+      ]
+    }
+  },
+  {
+    "args": {
+      "claim_id": "C-3310"
+    },
+    "response": {
+      "claim_id": "C-3310",
+      "policy_id": "P-907",
+      "event_date": "2026-12-01",
+      "declared_date": "2026-12-02",
+      "address_id": "A-99",
+      "perils": [
+        "water"
+      ],
+      "amount": 820,
+      "attachment_ids": [
+        "A5"
+      ]
+    }
+  },
+  {
+    "args": {
+      "claim_id": "C-4001"
+    },
+    "response": {
+      "claim_id": "C-4001",
+      "policy_id": "P-130",
+      "event_date": "2026-12-04",
+      "declared_date": "2026-12-05",
+      "address_id": "A-08",
+      "perils": [
+        "theft"
+      ],
+      "amount": 450,
+      "attachment_ids": [
+        "A6"
+      ]
+    }
+  },
+  {
+    "args": {
+      "claim_id": "C-0000"
+    },
+    "error": "claim not found"
   },
   {
     "default": true,

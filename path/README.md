@@ -17,7 +17,8 @@ Every step guide has the same shape: **Why** · **Goals** · **What the FDE does
 | 03 | ✅ built: fde-target-state, fde-model-selection |
 | 04 | ✅ built: fde-mcp-designer, fde-mcp-scaffolder, security & runtime checklist |
 | 05 | ✅ built: fde-acceptance-criteria, fde-eval-bridge |
-| 06–13 | 📝 draft text, tools to be chosen |
+| 06 | ✅ built: fde-agent-spec, fde-prototype-runner, fde-sme-demo |
+| 07–13 | 📝 draft text, tools to be chosen |
 
 | Phase | Step | Exit gate | Tools |
 |---|---|---|---|
@@ -26,7 +27,7 @@ Every step guide has the same shape: **Why** · **Goals** · **What the FDE does
 | | [03 Design the agent architecture](03-design-agent-architecture.md) | SMEs validate target state; model shortlist with locked weights | `fde-target-state`, `fde-model-selection` |
 | | [04 Design the agent platform](04-design-agent-platform.md) | Catalogue covers target state; platform approved by IT and security; hosting decided | `fde-mcp-designer`, `fde-mcp-scaffolder`, checklist |
 | | [05 Design the acceptance criteria](05-design-acceptance-criteria.md) | Criteria signed and locked; every criterion has an eval | `fde-acceptance-criteria`, `fde-eval-bridge` |
-| 3. Build, evaluate, prove | [06 Build the agent prototype](06-build-prototype.md) | SME demo feedback captured | _to be chosen_ |
+| 3. Build, evaluate, prove | [06 Build the agent prototype](06-build-prototype.md) | SMEs saw the agent on real cases; feedback turned into eval cases | `fde-agent-spec`, `fde-prototype-runner`, `fde-sme-demo` |
 | | [07 Create the evals](07-create-evals.md) | Golden + held-out sets frozen, graders pass the null-baseline gate | _to be chosen_ |
 | | [08 Hillclimb on the evals](08-hillclimb.md) | Criteria met on golden set, or stop rule hit | _to be chosen_ |
 | | [09 Set up the prod environment](09-prod-environment.md) | Smoke test passes all four layers | _to be chosen_ |

@@ -1,3 +1,4 @@
 pyyaml>=6
 python-pptx>=1.0
 mcp>=1.0  # generated MCP servers (step 04)
+# optional, per prototype provider (step 06): anthropic, openai, google-genai

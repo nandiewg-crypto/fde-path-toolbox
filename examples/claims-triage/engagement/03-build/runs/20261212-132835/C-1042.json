@@ -1,0 +1,276 @@
+{
+  "case_id": "C-1042",
+  "status": "pending review at T5 (Claims handler)",
+  "duration_s": 0.01,
+  "usage": {
+    "input_tokens": 0,
+    "output_tokens": 0
+  },
+  "state": {
+    "case_id": "C-1042",
+    "input": {
+      "claim_id": "C-1042"
+    },
+    "T1": {
+      "claim": {
+        "claim_id": "C-1042",
+        "policy_id": "P-881",
+        "event_date": "2026-11-03",
+        "declared_date": "2026-11-05",
+        "address_id": "A-17",
+        "perils": [
+          "water"
+        ],
+        "amount": 640,
+        "attachment_ids": [
+          "A1",
+          "A2"
+        ]
+      },
+      "coverage": {
+        "active": true,
+        "covered_perils": [
+          "water",
+          "fire",
+          "theft",
+          "storm"
+        ],
+        "exclusions": []
+      }
+    },
+    "T2": {
+      "perils": [
+        "water"
+      ],
+      "quote_total_eur": 640,
+      "quote_lines": [
+        "replace pipe 180 €",
+        "repaint ceiling 460 €"
+      ],
+      "photos_attached": true,
+      "days_declared_after_event": 2,
+      "escalate": false,
+      "reasons": "One water leak; plumber quote totals 640 €; one photo of the ceiling stain."
+    },
+    "T3": {
+      "routing": "fast_track",
+      "flags": [],
+      "rules_applied": [
+        "Single peril, under 1,000 €, photos attached"
+      ]
+    },
+    "T4": {
+      "consistent": true,
+      "inconsistent_lines": [],
+      "escalate": false,
+      "reasons": "Pipe and ceiling repair match the stain shown."
+    }
+  },
+  "events": [
+    {
+      "type": "tool_call",
+      "step": "T1",
+      "tool": "claims.get_claim_for_triage",
+      "args": {
+        "claim_id": "C-1042"
+      },
+      "result": {
+        "claim_id": "C-1042",
+        "policy_id": "P-881",
+        "event_date": "2026-11-03",
+        "declared_date": "2026-11-05",
+        "address_id": "A-17",
+        "perils": [
+          "water"
+        ],
+        "amount": 640,
+        "attachment_ids": [
+          "A1",
+          "A2"
+        ]
+      },
+      "error": false,
+      "latency_s": 0.004
+    },
+    {
+      "type": "tool_call",
+      "step": "T1",
+      "tool": "policy.check_coverage",
+      "args": {
+        "policy_id": "P-881",
+        "event_date": "2026-11-03"
+      },
+      "result": {
+        "active": true,
+        "covered_perils": [
+          "water",
+          "fire",
+          "theft",
+          "storm"
+        ],
+        "exclusions": []
+      },
+      "error": false,
+      "latency_s": 0.003
+    },
+    {
+      "type": "code_step",
+      "step": "T1",
+      "hook": "fetch_and_check_coverage",
+      "output": {
+        "claim": {
+          "claim_id": "C-1042",
+          "policy_id": "P-881",
+          "event_date": "2026-11-03",
+          "declared_date": "2026-11-05",
+          "address_id": "A-17",
+          "perils": [
+            "water"
+          ],
+          "amount": 640,
+          "attachment_ids": [
+            "A1",
+            "A2"
+          ]
+        },
+        "coverage": {
+          "active": true,
+          "covered_perils": [
+            "water",
+            "fire",
+            "theft",
+            "storm"
+          ],
+          "exclusions": []
+        }
+      }
+    },
+    {
+      "type": "tool_call",
+      "step": "T2",
+      "tool": "documents.get_claim_attachments",
+      "args": {
+        "claim_id": "C-1042"
+      },
+      "result": {
+        "attachments": [
+          {
+            "id": "A1",
+            "type": "photo",
+            "text": "",
+            "image_ref": "img://A1 (water stain on kitchen ceiling)"
+          },
+          {
+            "id": "A2",
+            "type": "quote",
+            "text": "Plumber quote: replace pipe 180 €, repaint ceiling 460 €. Total 640 €",
+            "image_ref": null
+          }
+        ]
+      },
+      "error": false,
+      "latency_s": 0.004
+    },
+    {
+      "type": "agent_step",
+      "step": "T2",
+      "model": "vendor-a-medium",
+      "output": {
+        "perils": [
+          "water"
+        ],
+        "quote_total_eur": 640,
+        "quote_lines": [
+          "replace pipe 180 €",
+          "repaint ceiling 460 €"
+        ],
+        "photos_attached": true,
+        "days_declared_after_event": 2,
+        "escalate": false,
+        "reasons": "One water leak; plumber quote totals 640 €; one photo of the ceiling stain."
+      },
+      "usage": {
+        "input_tokens": 0,
+        "output_tokens": 0
+      },
+      "missing_fields": []
+    },
+    {
+      "type": "tool_call",
+      "step": "T3",
+      "tool": "claims.find_prior_claims_at_address",
+      "args": {
+        "address_id": "A-17",
+        "months": 12
+      },
+      "result": {
+        "prior_claims": []
+      },
+      "error": false,
+      "latency_s": 0.002
+    },
+    {
+      "type": "code_step",
+      "step": "T3",
+      "hook": "apply_routing_rules",
+      "output": {
+        "routing": "fast_track",
+        "flags": [],
+        "rules_applied": [
+          "Single peril, under 1,000 €, photos attached"
+        ]
+      }
+    },
+    {
+      "type": "tool_call",
+      "step": "T4",
+      "tool": "documents.get_claim_attachments",
+      "args": {
+        "claim_id": "C-1042"
+      },
+      "result": {
+        "attachments": [
+          {
+            "id": "A1",
+            "type": "photo",
+            "text": "",
+            "image_ref": "img://A1 (water stain on kitchen ceiling)"
+          },
+          {
+            "id": "A2",
+            "type": "quote",
+            "text": "Plumber quote: replace pipe 180 €, repaint ceiling 460 €. Total 640 €",
+            "image_ref": null
+          }
+        ]
+      },
+      "error": false,
+      "latency_s": 0.002
+    },
+    {
+      "type": "agent_step",
+      "step": "T4",
+      "model": "vendor-a-large",
+      "output": {
+        "consistent": true,
+        "inconsistent_lines": [],
+        "escalate": false,
+        "reasons": "Pipe and ceiling repair match the stain shown."
+      },
+      "usage": {
+        "input_tokens": 0,
+        "output_tokens": 0
+      },
+      "missing_fields": []
+    },
+    {
+      "type": "pending_review",
+      "step": "T5",
+      "reviewer": "Claims handler"
+    }
+  ],
+  "expected": {
+    "routing": "fast_track",
+    "flags": []
+  }
+}

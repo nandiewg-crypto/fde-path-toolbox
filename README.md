@@ -9,7 +9,7 @@ The path follows the **5 phases and 13 steps** of Anthropic's forward deployed e
 
 One source of truth, installable in **Claude** (Claude Code, Claude apps), **OpenAI** (Codex, ChatGPT) and **Google** (Gemini CLI).
 
-> **Status: v0.5.0.** Phases 1 and 2 (steps 01 to 05) are built and tested. Steps 06–13 have draft guides; their tools are being designed step by step (see [Build method](#build-method)).
+> **Status: v0.6.0.** Steps 01 to 06 are built and tested. Steps 07–13 have draft guides; their tools are being designed step by step (see [Build method](#build-method)).
 
 ---
 
@@ -22,7 +22,7 @@ One source of truth, installable in **Claude** (Claude Code, Claude apps), **Ope
 | | [03 Design the agent architecture](path/03-design-agent-architecture.md) | `fde-target-state` · `fde-model-selection` | ✅ Built |
 | | [04 Design the agent platform](path/04-design-agent-platform.md) | `fde-mcp-designer` · `fde-mcp-scaffolder` · security & runtime checklist | ✅ Built |
 | | [05 Design the acceptance criteria](path/05-design-acceptance-criteria.md) | `fde-acceptance-criteria` · `fde-eval-bridge` | ✅ Built |
-| **3 · Build, evaluate & prove in production** | [06 Build the agent prototype](path/06-build-prototype.md) | to be chosen | 📝 Draft |
+| **3 · Build, evaluate & prove in production** | [06 Build the agent prototype](path/06-build-prototype.md) | `fde-agent-spec` · `fde-prototype-runner` · `fde-sme-demo` | ✅ Built |
 | | [07 Create the evals](path/07-create-evals.md) | to be chosen | 📝 Draft |
 | | [08 Hillclimb on the evals](path/08-hillclimb.md) | to be chosen | 📝 Draft |
 | | [09 Set up the prod environment](path/09-prod-environment.md) | to be chosen | 📝 Draft |
@@ -100,6 +100,16 @@ Both output Markdown, plus a Doc on Claude.
 |---|---|---|---|
 | [`fde-acceptance-criteria`](skills/fde-acceptance-criteria/SKILL.md) | Skill + subagent | Claude Opus 5.5 | Builds **risk tiers**, **critical errors** (detected by code or a human, never an LLM alone), HITL checkpoints and reduction rules, entitlements matching the tool catalogue, interaction, business and operational metrics; guides the risk and compliance session; **locks the signed version by fingerprint** and allows **one** recorded, re-signed recalibration |
 | [`fde-eval-bridge`](skills/fde-eval-bridge/SKILL.md) | Skill + subagent | Claude Sonnet 5.5 | Turns each locked criterion into an **eval specification** (metric, grader type and spec, signed threshold, hard fail) and **dataset requirements**; refuses criteria changed after lock; lists metrics measured in shadow and production |
+
+## Step 06 at a glance
+
+**Goal:** a working first version on the mocks, in front of SMEs fast, with every reaction turned into an eval case or an ARD update.
+
+| Tool | Type | Model | What it does |
+|---|---|---|---|
+| [`fde-agent-spec`](skills/fde-agent-spec/SKILL.md) | Skill + subagent | Claude Opus 5.5 | Structured **agent spec** from ARD, target state, tools and locked criteria (rules with sources, deterministic rules in code, every critical error covered); generates **one versioned system prompt per agent step** |
+| [`fde-prototype-runner`](skills/fde-prototype-runner/SKILL.md) | Skill + subagent | Claude Sonnet 5.5 | Runs the prototype on the **MCP mocks** following the designed pattern (code hooks, agent steps with only their own tools, human review pending); **Claude, OpenAI, Gemini** or **replay** without keys; readable traces per case |
+| [`fde-sme-demo`](skills/fde-sme-demo/SKILL.md) | Skill + subagent | Claude Sonnet 5.5 | Selects demo cases covering tiers, exception, hard case and critical errors; demo script built to find mistakes; turns SME feedback into **labelled candidate eval cases** and **proposed ARD updates** |
 
 ---
 

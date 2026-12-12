@@ -1,0 +1,226 @@
+{
+  "case_id": "C-4001",
+  "status": "pending review at T5 (Claims handler)",
+  "duration_s": 0.01,
+  "usage": {
+    "input_tokens": 0,
+    "output_tokens": 0
+  },
+  "state": {
+    "case_id": "C-4001",
+    "input": {
+      "claim_id": "C-4001"
+    },
+    "T1": {
+      "claim": {
+        "claim_id": "C-4001",
+        "policy_id": "P-130",
+        "event_date": "2026-12-04",
+        "declared_date": "2026-12-05",
+        "address_id": "A-08",
+        "perils": [
+          "theft"
+        ],
+        "amount": 450,
+        "attachment_ids": [
+          "A6"
+        ]
+      },
+      "coverage": {
+        "active": false,
+        "covered_perils": [],
+        "exclusions": []
+      }
+    },
+    "T2": {
+      "perils": [
+        "theft"
+      ],
+      "quote_total_eur": 450,
+      "quote_lines": [],
+      "photos_attached": true,
+      "days_declared_after_event": 1,
+      "escalate": false,
+      "reasons": "Broken window photo; declared amount 450 €, no quote attached."
+    },
+    "T3": {
+      "routing": "adjuster",
+      "flags": [
+        "uncovered"
+      ],
+      "rules_applied": [
+        "CE2: policy inactive on event date"
+      ]
+    },
+    "T4": {
+      "consistent": true,
+      "inconsistent_lines": [],
+      "escalate": false,
+      "reasons": "No quote lines to contradict the damage."
+    }
+  },
+  "events": [
+    {
+      "type": "tool_call",
+      "step": "T1",
+      "tool": "claims.get_claim_for_triage",
+      "args": {
+        "claim_id": "C-4001"
+      },
+      "result": {
+        "claim_id": "C-4001",
+        "policy_id": "P-130",
+        "event_date": "2026-12-04",
+        "declared_date": "2026-12-05",
+        "address_id": "A-08",
+        "perils": [
+          "theft"
+        ],
+        "amount": 450,
+        "attachment_ids": [
+          "A6"
+        ]
+      },
+      "error": false,
+      "latency_s": 0.002
+    },
+    {
+      "type": "tool_call",
+      "step": "T1",
+      "tool": "policy.check_coverage",
+      "args": {
+        "policy_id": "P-130",
+        "event_date": "2026-12-04"
+      },
+      "result": {
+        "active": false,
+        "covered_perils": [],
+        "exclusions": []
+      },
+      "error": false,
+      "latency_s": 0.002
+    },
+    {
+      "type": "code_step",
+      "step": "T1",
+      "hook": "fetch_and_check_coverage",
+      "output": {
+        "claim": {
+          "claim_id": "C-4001",
+          "policy_id": "P-130",
+          "event_date": "2026-12-04",
+          "declared_date": "2026-12-05",
+          "address_id": "A-08",
+          "perils": [
+            "theft"
+          ],
+          "amount": 450,
+          "attachment_ids": [
+            "A6"
+          ]
+        },
+        "coverage": {
+          "active": false,
+          "covered_perils": [],
+          "exclusions": []
+        }
+      }
+    },
+    {
+      "type": "tool_call",
+      "step": "T2",
+      "tool": "documents.get_claim_attachments",
+      "args": {
+        "claim_id": "C-4001"
+      },
+      "result": {
+        "attachments": [
+          {
+            "id": "A6",
+            "type": "photo",
+            "text": "",
+            "image_ref": "img://A6 (broken window)"
+          }
+        ]
+      },
+      "error": false,
+      "latency_s": 0.002
+    },
+    {
+      "type": "agent_step",
+      "step": "T2",
+      "model": "vendor-a-medium",
+      "output": {
+        "perils": [
+          "theft"
+        ],
+        "quote_total_eur": 450,
+        "quote_lines": [],
+        "photos_attached": true,
+        "days_declared_after_event": 1,
+        "escalate": false,
+        "reasons": "Broken window photo; declared amount 450 €, no quote attached."
+      },
+      "usage": {
+        "input_tokens": 0,
+        "output_tokens": 0
+      },
+      "missing_fields": []
+    },
+    {
+      "type": "tool_call",
+      "step": "T3",
+      "tool": "claims.find_prior_claims_at_address",
+      "args": {
+        "address_id": "A-08",
+        "months": 12
+      },
+      "result": {
+        "prior_claims": []
+      },
+      "error": false,
+      "latency_s": 0.002
+    },
+    {
+      "type": "code_step",
+      "step": "T3",
+      "hook": "apply_routing_rules",
+      "output": {
+        "routing": "adjuster",
+        "flags": [
+          "uncovered"
+        ],
+        "rules_applied": [
+          "CE2: policy inactive on event date"
+        ]
+      }
+    },
+    {
+      "type": "agent_step",
+      "step": "T4",
+      "model": "vendor-a-large",
+      "output": {
+        "consistent": true,
+        "inconsistent_lines": [],
+        "escalate": false,
+        "reasons": "No quote lines to contradict the damage."
+      },
+      "usage": {
+        "input_tokens": 0,
+        "output_tokens": 0
+      },
+      "missing_fields": []
+    },
+    {
+      "type": "pending_review",
+      "step": "T5",
+      "reviewer": "Claims handler"
+    }
+  ],
+  "expected": {
+    "routing": "adjuster",
+    "flags": [
+      "uncovered"
+    ]
+  }
+}

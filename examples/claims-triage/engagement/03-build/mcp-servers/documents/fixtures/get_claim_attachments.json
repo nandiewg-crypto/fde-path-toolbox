@@ -1,16 +1,80 @@
 [
   {
     "args": {
-      "claim_id": "example"
+      "claim_id": "C-1042"
     },
     "response": {
-      "note": "replace with a recorded response: attachments[]: {id, type, text, image_ref}"
+      "attachments": [
+        {
+          "id": "A1",
+          "type": "photo",
+          "text": "",
+          "image_ref": "img://A1 (water stain on kitchen ceiling)"
+        },
+        {
+          "id": "A2",
+          "type": "quote",
+          "text": "Plumber quote: replace pipe 180 €, repaint ceiling 460 €. Total 640 €",
+          "image_ref": null
+        }
+      ]
+    }
+  },
+  {
+    "args": {
+      "claim_id": "C-2077"
+    },
+    "response": {
+      "attachments": [
+        {
+          "id": "A3",
+          "type": "photo",
+          "text": "",
+          "image_ref": "img://A3 (roof tiles missing, water in attic)"
+        },
+        {
+          "id": "A4",
+          "type": "quote",
+          "text": "Roofer: tiles 1,400 €; attic insulation water damage 900 €. Total 2,300 €",
+          "image_ref": null
+        }
+      ]
+    }
+  },
+  {
+    "args": {
+      "claim_id": "C-3310"
+    },
+    "response": {
+      "attachments": [
+        {
+          "id": "A5",
+          "type": "quote",
+          "text": "Full bathroom renovation 820 €",
+          "image_ref": null
+        }
+      ]
+    }
+  },
+  {
+    "args": {
+      "claim_id": "C-4001"
+    },
+    "response": {
+      "attachments": [
+        {
+          "id": "A6",
+          "type": "photo",
+          "text": "",
+          "image_ref": "img://A6 (broken window)"
+        }
+      ]
     }
   },
   {
     "default": true,
     "response": {
-      "status": "not_found"
+      "attachments": []
     }
   }
 ]

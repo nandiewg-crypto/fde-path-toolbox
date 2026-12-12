@@ -1,0 +1,42 @@
+# Agent spec: engagement/03-build/agent-spec.yaml
+use_case: UC-XX
+version: "0.1"
+based_on:
+  ard: ../01-discovery/ard.md            # ARD version used
+  target_state: ../02-design/target-state.yaml
+  tools: ../02-design/tools.yaml
+  criteria: ../02-design/acceptance-criteria.yaml   # locked; fingerprint checked
+role: "Who the agent is and for whom it works, in one paragraph"
+context: "Who receives the output, in which tool, what happens next"
+models:                                  # roles from step 03 model selection
+  default: null
+global_rules:                            # always-on guardrails, all agent steps
+  - id: G1
+    rule: "Never close, reject or pay a claim; recommend only"
+    source: "ARD §4"
+    covers: []                           # critical error IDs this rule prevents (e.g. [CE1])
+steps:                                   # same IDs and owners as target-state.yaml, in execution order
+  - id: T1
+    owner: code
+    hook: fetch_and_check_coverage       # function in hooks.py
+    covers: []
+  - id: T2
+    owner: agent
+    model_role: default
+    tools: []                            # subset of this step's tools in target-state.yaml
+    instructions: |
+      Step-by-step procedure, in the SOP's order, written as instructions.
+    rules:
+      - {id: R1, rule: "", source: "ARD §2.2", covers: []}
+    output_schema:                       # JSON fields the step must return
+      field_name: string
+    escalate_when: "Condition that makes the agent stop and hand over"
+  - id: T5
+    owner: human_review
+    reviewer: "Claims handler"
+knowledge:                               # files loaded as reference (versioned)
+  - {name: "SOP", path: "knowledge/sop.md", source: "Confluence SOP v3"}
+not_yet_production:                      # what the prototype deliberately does not do
+  - "Retries and timeouts on tool errors"
+  - "Production credentials and access controls"
+  - "Logging to the observability backend"

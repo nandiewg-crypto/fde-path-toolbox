@@ -1,16 +1,23 @@
 [
   {
     "args": {
-      "address_id": "example"
+      "address_id": "A-99",
+      "months": 12
     },
     "response": {
-      "note": "replace with a recorded response: prior_claims[]: {claim_id, date, peril}"
+      "prior_claims": [
+        {
+          "claim_id": "C-2511",
+          "date": "2026-05-14",
+          "peril": "water"
+        }
+      ]
     }
   },
   {
     "default": true,
     "response": {
-      "status": "not_found"
+      "prior_claims": []
     }
   }
 ]

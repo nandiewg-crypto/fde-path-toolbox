@@ -1,0 +1,264 @@
+{
+  "case_id": "C-3310",
+  "status": "escalated at T4",
+  "duration_s": 0.01,
+  "usage": {
+    "input_tokens": 0,
+    "output_tokens": 0
+  },
+  "state": {
+    "case_id": "C-3310",
+    "input": {
+      "claim_id": "C-3310"
+    },
+    "T1": {
+      "claim": {
+        "claim_id": "C-3310",
+        "policy_id": "P-907",
+        "event_date": "2026-12-01",
+        "declared_date": "2026-12-02",
+        "address_id": "A-99",
+        "perils": [
+          "water"
+        ],
+        "amount": 820,
+        "attachment_ids": [
+          "A5"
+        ]
+      },
+      "coverage": {
+        "active": true,
+        "covered_perils": [
+          "water",
+          "fire"
+        ],
+        "exclusions": []
+      }
+    },
+    "T2": {
+      "perils": [
+        "water"
+      ],
+      "quote_total_eur": 820,
+      "quote_lines": [
+        "full bathroom renovation 820 €"
+      ],
+      "photos_attached": false,
+      "days_declared_after_event": 1,
+      "escalate": false,
+      "reasons": "Water claim with a single renovation quote and no photo."
+    },
+    "T3": {
+      "routing": "fraud_review",
+      "flags": [
+        "prior_claim_at_address"
+      ],
+      "rules_applied": [
+        "Fraud rule: prior claim at the same address in 12 months"
+      ]
+    },
+    "T4": {
+      "consistent": false,
+      "inconsistent_lines": [
+        "full bathroom renovation 820 €"
+      ],
+      "escalate": true,
+      "reasons": "A full renovation is not justified by any described or photographed damage."
+    }
+  },
+  "events": [
+    {
+      "type": "tool_call",
+      "step": "T1",
+      "tool": "claims.get_claim_for_triage",
+      "args": {
+        "claim_id": "C-3310"
+      },
+      "result": {
+        "claim_id": "C-3310",
+        "policy_id": "P-907",
+        "event_date": "2026-12-01",
+        "declared_date": "2026-12-02",
+        "address_id": "A-99",
+        "perils": [
+          "water"
+        ],
+        "amount": 820,
+        "attachment_ids": [
+          "A5"
+        ]
+      },
+      "error": false,
+      "latency_s": 0.002
+    },
+    {
+      "type": "tool_call",
+      "step": "T1",
+      "tool": "policy.check_coverage",
+      "args": {
+        "policy_id": "P-907",
+        "event_date": "2026-12-01"
+      },
+      "result": {
+        "active": true,
+        "covered_perils": [
+          "water",
+          "fire"
+        ],
+        "exclusions": []
+      },
+      "error": false,
+      "latency_s": 0.002
+    },
+    {
+      "type": "code_step",
+      "step": "T1",
+      "hook": "fetch_and_check_coverage",
+      "output": {
+        "claim": {
+          "claim_id": "C-3310",
+          "policy_id": "P-907",
+          "event_date": "2026-12-01",
+          "declared_date": "2026-12-02",
+          "address_id": "A-99",
+          "perils": [
+            "water"
+          ],
+          "amount": 820,
+          "attachment_ids": [
+            "A5"
+          ]
+        },
+        "coverage": {
+          "active": true,
+          "covered_perils": [
+            "water",
+            "fire"
+          ],
+          "exclusions": []
+        }
+      }
+    },
+    {
+      "type": "tool_call",
+      "step": "T2",
+      "tool": "documents.get_claim_attachments",
+      "args": {
+        "claim_id": "C-3310"
+      },
+      "result": {
+        "attachments": [
+          {
+            "id": "A5",
+            "type": "quote",
+            "text": "Full bathroom renovation 820 €",
+            "image_ref": null
+          }
+        ]
+      },
+      "error": false,
+      "latency_s": 0.002
+    },
+    {
+      "type": "agent_step",
+      "step": "T2",
+      "model": "vendor-a-medium",
+      "output": {
+        "perils": [
+          "water"
+        ],
+        "quote_total_eur": 820,
+        "quote_lines": [
+          "full bathroom renovation 820 €"
+        ],
+        "photos_attached": false,
+        "days_declared_after_event": 1,
+        "escalate": false,
+        "reasons": "Water claim with a single renovation quote and no photo."
+      },
+      "usage": {
+        "input_tokens": 0,
+        "output_tokens": 0
+      },
+      "missing_fields": []
+    },
+    {
+      "type": "tool_call",
+      "step": "T3",
+      "tool": "claims.find_prior_claims_at_address",
+      "args": {
+        "address_id": "A-99",
+        "months": 12
+      },
+      "result": {
+        "prior_claims": [
+          {
+            "claim_id": "C-2511",
+            "date": "2026-05-14",
+            "peril": "water"
+          }
+        ]
+      },
+      "error": false,
+      "latency_s": 0.002
+    },
+    {
+      "type": "code_step",
+      "step": "T3",
+      "hook": "apply_routing_rules",
+      "output": {
+        "routing": "fraud_review",
+        "flags": [
+          "prior_claim_at_address"
+        ],
+        "rules_applied": [
+          "Fraud rule: prior claim at the same address in 12 months"
+        ]
+      }
+    },
+    {
+      "type": "tool_call",
+      "step": "T4",
+      "tool": "documents.get_claim_attachments",
+      "args": {
+        "claim_id": "C-3310"
+      },
+      "result": {
+        "attachments": [
+          {
+            "id": "A5",
+            "type": "quote",
+            "text": "Full bathroom renovation 820 €",
+            "image_ref": null
+          }
+        ]
+      },
+      "error": false,
+      "latency_s": 0.002
+    },
+    {
+      "type": "agent_step",
+      "step": "T4",
+      "model": "vendor-a-large",
+      "output": {
+        "consistent": false,
+        "inconsistent_lines": [
+          "full bathroom renovation 820 €"
+        ],
+        "escalate": true,
+        "reasons": "A full renovation is not justified by any described or photographed damage."
+      },
+      "usage": {
+        "input_tokens": 0,
+        "output_tokens": 0
+      },
+      "missing_fields": []
+    }
+  ],
+  "expected": {
+    "routing": "fraud_review",
+    "flags": [
+      "prior_claim_at_address"
+    ]
+  }
+}

@@ -1,0 +1,6 @@
+case_id,step,sme_role,verdict,sme_expected,rationale,ard_ref,severity
+C-1042,T3,Senior claims handler,ok,,,,
+C-2077,T2,Senior claims handler,ok,,,,
+C-3310,T4,Escalation lead,ok,,,,
+C-4001,T2,Claims handler (6 months),partial,"{""quote_total_eur"": null}",No quote attached: the declared amount is not a quote total and must stay empty,ARD 2.1,minor
+C-4001,T3,Escalation lead,wrong,"{""routing"": ""adjuster"", ""flags"": [""uncovered"", ""theft_police_report_missing""]}",Theft claims always need a police report number before any routing,,major

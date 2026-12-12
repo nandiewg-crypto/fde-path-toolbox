@@ -37,3 +37,14 @@ jobs:
         run: |
           python ../../../../skills/fde-acceptance-criteria/scripts/criteria_check.py acceptance-criteria.yaml --tools tools.yaml --target target-state.yaml
           python ../../../../skills/fde-eval-bridge/scripts/eval_spec_check.py eval-spec.yaml --criteria acceptance-criteria.yaml
+      - name: Run step 06 example end to end
+        working-directory: examples/claims-triage/engagement/03-build
+        run: |
+          python ../../../../skills/fde-agent-spec/scripts/spec_check.py agent-spec.yaml
+          python ../../../../skills/fde-agent-spec/scripts/assemble_prompt.py agent-spec.yaml --out /tmp/prompts
+          python ../../../../skills/fde-prototype-runner/scripts/run_prototype.py --spec agent-spec.yaml --prompts /tmp/prompts --servers mcp-servers --hooks hooks.py --cases demo-cases.jsonl --provider replay --out /tmp/runs
+          python ../../../../skills/fde-sme-demo/scripts/select_demo_cases.py case-pool.jsonl --criteria ../02-design/acceptance-criteria.yaml --out /tmp/demo.jsonl --plan /tmp/plan.md
+      - name: Test prototype provider adapters offline
+        run: |
+          pip install anthropic openai google-genai
+          python skills/fde-prototype-runner/tests/test_providers.py
