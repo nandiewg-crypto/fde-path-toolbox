@@ -20,6 +20,8 @@ The agent needs a platform: tools to reach source systems, a sandboxed runtime t
 7. **Review security and runtime and decide hosting** with the client's security and IT platform teams. Hosting is usually driven by data residency and maintenance ownership, not by the agent itself (S1). → `checklists/04-security-runtime-checklist.md`
 8. **File the production environment requests now**: they are the long pole of step 09.
 
+> Use the [reference architecture](../docs/reference-architecture.md) as the checklist of layers the platform must provide: guardrails in and out, knowledge and RAG, human-in-the-loop service, observability.
+
 ## Running it with the client
 - Bring **IT platform and security in as co-designers**, not reviewers: their constraints shape the tools.
 - Ask "**who will own these MCP servers in a year?**" The answer often decides hosting.

@@ -3,6 +3,8 @@
 
 > **Status: draft.** Text to be reviewed with the step's build session.
 
+> Build two families: **gate evals** from `eval-spec.yaml` (step 05) and 4–6 **diagnostic evals** chosen per layer from the [eval metrics map](../docs/eval-metrics-map.md).
+
 ## Why
 Evals define what "good" means, on realistic data. They are what the hillclimb optimizes, what shadow mode extends and what the go-live decision cites.
 

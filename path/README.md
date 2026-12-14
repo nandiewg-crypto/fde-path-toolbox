@@ -52,6 +52,8 @@ Anthropic's FDEs observe that a prototype takes days while production takes much
 | Model (LLM) choice | Step 03 `fde-model-selection` (live watch, pilot), re-validated in 08 and on every model upgrade in 13 |
 | Agentic workflow vs single call vs plain code | Step 01 (should it be an agent?), step 03 (which pattern) |
 | Deployment intent note (for sponsors) | Step 02: `fde-intent-note`, written after the DRI review of the ARD |
-| Evaluation and observability metrics | Step 05 (targets, `eval-spec.yaml`), 07–08 (offline), 10 (shadow), 13 (production) |
+| Evaluation and observability metrics | Step 05 (targets, `eval-spec.yaml`), 07–08 (offline, [eval metrics map](../docs/eval-metrics-map.md)), 10 (shadow), 13 (production) |
+| Production architecture (guardrails, RAG, HITL, observability) | [Reference architecture](../docs/reference-architecture.md): designed across steps 03–05, built in 09 |
+| FDE competencies and preparation | [FDE role](../docs/fde-role.md) |
 | Security and governance | Steps 02 (ARD §6), 04, 05 (entitlements), 09, 11 |
 | Change management | Steps 02 (who is affected), 12 (training, overrides as expected) |

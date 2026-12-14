@@ -33,6 +33,16 @@ One source of truth, installable in **Claude** (Claude Code, Claude apps), **Ope
 
 The path is not strictly linear: integration findings regularly send you back to discovery. Budget for that loop (see [`docs/fde-role.md`](docs/fde-role.md)).
 
+## Guides
+
+| You want to… | Read |
+|---|---|
+| Understand the FDE role | [`docs/fde-role.md`](docs/fde-role.md): competencies linked to the tools, FDE vs neighbouring roles, misconceptions, how to prepare |
+| Design the production system | [`docs/reference-architecture.md`](docs/reference-architecture.md): 8 vendor-neutral layers (interface, API, orchestration, guardrails, tools, RAG, HITL, observability) |
+| Choose what to measure | [`docs/eval-metrics-map.md`](docs/eval-metrics-map.md): metrics per layer and their graders; gate vs diagnostic evals |
+| Install the skills | [`docs/installation.md`](docs/installation.md) |
+| Wire connectors and knowledge | [`docs/harness.md`](docs/harness.md) |
+
 ---
 
 ## Step 01 at a glance
@@ -190,7 +200,7 @@ python tools/build_adapters.py    # regenerate Claude, Codex and Gemini entry po
 
 ## Sources
 
-Anthropic's FDE playbook (backbone), *FDE in the AI Ecosystem* (role and competencies), *FDE-Bench* (arXiv:2609.27571, deployment checks), Claude Hub's French summary, and Anthropic's Claude FDE learning path. Full list and mapping in [`docs/sources.md`](docs/sources.md).
+Anthropic's FDE playbook (backbone), *FDE in the AI Ecosystem* (role and competencies), *FDE-Bench* (arXiv:2609.27571, deployment checks), Claude Hub's French summary, and Anthropic's Claude FDE learning path, an FDE career map, a reference architecture diagram and an LLM eval metrics map. Full list and mapping in [`docs/sources.md`](docs/sources.md).
 
 ## License
 
