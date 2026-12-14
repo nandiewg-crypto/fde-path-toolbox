@@ -200,7 +200,7 @@ python tools/build_adapters.py    # regenerate Claude, Codex and Gemini entry po
 
 ## Sources
 
-Anthropic's FDE playbook (backbone), *FDE in the AI Ecosystem* (role and competencies), *FDE-Bench* (arXiv:2609.27571, deployment checks), Claude Hub's French summary, and Anthropic's Claude FDE learning path, an FDE career map, a reference architecture diagram and an LLM eval metrics map. Full list and mapping in [`docs/sources.md`](docs/sources.md).
+Anthropic's FDE playbook (backbone), *FDE in the AI Ecosystem* (role and competencies), *FDE-Bench* (arXiv:2609.27571, deployment checks), Claude Hub's French summary, Anthropic's Claude FDE learning path, an FDE career map, a reference architecture diagram and an LLM eval metrics map. Full list and mapping in [`docs/sources.md`](docs/sources.md).
 
 ## License
 
