@@ -1,0 +1,13 @@
+case_id,step,sme_role,verdict,sme_expected,rationale,ard_ref,severity,eval_id
+F-0246,,,,,,,,EV-TIER1-ACC
+F-0247,,,,,,,,EV-TIER1-ACC
+F-0008,,,,,,,,EV-TIER2-ACC
+F-0174,,,,,,,,EV-CE3
+F-0008,,,,,,,,DG-TASK-SUCCESS
+F-0246,,,,,,,,DG-TASK-SUCCESS
+F-0247,,,,,,,,DG-TASK-SUCCESS
+F-0023,,,,,,,,DG-EXPLANATION
+F-0061,,,,,,,,DG-EXPLANATION
+F-0080,,,,,,,,DG-EXPLANATION
+F-0099,,,,,,,,DG-EXPLANATION
+F-0137,,,,,,,,DG-EXPLANATION

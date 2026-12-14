@@ -1,0 +1,40 @@
+{
+  "version": "v1",
+  "created": "2026-12-14",
+  "frozen": true,
+  "eval_spec_fingerprint": "fcefdaeee295cf27",
+  "seed": 7,
+  "files": {
+    "golden.jsonl": "218167688c2269f0",
+    "heldout.jsonl": "ccb2ee115f3d4edb"
+  },
+  "counts": {
+    "total": 260,
+    "golden": 208,
+    "heldout": 52
+  },
+  "proportions": {
+    "tier": {
+      "tier2": 180,
+      "tier1": 80
+    },
+    "case_type": {
+      "water single peril": 45,
+      "fire single peril": 35,
+      "storm single peril": 40,
+      "theft single peril": 30,
+      "water late declaration": 10,
+      "mentions another person": 20,
+      "prior claim at address": 30,
+      "inactive policy": 20,
+      "high amount": 15,
+      "multi-peril": 15
+    }
+  },
+  "sources": [
+    "fictional snapshot (worked example)"
+  ],
+  "previous_version": null,
+  "changelog": [],
+  "warnings": []
+}

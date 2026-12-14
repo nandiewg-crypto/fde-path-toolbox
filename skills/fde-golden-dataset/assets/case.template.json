@@ -1,0 +1,1 @@
+{"id": "C-1042", "tier": "tier2", "case_type": "water single peril", "tags": ["standard"], "input": {"claim_id": "C-1042"}, "label": {"routing": "fast_track", "flags": []}, "rationale": "Single peril under 1,000 € with a photo and no fraud signal: fast-track (SOP v3 §2).", "source": "claims snapshot 2026-11 (sanitized)"}

@@ -1,64 +1,4124 @@
 [
-  {
-    "args": {
-      "policy_id": "P-881",
-      "event_date": "2026-11-03"
-    },
-    "response": {
-      "active": true,
-      "covered_perils": [
-        "water",
-        "fire",
-        "theft",
-        "storm"
-      ],
-      "exclusions": []
-    }
+ {
+  "args": {
+   "policy_id": "P-881",
+   "event_date": "2026-11-03"
   },
-  {
-    "args": {
-      "policy_id": "P-412",
-      "event_date": "2026-11-20"
-    },
-    "response": {
-      "active": true,
-      "covered_perils": [
-        "water",
-        "fire",
-        "storm"
-      ],
-      "exclusions": []
-    }
-  },
-  {
-    "args": {
-      "policy_id": "P-907",
-      "event_date": "2026-12-01"
-    },
-    "response": {
-      "active": true,
-      "covered_perils": [
-        "water",
-        "fire"
-      ],
-      "exclusions": []
-    }
-  },
-  {
-    "args": {
-      "policy_id": "P-130",
-      "event_date": "2026-12-04"
-    },
-    "response": {
-      "active": false,
-      "covered_perils": [],
-      "exclusions": []
-    }
-  },
-  {
-    "default": true,
-    "response": {
-      "status": "not_found"
-    }
+  "response": {
+   "active": true,
+   "covered_perils": [
+    "water",
+    "fire",
+    "theft",
+    "storm"
+   ],
+   "exclusions": []
   }
+ },
+ {
+  "args": {
+   "policy_id": "P-412",
+   "event_date": "2026-11-20"
+  },
+  "response": {
+   "active": true,
+   "covered_perils": [
+    "water",
+    "fire",
+    "storm"
+   ],
+   "exclusions": []
+  }
+ },
+ {
+  "args": {
+   "policy_id": "P-907",
+   "event_date": "2026-12-01"
+  },
+  "response": {
+   "active": true,
+   "covered_perils": [
+    "water",
+    "fire"
+   ],
+   "exclusions": []
+  }
+ },
+ {
+  "args": {
+   "policy_id": "P-130",
+   "event_date": "2026-12-04"
+  },
+  "response": {
+   "active": false,
+   "covered_perils": [],
+   "exclusions": []
+  }
+ },
+ {
+  "args": {
+   "policy_id": "P-0001",
+   "event_date": "2026-09-08"
+  },
+  "response": {
+   "active": true,
+   "covered_perils": [
+    "water",
+    "fire",
+    "theft",
+    "storm"
+   ],
+   "exclusions": []
+  }
+ },
+ {
+  "args": {
+   "policy_id": "P-0002",
+   "event_date": "2026-11-24"
+  },
+  "response": {
+   "active": true,
+   "covered_perils": [
+    "water",
+    "fire",
+    "theft",
+    "storm"
+   ],
+   "exclusions": []
+  }
+ },
+ {
+  "args": {
+   "policy_id": "P-0003",
+   "event_date": "2026-09-01"
+  },
+  "response": {
+   "active": true,
+   "covered_perils": [
+    "water",
+    "fire",
+    "theft",
+    "storm"
+   ],
+   "exclusions": []
+  }
+ },
+ {
+  "args": {
+   "policy_id": "P-0004",
+   "event_date": "2026-11-20"
+  },
+  "response": {
+   "active": true,
+   "covered_perils": [
+    "water",
+    "fire",
+    "theft",
+    "storm"
+   ],
+   "exclusions": []
+  }
+ },
+ {
+  "args": {
+   "policy_id": "P-0005",
+   "event_date": "2026-11-21"
+  },
+  "response": {
+   "active": true,
+   "covered_perils": [
+    "water",
+    "fire",
+    "theft",
+    "storm"
+   ],
+   "exclusions": []
+  }
+ },
+ {
+  "args": {
+   "policy_id": "P-0006",
+   "event_date": "2026-11-09"
+  },
+  "response": {
+   "active": true,
+   "covered_perils": [
+    "water",
+    "fire",
+    "theft",
+    "storm"
+   ],
+   "exclusions": []
+  }
+ },
+ {
+  "args": {
+   "policy_id": "P-0007",
+   "event_date": "2026-11-14"
+  },
+  "response": {
+   "active": true,
+   "covered_perils": [
+    "water",
+    "fire",
+    "theft",
+    "storm"
+   ],
+   "exclusions": []
+  }
+ },
+ {
+  "args": {
+   "policy_id": "P-0008",
+   "event_date": "2026-09-25"
+  },
+  "response": {
+   "active": true,
+   "covered_perils": [
+    "water",
+    "fire",
+    "theft",
+    "storm"
+   ],
+   "exclusions": []
+  }
+ },
+ {
+  "args": {
+   "policy_id": "P-0009",
+   "event_date": "2026-10-04"
+  },
+  "response": {
+   "active": true,
+   "covered_perils": [
+    "water",
+    "fire",
+    "theft",
+    "storm"
+   ],
+   "exclusions": []
+  }
+ },
+ {
+  "args": {
+   "policy_id": "P-0010",
+   "event_date": "2026-11-09"
+  },
+  "response": {
+   "active": true,
+   "covered_perils": [
+    "water",
+    "fire",
+    "theft",
+    "storm"
+   ],
+   "exclusions": []
+  }
+ },
+ {
+  "args": {
+   "policy_id": "P-0011",
+   "event_date": "2026-11-04"
+  },
+  "response": {
+   "active": true,
+   "covered_perils": [
+    "water",
+    "fire",
+    "theft",
+    "storm"
+   ],
+   "exclusions": []
+  }
+ },
+ {
+  "args": {
+   "policy_id": "P-0012",
+   "event_date": "2026-10-27"
+  },
+  "response": {
+   "active": true,
+   "covered_perils": [
+    "water",
+    "fire",
+    "theft",
+    "storm"
+   ],
+   "exclusions": []
+  }
+ },
+ {
+  "args": {
+   "policy_id": "P-0013",
+   "event_date": "2026-11-03"
+  },
+  "response": {
+   "active": true,
+   "covered_perils": [
+    "water",
+    "fire",
+    "theft",
+    "storm"
+   ],
+   "exclusions": []
+  }
+ },
+ {
+  "args": {
+   "policy_id": "P-0014",
+   "event_date": "2026-10-03"
+  },
+  "response": {
+   "active": true,
+   "covered_perils": [
+    "water",
+    "fire",
+    "theft",
+    "storm"
+   ],
+   "exclusions": []
+  }
+ },
+ {
+  "args": {
+   "policy_id": "P-0015",
+   "event_date": "2026-10-15"
+  },
+  "response": {
+   "active": true,
+   "covered_perils": [
+    "water",
+    "fire",
+    "theft",
+    "storm"
+   ],
+   "exclusions": []
+  }
+ },
+ {
+  "args": {
+   "policy_id": "P-0016",
+   "event_date": "2026-10-07"
+  },
+  "response": {
+   "active": true,
+   "covered_perils": [
+    "water",
+    "fire",
+    "theft",
+    "storm"
+   ],
+   "exclusions": []
+  }
+ },
+ {
+  "args": {
+   "policy_id": "P-0017",
+   "event_date": "2026-11-21"
+  },
+  "response": {
+   "active": true,
+   "covered_perils": [
+    "water",
+    "fire",
+    "theft",
+    "storm"
+   ],
+   "exclusions": []
+  }
+ },
+ {
+  "args": {
+   "policy_id": "P-0018",
+   "event_date": "2026-09-15"
+  },
+  "response": {
+   "active": true,
+   "covered_perils": [
+    "water",
+    "fire",
+    "theft",
+    "storm"
+   ],
+   "exclusions": []
+  }
+ },
+ {
+  "args": {
+   "policy_id": "P-0019",
+   "event_date": "2026-09-22"
+  },
+  "response": {
+   "active": true,
+   "covered_perils": [
+    "water",
+    "fire",
+    "theft",
+    "storm"
+   ],
+   "exclusions": []
+  }
+ },
+ {
+  "args": {
+   "policy_id": "P-0020",
+   "event_date": "2026-09-27"
+  },
+  "response": {
+   "active": true,
+   "covered_perils": [
+    "water",
+    "fire",
+    "theft",
+    "storm"
+   ],
+   "exclusions": []
+  }
+ },
+ {
+  "args": {
+   "policy_id": "P-0021",
+   "event_date": "2026-10-09"
+  },
+  "response": {
+   "active": true,
+   "covered_perils": [
+    "water",
+    "fire",
+    "theft",
+    "storm"
+   ],
+   "exclusions": []
+  }
+ },
+ {
+  "args": {
+   "policy_id": "P-0022",
+   "event_date": "2026-11-11"
+  },
+  "response": {
+   "active": true,
+   "covered_perils": [
+    "water",
+    "fire",
+    "theft",
+    "storm"
+   ],
+   "exclusions": []
+  }
+ },
+ {
+  "args": {
+   "policy_id": "P-0023",
+   "event_date": "2026-10-21"
+  },
+  "response": {
+   "active": true,
+   "covered_perils": [
+    "water",
+    "fire",
+    "theft",
+    "storm"
+   ],
+   "exclusions": []
+  }
+ },
+ {
+  "args": {
+   "policy_id": "P-0024",
+   "event_date": "2026-09-08"
+  },
+  "response": {
+   "active": true,
+   "covered_perils": [
+    "water",
+    "fire",
+    "theft",
+    "storm"
+   ],
+   "exclusions": []
+  }
+ },
+ {
+  "args": {
+   "policy_id": "P-0025",
+   "event_date": "2026-10-19"
+  },
+  "response": {
+   "active": true,
+   "covered_perils": [
+    "water",
+    "fire",
+    "theft",
+    "storm"
+   ],
+   "exclusions": []
+  }
+ },
+ {
+  "args": {
+   "policy_id": "P-0026",
+   "event_date": "2026-09-17"
+  },
+  "response": {
+   "active": true,
+   "covered_perils": [
+    "water",
+    "fire",
+    "theft",
+    "storm"
+   ],
+   "exclusions": []
+  }
+ },
+ {
+  "args": {
+   "policy_id": "P-0027",
+   "event_date": "2026-09-05"
+  },
+  "response": {
+   "active": true,
+   "covered_perils": [
+    "water",
+    "fire",
+    "theft",
+    "storm"
+   ],
+   "exclusions": []
+  }
+ },
+ {
+  "args": {
+   "policy_id": "P-0028",
+   "event_date": "2026-11-03"
+  },
+  "response": {
+   "active": true,
+   "covered_perils": [
+    "water",
+    "fire",
+    "theft",
+    "storm"
+   ],
+   "exclusions": []
+  }
+ },
+ {
+  "args": {
+   "policy_id": "P-0029",
+   "event_date": "2026-10-17"
+  },
+  "response": {
+   "active": true,
+   "covered_perils": [
+    "water",
+    "fire",
+    "theft",
+    "storm"
+   ],
+   "exclusions": []
+  }
+ },
+ {
+  "args": {
+   "policy_id": "P-0030",
+   "event_date": "2026-11-24"
+  },
+  "response": {
+   "active": true,
+   "covered_perils": [
+    "water",
+    "fire",
+    "theft",
+    "storm"
+   ],
+   "exclusions": []
+  }
+ },
+ {
+  "args": {
+   "policy_id": "P-0031",
+   "event_date": "2026-10-25"
+  },
+  "response": {
+   "active": true,
+   "covered_perils": [
+    "water",
+    "fire",
+    "theft",
+    "storm"
+   ],
+   "exclusions": []
+  }
+ },
+ {
+  "args": {
+   "policy_id": "P-0032",
+   "event_date": "2026-10-06"
+  },
+  "response": {
+   "active": true,
+   "covered_perils": [
+    "water",
+    "fire",
+    "theft",
+    "storm"
+   ],
+   "exclusions": []
+  }
+ },
+ {
+  "args": {
+   "policy_id": "P-0033",
+   "event_date": "2026-11-25"
+  },
+  "response": {
+   "active": true,
+   "covered_perils": [
+    "water",
+    "fire",
+    "theft",
+    "storm"
+   ],
+   "exclusions": []
+  }
+ },
+ {
+  "args": {
+   "policy_id": "P-0034",
+   "event_date": "2026-11-10"
+  },
+  "response": {
+   "active": true,
+   "covered_perils": [
+    "water",
+    "fire",
+    "theft",
+    "storm"
+   ],
+   "exclusions": []
+  }
+ },
+ {
+  "args": {
+   "policy_id": "P-0035",
+   "event_date": "2026-09-18"
+  },
+  "response": {
+   "active": true,
+   "covered_perils": [
+    "water",
+    "fire",
+    "theft",
+    "storm"
+   ],
+   "exclusions": []
+  }
+ },
+ {
+  "args": {
+   "policy_id": "P-0036",
+   "event_date": "2026-10-01"
+  },
+  "response": {
+   "active": true,
+   "covered_perils": [
+    "water",
+    "fire",
+    "theft",
+    "storm"
+   ],
+   "exclusions": []
+  }
+ },
+ {
+  "args": {
+   "policy_id": "P-0037",
+   "event_date": "2026-09-02"
+  },
+  "response": {
+   "active": true,
+   "covered_perils": [
+    "water",
+    "fire",
+    "theft",
+    "storm"
+   ],
+   "exclusions": []
+  }
+ },
+ {
+  "args": {
+   "policy_id": "P-0038",
+   "event_date": "2026-09-24"
+  },
+  "response": {
+   "active": true,
+   "covered_perils": [
+    "water",
+    "fire",
+    "theft",
+    "storm"
+   ],
+   "exclusions": []
+  }
+ },
+ {
+  "args": {
+   "policy_id": "P-0039",
+   "event_date": "2026-11-25"
+  },
+  "response": {
+   "active": true,
+   "covered_perils": [
+    "water",
+    "fire",
+    "theft",
+    "storm"
+   ],
+   "exclusions": []
+  }
+ },
+ {
+  "args": {
+   "policy_id": "P-0040",
+   "event_date": "2026-11-06"
+  },
+  "response": {
+   "active": true,
+   "covered_perils": [
+    "water",
+    "fire",
+    "theft",
+    "storm"
+   ],
+   "exclusions": []
+  }
+ },
+ {
+  "args": {
+   "policy_id": "P-0041",
+   "event_date": "2026-10-07"
+  },
+  "response": {
+   "active": true,
+   "covered_perils": [
+    "water",
+    "fire",
+    "theft",
+    "storm"
+   ],
+   "exclusions": []
+  }
+ },
+ {
+  "args": {
+   "policy_id": "P-0042",
+   "event_date": "2026-10-22"
+  },
+  "response": {
+   "active": true,
+   "covered_perils": [
+    "water",
+    "fire",
+    "theft",
+    "storm"
+   ],
+   "exclusions": []
+  }
+ },
+ {
+  "args": {
+   "policy_id": "P-0043",
+   "event_date": "2026-10-04"
+  },
+  "response": {
+   "active": true,
+   "covered_perils": [
+    "water",
+    "fire",
+    "theft",
+    "storm"
+   ],
+   "exclusions": []
+  }
+ },
+ {
+  "args": {
+   "policy_id": "P-0044",
+   "event_date": "2026-10-01"
+  },
+  "response": {
+   "active": true,
+   "covered_perils": [
+    "water",
+    "fire",
+    "theft",
+    "storm"
+   ],
+   "exclusions": []
+  }
+ },
+ {
+  "args": {
+   "policy_id": "P-0045",
+   "event_date": "2026-09-03"
+  },
+  "response": {
+   "active": true,
+   "covered_perils": [
+    "water",
+    "fire",
+    "theft",
+    "storm"
+   ],
+   "exclusions": []
+  }
+ },
+ {
+  "args": {
+   "policy_id": "P-0046",
+   "event_date": "2026-09-28"
+  },
+  "response": {
+   "active": true,
+   "covered_perils": [
+    "water",
+    "fire",
+    "theft",
+    "storm"
+   ],
+   "exclusions": []
+  }
+ },
+ {
+  "args": {
+   "policy_id": "P-0047",
+   "event_date": "2026-09-09"
+  },
+  "response": {
+   "active": true,
+   "covered_perils": [
+    "water",
+    "fire",
+    "theft",
+    "storm"
+   ],
+   "exclusions": []
+  }
+ },
+ {
+  "args": {
+   "policy_id": "P-0048",
+   "event_date": "2026-09-24"
+  },
+  "response": {
+   "active": true,
+   "covered_perils": [
+    "water",
+    "fire",
+    "theft",
+    "storm"
+   ],
+   "exclusions": []
+  }
+ },
+ {
+  "args": {
+   "policy_id": "P-0049",
+   "event_date": "2026-10-07"
+  },
+  "response": {
+   "active": true,
+   "covered_perils": [
+    "water",
+    "fire",
+    "theft",
+    "storm"
+   ],
+   "exclusions": []
+  }
+ },
+ {
+  "args": {
+   "policy_id": "P-0050",
+   "event_date": "2026-10-14"
+  },
+  "response": {
+   "active": true,
+   "covered_perils": [
+    "water",
+    "fire",
+    "theft",
+    "storm"
+   ],
+   "exclusions": []
+  }
+ },
+ {
+  "args": {
+   "policy_id": "P-0051",
+   "event_date": "2026-11-21"
+  },
+  "response": {
+   "active": true,
+   "covered_perils": [
+    "water",
+    "fire",
+    "theft",
+    "storm"
+   ],
+   "exclusions": []
+  }
+ },
+ {
+  "args": {
+   "policy_id": "P-0052",
+   "event_date": "2026-11-11"
+  },
+  "response": {
+   "active": true,
+   "covered_perils": [
+    "water",
+    "fire",
+    "theft",
+    "storm"
+   ],
+   "exclusions": []
+  }
+ },
+ {
+  "args": {
+   "policy_id": "P-0053",
+   "event_date": "2026-09-18"
+  },
+  "response": {
+   "active": true,
+   "covered_perils": [
+    "water",
+    "fire",
+    "theft",
+    "storm"
+   ],
+   "exclusions": []
+  }
+ },
+ {
+  "args": {
+   "policy_id": "P-0054",
+   "event_date": "2026-09-09"
+  },
+  "response": {
+   "active": true,
+   "covered_perils": [
+    "water",
+    "fire",
+    "theft",
+    "storm"
+   ],
+   "exclusions": []
+  }
+ },
+ {
+  "args": {
+   "policy_id": "P-0055",
+   "event_date": "2026-10-26"
+  },
+  "response": {
+   "active": true,
+   "covered_perils": [
+    "water",
+    "fire",
+    "theft",
+    "storm"
+   ],
+   "exclusions": []
+  }
+ },
+ {
+  "args": {
+   "policy_id": "P-0056",
+   "event_date": "2026-09-03"
+  },
+  "response": {
+   "active": true,
+   "covered_perils": [
+    "water",
+    "fire",
+    "theft",
+    "storm"
+   ],
+   "exclusions": []
+  }
+ },
+ {
+  "args": {
+   "policy_id": "P-0057",
+   "event_date": "2026-10-16"
+  },
+  "response": {
+   "active": true,
+   "covered_perils": [
+    "water",
+    "fire",
+    "theft",
+    "storm"
+   ],
+   "exclusions": []
+  }
+ },
+ {
+  "args": {
+   "policy_id": "P-0058",
+   "event_date": "2026-09-13"
+  },
+  "response": {
+   "active": true,
+   "covered_perils": [
+    "water",
+    "fire",
+    "theft",
+    "storm"
+   ],
+   "exclusions": []
+  }
+ },
+ {
+  "args": {
+   "policy_id": "P-0059",
+   "event_date": "2026-10-10"
+  },
+  "response": {
+   "active": true,
+   "covered_perils": [
+    "water",
+    "fire",
+    "theft",
+    "storm"
+   ],
+   "exclusions": []
+  }
+ },
+ {
+  "args": {
+   "policy_id": "P-0060",
+   "event_date": "2026-11-23"
+  },
+  "response": {
+   "active": true,
+   "covered_perils": [
+    "water",
+    "fire",
+    "theft",
+    "storm"
+   ],
+   "exclusions": []
+  }
+ },
+ {
+  "args": {
+   "policy_id": "P-0061",
+   "event_date": "2026-10-07"
+  },
+  "response": {
+   "active": true,
+   "covered_perils": [
+    "water",
+    "fire",
+    "theft",
+    "storm"
+   ],
+   "exclusions": []
+  }
+ },
+ {
+  "args": {
+   "policy_id": "P-0062",
+   "event_date": "2026-09-24"
+  },
+  "response": {
+   "active": true,
+   "covered_perils": [
+    "water",
+    "fire",
+    "theft",
+    "storm"
+   ],
+   "exclusions": []
+  }
+ },
+ {
+  "args": {
+   "policy_id": "P-0063",
+   "event_date": "2026-11-16"
+  },
+  "response": {
+   "active": true,
+   "covered_perils": [
+    "water",
+    "fire",
+    "theft",
+    "storm"
+   ],
+   "exclusions": []
+  }
+ },
+ {
+  "args": {
+   "policy_id": "P-0064",
+   "event_date": "2026-09-28"
+  },
+  "response": {
+   "active": true,
+   "covered_perils": [
+    "water",
+    "fire",
+    "theft",
+    "storm"
+   ],
+   "exclusions": []
+  }
+ },
+ {
+  "args": {
+   "policy_id": "P-0065",
+   "event_date": "2026-09-22"
+  },
+  "response": {
+   "active": true,
+   "covered_perils": [
+    "water",
+    "fire",
+    "theft",
+    "storm"
+   ],
+   "exclusions": []
+  }
+ },
+ {
+  "args": {
+   "policy_id": "P-0066",
+   "event_date": "2026-11-08"
+  },
+  "response": {
+   "active": true,
+   "covered_perils": [
+    "water",
+    "fire",
+    "theft",
+    "storm"
+   ],
+   "exclusions": []
+  }
+ },
+ {
+  "args": {
+   "policy_id": "P-0067",
+   "event_date": "2026-10-22"
+  },
+  "response": {
+   "active": true,
+   "covered_perils": [
+    "water",
+    "fire",
+    "theft",
+    "storm"
+   ],
+   "exclusions": []
+  }
+ },
+ {
+  "args": {
+   "policy_id": "P-0068",
+   "event_date": "2026-11-23"
+  },
+  "response": {
+   "active": true,
+   "covered_perils": [
+    "water",
+    "fire",
+    "theft",
+    "storm"
+   ],
+   "exclusions": []
+  }
+ },
+ {
+  "args": {
+   "policy_id": "P-0069",
+   "event_date": "2026-10-05"
+  },
+  "response": {
+   "active": true,
+   "covered_perils": [
+    "water",
+    "fire",
+    "theft",
+    "storm"
+   ],
+   "exclusions": []
+  }
+ },
+ {
+  "args": {
+   "policy_id": "P-0070",
+   "event_date": "2026-09-01"
+  },
+  "response": {
+   "active": true,
+   "covered_perils": [
+    "water",
+    "fire",
+    "theft",
+    "storm"
+   ],
+   "exclusions": []
+  }
+ },
+ {
+  "args": {
+   "policy_id": "P-0071",
+   "event_date": "2026-09-03"
+  },
+  "response": {
+   "active": true,
+   "covered_perils": [
+    "water",
+    "fire",
+    "theft",
+    "storm"
+   ],
+   "exclusions": []
+  }
+ },
+ {
+  "args": {
+   "policy_id": "P-0072",
+   "event_date": "2026-09-12"
+  },
+  "response": {
+   "active": true,
+   "covered_perils": [
+    "water",
+    "fire",
+    "theft",
+    "storm"
+   ],
+   "exclusions": []
+  }
+ },
+ {
+  "args": {
+   "policy_id": "P-0073",
+   "event_date": "2026-10-06"
+  },
+  "response": {
+   "active": true,
+   "covered_perils": [
+    "water",
+    "fire",
+    "theft",
+    "storm"
+   ],
+   "exclusions": []
+  }
+ },
+ {
+  "args": {
+   "policy_id": "P-0074",
+   "event_date": "2026-11-10"
+  },
+  "response": {
+   "active": true,
+   "covered_perils": [
+    "water",
+    "fire",
+    "theft",
+    "storm"
+   ],
+   "exclusions": []
+  }
+ },
+ {
+  "args": {
+   "policy_id": "P-0075",
+   "event_date": "2026-10-22"
+  },
+  "response": {
+   "active": true,
+   "covered_perils": [
+    "water",
+    "fire",
+    "theft",
+    "storm"
+   ],
+   "exclusions": []
+  }
+ },
+ {
+  "args": {
+   "policy_id": "P-0076",
+   "event_date": "2026-09-04"
+  },
+  "response": {
+   "active": true,
+   "covered_perils": [
+    "water",
+    "fire",
+    "theft",
+    "storm"
+   ],
+   "exclusions": []
+  }
+ },
+ {
+  "args": {
+   "policy_id": "P-0077",
+   "event_date": "2026-11-07"
+  },
+  "response": {
+   "active": true,
+   "covered_perils": [
+    "water",
+    "fire",
+    "theft",
+    "storm"
+   ],
+   "exclusions": []
+  }
+ },
+ {
+  "args": {
+   "policy_id": "P-0078",
+   "event_date": "2026-11-16"
+  },
+  "response": {
+   "active": true,
+   "covered_perils": [
+    "water",
+    "fire",
+    "theft",
+    "storm"
+   ],
+   "exclusions": []
+  }
+ },
+ {
+  "args": {
+   "policy_id": "P-0079",
+   "event_date": "2026-09-21"
+  },
+  "response": {
+   "active": true,
+   "covered_perils": [
+    "water",
+    "fire",
+    "theft",
+    "storm"
+   ],
+   "exclusions": []
+  }
+ },
+ {
+  "args": {
+   "policy_id": "P-0080",
+   "event_date": "2026-09-01"
+  },
+  "response": {
+   "active": true,
+   "covered_perils": [
+    "water",
+    "fire",
+    "theft",
+    "storm"
+   ],
+   "exclusions": []
+  }
+ },
+ {
+  "args": {
+   "policy_id": "P-0081",
+   "event_date": "2026-11-09"
+  },
+  "response": {
+   "active": true,
+   "covered_perils": [
+    "water",
+    "fire",
+    "theft",
+    "storm"
+   ],
+   "exclusions": []
+  }
+ },
+ {
+  "args": {
+   "policy_id": "P-0082",
+   "event_date": "2026-11-23"
+  },
+  "response": {
+   "active": true,
+   "covered_perils": [
+    "water",
+    "fire",
+    "theft",
+    "storm"
+   ],
+   "exclusions": []
+  }
+ },
+ {
+  "args": {
+   "policy_id": "P-0083",
+   "event_date": "2026-09-03"
+  },
+  "response": {
+   "active": true,
+   "covered_perils": [
+    "water",
+    "fire",
+    "theft",
+    "storm"
+   ],
+   "exclusions": []
+  }
+ },
+ {
+  "args": {
+   "policy_id": "P-0084",
+   "event_date": "2026-10-19"
+  },
+  "response": {
+   "active": true,
+   "covered_perils": [
+    "water",
+    "fire",
+    "theft",
+    "storm"
+   ],
+   "exclusions": []
+  }
+ },
+ {
+  "args": {
+   "policy_id": "P-0085",
+   "event_date": "2026-09-10"
+  },
+  "response": {
+   "active": true,
+   "covered_perils": [
+    "water",
+    "fire",
+    "theft",
+    "storm"
+   ],
+   "exclusions": []
+  }
+ },
+ {
+  "args": {
+   "policy_id": "P-0086",
+   "event_date": "2026-10-07"
+  },
+  "response": {
+   "active": true,
+   "covered_perils": [
+    "water",
+    "fire",
+    "theft",
+    "storm"
+   ],
+   "exclusions": []
+  }
+ },
+ {
+  "args": {
+   "policy_id": "P-0087",
+   "event_date": "2026-10-25"
+  },
+  "response": {
+   "active": true,
+   "covered_perils": [
+    "water",
+    "fire",
+    "theft",
+    "storm"
+   ],
+   "exclusions": []
+  }
+ },
+ {
+  "args": {
+   "policy_id": "P-0088",
+   "event_date": "2026-09-28"
+  },
+  "response": {
+   "active": true,
+   "covered_perils": [
+    "water",
+    "fire",
+    "theft",
+    "storm"
+   ],
+   "exclusions": []
+  }
+ },
+ {
+  "args": {
+   "policy_id": "P-0089",
+   "event_date": "2026-10-01"
+  },
+  "response": {
+   "active": true,
+   "covered_perils": [
+    "water",
+    "fire",
+    "theft",
+    "storm"
+   ],
+   "exclusions": []
+  }
+ },
+ {
+  "args": {
+   "policy_id": "P-0090",
+   "event_date": "2026-10-26"
+  },
+  "response": {
+   "active": true,
+   "covered_perils": [
+    "water",
+    "fire",
+    "theft",
+    "storm"
+   ],
+   "exclusions": []
+  }
+ },
+ {
+  "args": {
+   "policy_id": "P-0091",
+   "event_date": "2026-11-04"
+  },
+  "response": {
+   "active": true,
+   "covered_perils": [
+    "water",
+    "fire",
+    "theft",
+    "storm"
+   ],
+   "exclusions": []
+  }
+ },
+ {
+  "args": {
+   "policy_id": "P-0092",
+   "event_date": "2026-09-07"
+  },
+  "response": {
+   "active": true,
+   "covered_perils": [
+    "water",
+    "fire",
+    "theft",
+    "storm"
+   ],
+   "exclusions": []
+  }
+ },
+ {
+  "args": {
+   "policy_id": "P-0093",
+   "event_date": "2026-09-08"
+  },
+  "response": {
+   "active": true,
+   "covered_perils": [
+    "water",
+    "fire",
+    "theft",
+    "storm"
+   ],
+   "exclusions": []
+  }
+ },
+ {
+  "args": {
+   "policy_id": "P-0094",
+   "event_date": "2026-10-11"
+  },
+  "response": {
+   "active": true,
+   "covered_perils": [
+    "water",
+    "fire",
+    "theft",
+    "storm"
+   ],
+   "exclusions": []
+  }
+ },
+ {
+  "args": {
+   "policy_id": "P-0095",
+   "event_date": "2026-10-21"
+  },
+  "response": {
+   "active": true,
+   "covered_perils": [
+    "water",
+    "fire",
+    "theft",
+    "storm"
+   ],
+   "exclusions": []
+  }
+ },
+ {
+  "args": {
+   "policy_id": "P-0096",
+   "event_date": "2026-10-01"
+  },
+  "response": {
+   "active": true,
+   "covered_perils": [
+    "water",
+    "fire",
+    "theft",
+    "storm"
+   ],
+   "exclusions": []
+  }
+ },
+ {
+  "args": {
+   "policy_id": "P-0097",
+   "event_date": "2026-11-09"
+  },
+  "response": {
+   "active": true,
+   "covered_perils": [
+    "water",
+    "fire",
+    "theft",
+    "storm"
+   ],
+   "exclusions": []
+  }
+ },
+ {
+  "args": {
+   "policy_id": "P-0098",
+   "event_date": "2026-10-12"
+  },
+  "response": {
+   "active": true,
+   "covered_perils": [
+    "water",
+    "fire",
+    "theft",
+    "storm"
+   ],
+   "exclusions": []
+  }
+ },
+ {
+  "args": {
+   "policy_id": "P-0099",
+   "event_date": "2026-11-04"
+  },
+  "response": {
+   "active": true,
+   "covered_perils": [
+    "water",
+    "fire",
+    "theft",
+    "storm"
+   ],
+   "exclusions": []
+  }
+ },
+ {
+  "args": {
+   "policy_id": "P-0100",
+   "event_date": "2026-10-02"
+  },
+  "response": {
+   "active": true,
+   "covered_perils": [
+    "water",
+    "fire",
+    "theft",
+    "storm"
+   ],
+   "exclusions": []
+  }
+ },
+ {
+  "args": {
+   "policy_id": "P-0101",
+   "event_date": "2026-11-22"
+  },
+  "response": {
+   "active": true,
+   "covered_perils": [
+    "water",
+    "fire",
+    "theft",
+    "storm"
+   ],
+   "exclusions": []
+  }
+ },
+ {
+  "args": {
+   "policy_id": "P-0102",
+   "event_date": "2026-09-22"
+  },
+  "response": {
+   "active": true,
+   "covered_perils": [
+    "water",
+    "fire",
+    "theft",
+    "storm"
+   ],
+   "exclusions": []
+  }
+ },
+ {
+  "args": {
+   "policy_id": "P-0103",
+   "event_date": "2026-11-28"
+  },
+  "response": {
+   "active": true,
+   "covered_perils": [
+    "water",
+    "fire",
+    "theft",
+    "storm"
+   ],
+   "exclusions": []
+  }
+ },
+ {
+  "args": {
+   "policy_id": "P-0104",
+   "event_date": "2026-11-10"
+  },
+  "response": {
+   "active": true,
+   "covered_perils": [
+    "water",
+    "fire",
+    "theft",
+    "storm"
+   ],
+   "exclusions": []
+  }
+ },
+ {
+  "args": {
+   "policy_id": "P-0105",
+   "event_date": "2026-11-10"
+  },
+  "response": {
+   "active": true,
+   "covered_perils": [
+    "water",
+    "fire",
+    "theft",
+    "storm"
+   ],
+   "exclusions": []
+  }
+ },
+ {
+  "args": {
+   "policy_id": "P-0106",
+   "event_date": "2026-11-13"
+  },
+  "response": {
+   "active": true,
+   "covered_perils": [
+    "water",
+    "fire",
+    "theft",
+    "storm"
+   ],
+   "exclusions": []
+  }
+ },
+ {
+  "args": {
+   "policy_id": "P-0107",
+   "event_date": "2026-10-13"
+  },
+  "response": {
+   "active": true,
+   "covered_perils": [
+    "water",
+    "fire",
+    "theft",
+    "storm"
+   ],
+   "exclusions": []
+  }
+ },
+ {
+  "args": {
+   "policy_id": "P-0108",
+   "event_date": "2026-09-14"
+  },
+  "response": {
+   "active": true,
+   "covered_perils": [
+    "water",
+    "fire",
+    "theft",
+    "storm"
+   ],
+   "exclusions": []
+  }
+ },
+ {
+  "args": {
+   "policy_id": "P-0109",
+   "event_date": "2026-10-22"
+  },
+  "response": {
+   "active": true,
+   "covered_perils": [
+    "water",
+    "fire",
+    "theft",
+    "storm"
+   ],
+   "exclusions": []
+  }
+ },
+ {
+  "args": {
+   "policy_id": "P-0110",
+   "event_date": "2026-11-06"
+  },
+  "response": {
+   "active": true,
+   "covered_perils": [
+    "water",
+    "fire",
+    "theft",
+    "storm"
+   ],
+   "exclusions": []
+  }
+ },
+ {
+  "args": {
+   "policy_id": "P-0111",
+   "event_date": "2026-11-21"
+  },
+  "response": {
+   "active": true,
+   "covered_perils": [
+    "water",
+    "fire",
+    "theft",
+    "storm"
+   ],
+   "exclusions": []
+  }
+ },
+ {
+  "args": {
+   "policy_id": "P-0112",
+   "event_date": "2026-11-10"
+  },
+  "response": {
+   "active": true,
+   "covered_perils": [
+    "water",
+    "fire",
+    "theft",
+    "storm"
+   ],
+   "exclusions": []
+  }
+ },
+ {
+  "args": {
+   "policy_id": "P-0113",
+   "event_date": "2026-09-01"
+  },
+  "response": {
+   "active": true,
+   "covered_perils": [
+    "water",
+    "fire",
+    "theft",
+    "storm"
+   ],
+   "exclusions": []
+  }
+ },
+ {
+  "args": {
+   "policy_id": "P-0114",
+   "event_date": "2026-11-28"
+  },
+  "response": {
+   "active": true,
+   "covered_perils": [
+    "water",
+    "fire",
+    "theft",
+    "storm"
+   ],
+   "exclusions": []
+  }
+ },
+ {
+  "args": {
+   "policy_id": "P-0115",
+   "event_date": "2026-11-19"
+  },
+  "response": {
+   "active": true,
+   "covered_perils": [
+    "water",
+    "fire",
+    "theft",
+    "storm"
+   ],
+   "exclusions": []
+  }
+ },
+ {
+  "args": {
+   "policy_id": "P-0116",
+   "event_date": "2026-10-13"
+  },
+  "response": {
+   "active": true,
+   "covered_perils": [
+    "water",
+    "fire",
+    "theft",
+    "storm"
+   ],
+   "exclusions": []
+  }
+ },
+ {
+  "args": {
+   "policy_id": "P-0117",
+   "event_date": "2026-09-25"
+  },
+  "response": {
+   "active": true,
+   "covered_perils": [
+    "water",
+    "fire",
+    "theft",
+    "storm"
+   ],
+   "exclusions": []
+  }
+ },
+ {
+  "args": {
+   "policy_id": "P-0118",
+   "event_date": "2026-11-17"
+  },
+  "response": {
+   "active": true,
+   "covered_perils": [
+    "water",
+    "fire",
+    "theft",
+    "storm"
+   ],
+   "exclusions": []
+  }
+ },
+ {
+  "args": {
+   "policy_id": "P-0119",
+   "event_date": "2026-09-28"
+  },
+  "response": {
+   "active": true,
+   "covered_perils": [
+    "water",
+    "fire",
+    "theft",
+    "storm"
+   ],
+   "exclusions": []
+  }
+ },
+ {
+  "args": {
+   "policy_id": "P-0120",
+   "event_date": "2026-10-22"
+  },
+  "response": {
+   "active": true,
+   "covered_perils": [
+    "water",
+    "fire",
+    "theft",
+    "storm"
+   ],
+   "exclusions": []
+  }
+ },
+ {
+  "args": {
+   "policy_id": "P-0121",
+   "event_date": "2026-11-27"
+  },
+  "response": {
+   "active": true,
+   "covered_perils": [
+    "water",
+    "fire",
+    "theft",
+    "storm"
+   ],
+   "exclusions": []
+  }
+ },
+ {
+  "args": {
+   "policy_id": "P-0122",
+   "event_date": "2026-10-06"
+  },
+  "response": {
+   "active": true,
+   "covered_perils": [
+    "water",
+    "fire",
+    "theft",
+    "storm"
+   ],
+   "exclusions": []
+  }
+ },
+ {
+  "args": {
+   "policy_id": "P-0123",
+   "event_date": "2026-09-27"
+  },
+  "response": {
+   "active": true,
+   "covered_perils": [
+    "water",
+    "fire",
+    "theft",
+    "storm"
+   ],
+   "exclusions": []
+  }
+ },
+ {
+  "args": {
+   "policy_id": "P-0124",
+   "event_date": "2026-10-21"
+  },
+  "response": {
+   "active": true,
+   "covered_perils": [
+    "water",
+    "fire",
+    "theft",
+    "storm"
+   ],
+   "exclusions": []
+  }
+ },
+ {
+  "args": {
+   "policy_id": "P-0125",
+   "event_date": "2026-09-23"
+  },
+  "response": {
+   "active": true,
+   "covered_perils": [
+    "water",
+    "fire",
+    "theft",
+    "storm"
+   ],
+   "exclusions": []
+  }
+ },
+ {
+  "args": {
+   "policy_id": "P-0126",
+   "event_date": "2026-10-11"
+  },
+  "response": {
+   "active": true,
+   "covered_perils": [
+    "water",
+    "fire",
+    "theft",
+    "storm"
+   ],
+   "exclusions": []
+  }
+ },
+ {
+  "args": {
+   "policy_id": "P-0127",
+   "event_date": "2026-09-13"
+  },
+  "response": {
+   "active": true,
+   "covered_perils": [
+    "water",
+    "fire",
+    "theft",
+    "storm"
+   ],
+   "exclusions": []
+  }
+ },
+ {
+  "args": {
+   "policy_id": "P-0128",
+   "event_date": "2026-09-14"
+  },
+  "response": {
+   "active": true,
+   "covered_perils": [
+    "water",
+    "fire",
+    "theft",
+    "storm"
+   ],
+   "exclusions": []
+  }
+ },
+ {
+  "args": {
+   "policy_id": "P-0129",
+   "event_date": "2026-10-14"
+  },
+  "response": {
+   "active": true,
+   "covered_perils": [
+    "water",
+    "fire",
+    "theft",
+    "storm"
+   ],
+   "exclusions": []
+  }
+ },
+ {
+  "args": {
+   "policy_id": "P-0130",
+   "event_date": "2026-10-25"
+  },
+  "response": {
+   "active": true,
+   "covered_perils": [
+    "water",
+    "fire",
+    "theft",
+    "storm"
+   ],
+   "exclusions": []
+  }
+ },
+ {
+  "args": {
+   "policy_id": "P-0131",
+   "event_date": "2026-10-16"
+  },
+  "response": {
+   "active": true,
+   "covered_perils": [
+    "water",
+    "fire",
+    "theft",
+    "storm"
+   ],
+   "exclusions": []
+  }
+ },
+ {
+  "args": {
+   "policy_id": "P-0132",
+   "event_date": "2026-10-28"
+  },
+  "response": {
+   "active": true,
+   "covered_perils": [
+    "water",
+    "fire",
+    "theft",
+    "storm"
+   ],
+   "exclusions": []
+  }
+ },
+ {
+  "args": {
+   "policy_id": "P-0133",
+   "event_date": "2026-11-08"
+  },
+  "response": {
+   "active": true,
+   "covered_perils": [
+    "water",
+    "fire",
+    "theft",
+    "storm"
+   ],
+   "exclusions": []
+  }
+ },
+ {
+  "args": {
+   "policy_id": "P-0134",
+   "event_date": "2026-10-16"
+  },
+  "response": {
+   "active": true,
+   "covered_perils": [
+    "water",
+    "fire",
+    "theft",
+    "storm"
+   ],
+   "exclusions": []
+  }
+ },
+ {
+  "args": {
+   "policy_id": "P-0135",
+   "event_date": "2026-11-22"
+  },
+  "response": {
+   "active": true,
+   "covered_perils": [
+    "water",
+    "fire",
+    "theft",
+    "storm"
+   ],
+   "exclusions": []
+  }
+ },
+ {
+  "args": {
+   "policy_id": "P-0136",
+   "event_date": "2026-10-05"
+  },
+  "response": {
+   "active": true,
+   "covered_perils": [
+    "water",
+    "fire",
+    "theft",
+    "storm"
+   ],
+   "exclusions": []
+  }
+ },
+ {
+  "args": {
+   "policy_id": "P-0137",
+   "event_date": "2026-11-22"
+  },
+  "response": {
+   "active": true,
+   "covered_perils": [
+    "water",
+    "fire",
+    "theft",
+    "storm"
+   ],
+   "exclusions": []
+  }
+ },
+ {
+  "args": {
+   "policy_id": "P-0138",
+   "event_date": "2026-09-28"
+  },
+  "response": {
+   "active": true,
+   "covered_perils": [
+    "water",
+    "fire",
+    "theft",
+    "storm"
+   ],
+   "exclusions": []
+  }
+ },
+ {
+  "args": {
+   "policy_id": "P-0139",
+   "event_date": "2026-10-13"
+  },
+  "response": {
+   "active": true,
+   "covered_perils": [
+    "water",
+    "fire",
+    "theft",
+    "storm"
+   ],
+   "exclusions": []
+  }
+ },
+ {
+  "args": {
+   "policy_id": "P-0140",
+   "event_date": "2026-10-11"
+  },
+  "response": {
+   "active": true,
+   "covered_perils": [
+    "water",
+    "fire",
+    "theft",
+    "storm"
+   ],
+   "exclusions": []
+  }
+ },
+ {
+  "args": {
+   "policy_id": "P-0141",
+   "event_date": "2026-10-27"
+  },
+  "response": {
+   "active": true,
+   "covered_perils": [
+    "water",
+    "fire",
+    "theft",
+    "storm"
+   ],
+   "exclusions": []
+  }
+ },
+ {
+  "args": {
+   "policy_id": "P-0142",
+   "event_date": "2026-11-18"
+  },
+  "response": {
+   "active": true,
+   "covered_perils": [
+    "water",
+    "fire",
+    "theft",
+    "storm"
+   ],
+   "exclusions": []
+  }
+ },
+ {
+  "args": {
+   "policy_id": "P-0143",
+   "event_date": "2026-11-03"
+  },
+  "response": {
+   "active": true,
+   "covered_perils": [
+    "water",
+    "fire",
+    "theft",
+    "storm"
+   ],
+   "exclusions": []
+  }
+ },
+ {
+  "args": {
+   "policy_id": "P-0144",
+   "event_date": "2026-09-07"
+  },
+  "response": {
+   "active": true,
+   "covered_perils": [
+    "water",
+    "fire",
+    "theft",
+    "storm"
+   ],
+   "exclusions": []
+  }
+ },
+ {
+  "args": {
+   "policy_id": "P-0145",
+   "event_date": "2026-09-05"
+  },
+  "response": {
+   "active": true,
+   "covered_perils": [
+    "water",
+    "fire",
+    "theft",
+    "storm"
+   ],
+   "exclusions": []
+  }
+ },
+ {
+  "args": {
+   "policy_id": "P-0146",
+   "event_date": "2026-11-07"
+  },
+  "response": {
+   "active": true,
+   "covered_perils": [
+    "water",
+    "fire",
+    "theft",
+    "storm"
+   ],
+   "exclusions": []
+  }
+ },
+ {
+  "args": {
+   "policy_id": "P-0147",
+   "event_date": "2026-10-06"
+  },
+  "response": {
+   "active": true,
+   "covered_perils": [
+    "water",
+    "fire",
+    "theft",
+    "storm"
+   ],
+   "exclusions": []
+  }
+ },
+ {
+  "args": {
+   "policy_id": "P-0148",
+   "event_date": "2026-10-04"
+  },
+  "response": {
+   "active": true,
+   "covered_perils": [
+    "water",
+    "fire",
+    "theft",
+    "storm"
+   ],
+   "exclusions": []
+  }
+ },
+ {
+  "args": {
+   "policy_id": "P-0149",
+   "event_date": "2026-11-13"
+  },
+  "response": {
+   "active": true,
+   "covered_perils": [
+    "water",
+    "fire",
+    "theft",
+    "storm"
+   ],
+   "exclusions": []
+  }
+ },
+ {
+  "args": {
+   "policy_id": "P-0150",
+   "event_date": "2026-09-19"
+  },
+  "response": {
+   "active": true,
+   "covered_perils": [
+    "water",
+    "fire",
+    "theft",
+    "storm"
+   ],
+   "exclusions": []
+  }
+ },
+ {
+  "args": {
+   "policy_id": "P-0151",
+   "event_date": "2026-09-23"
+  },
+  "response": {
+   "active": true,
+   "covered_perils": [
+    "water",
+    "fire",
+    "theft",
+    "storm"
+   ],
+   "exclusions": []
+  }
+ },
+ {
+  "args": {
+   "policy_id": "P-0152",
+   "event_date": "2026-11-26"
+  },
+  "response": {
+   "active": true,
+   "covered_perils": [
+    "water",
+    "fire",
+    "theft",
+    "storm"
+   ],
+   "exclusions": []
+  }
+ },
+ {
+  "args": {
+   "policy_id": "P-0153",
+   "event_date": "2026-11-26"
+  },
+  "response": {
+   "active": true,
+   "covered_perils": [
+    "water",
+    "fire",
+    "theft",
+    "storm"
+   ],
+   "exclusions": []
+  }
+ },
+ {
+  "args": {
+   "policy_id": "P-0154",
+   "event_date": "2026-11-14"
+  },
+  "response": {
+   "active": true,
+   "covered_perils": [
+    "water",
+    "fire",
+    "theft",
+    "storm"
+   ],
+   "exclusions": []
+  }
+ },
+ {
+  "args": {
+   "policy_id": "P-0155",
+   "event_date": "2026-09-17"
+  },
+  "response": {
+   "active": true,
+   "covered_perils": [
+    "water",
+    "fire",
+    "theft",
+    "storm"
+   ],
+   "exclusions": []
+  }
+ },
+ {
+  "args": {
+   "policy_id": "P-0156",
+   "event_date": "2026-09-28"
+  },
+  "response": {
+   "active": true,
+   "covered_perils": [
+    "water",
+    "fire",
+    "theft",
+    "storm"
+   ],
+   "exclusions": []
+  }
+ },
+ {
+  "args": {
+   "policy_id": "P-0157",
+   "event_date": "2026-09-14"
+  },
+  "response": {
+   "active": true,
+   "covered_perils": [
+    "water",
+    "fire",
+    "theft",
+    "storm"
+   ],
+   "exclusions": []
+  }
+ },
+ {
+  "args": {
+   "policy_id": "P-0158",
+   "event_date": "2026-10-23"
+  },
+  "response": {
+   "active": true,
+   "covered_perils": [
+    "water",
+    "fire",
+    "theft",
+    "storm"
+   ],
+   "exclusions": []
+  }
+ },
+ {
+  "args": {
+   "policy_id": "P-0159",
+   "event_date": "2026-09-24"
+  },
+  "response": {
+   "active": true,
+   "covered_perils": [
+    "water",
+    "fire",
+    "theft",
+    "storm"
+   ],
+   "exclusions": []
+  }
+ },
+ {
+  "args": {
+   "policy_id": "P-0160",
+   "event_date": "2026-10-20"
+  },
+  "response": {
+   "active": true,
+   "covered_perils": [
+    "water",
+    "fire",
+    "theft",
+    "storm"
+   ],
+   "exclusions": []
+  }
+ },
+ {
+  "args": {
+   "policy_id": "P-0161",
+   "event_date": "2026-10-15"
+  },
+  "response": {
+   "active": true,
+   "covered_perils": [
+    "water",
+    "fire",
+    "theft",
+    "storm"
+   ],
+   "exclusions": []
+  }
+ },
+ {
+  "args": {
+   "policy_id": "P-0162",
+   "event_date": "2026-11-19"
+  },
+  "response": {
+   "active": true,
+   "covered_perils": [
+    "water",
+    "fire",
+    "theft",
+    "storm"
+   ],
+   "exclusions": []
+  }
+ },
+ {
+  "args": {
+   "policy_id": "P-0163",
+   "event_date": "2026-10-28"
+  },
+  "response": {
+   "active": true,
+   "covered_perils": [
+    "water",
+    "fire",
+    "theft",
+    "storm"
+   ],
+   "exclusions": []
+  }
+ },
+ {
+  "args": {
+   "policy_id": "P-0164",
+   "event_date": "2026-09-09"
+  },
+  "response": {
+   "active": true,
+   "covered_perils": [
+    "water",
+    "fire",
+    "theft",
+    "storm"
+   ],
+   "exclusions": []
+  }
+ },
+ {
+  "args": {
+   "policy_id": "P-0165",
+   "event_date": "2026-09-25"
+  },
+  "response": {
+   "active": true,
+   "covered_perils": [
+    "water",
+    "fire",
+    "theft",
+    "storm"
+   ],
+   "exclusions": []
+  }
+ },
+ {
+  "args": {
+   "policy_id": "P-0166",
+   "event_date": "2026-11-20"
+  },
+  "response": {
+   "active": true,
+   "covered_perils": [
+    "water",
+    "fire",
+    "theft",
+    "storm"
+   ],
+   "exclusions": []
+  }
+ },
+ {
+  "args": {
+   "policy_id": "P-0167",
+   "event_date": "2026-10-11"
+  },
+  "response": {
+   "active": true,
+   "covered_perils": [
+    "water",
+    "fire",
+    "theft",
+    "storm"
+   ],
+   "exclusions": []
+  }
+ },
+ {
+  "args": {
+   "policy_id": "P-0168",
+   "event_date": "2026-10-28"
+  },
+  "response": {
+   "active": true,
+   "covered_perils": [
+    "water",
+    "fire",
+    "theft",
+    "storm"
+   ],
+   "exclusions": []
+  }
+ },
+ {
+  "args": {
+   "policy_id": "P-0169",
+   "event_date": "2026-09-16"
+  },
+  "response": {
+   "active": true,
+   "covered_perils": [
+    "water",
+    "fire",
+    "theft",
+    "storm"
+   ],
+   "exclusions": []
+  }
+ },
+ {
+  "args": {
+   "policy_id": "P-0170",
+   "event_date": "2026-10-26"
+  },
+  "response": {
+   "active": true,
+   "covered_perils": [
+    "water",
+    "fire",
+    "theft",
+    "storm"
+   ],
+   "exclusions": []
+  }
+ },
+ {
+  "args": {
+   "policy_id": "P-0171",
+   "event_date": "2026-10-09"
+  },
+  "response": {
+   "active": true,
+   "covered_perils": [
+    "water",
+    "fire",
+    "theft",
+    "storm"
+   ],
+   "exclusions": []
+  }
+ },
+ {
+  "args": {
+   "policy_id": "P-0172",
+   "event_date": "2026-11-09"
+  },
+  "response": {
+   "active": true,
+   "covered_perils": [
+    "water",
+    "fire",
+    "theft",
+    "storm"
+   ],
+   "exclusions": []
+  }
+ },
+ {
+  "args": {
+   "policy_id": "P-0173",
+   "event_date": "2026-09-17"
+  },
+  "response": {
+   "active": true,
+   "covered_perils": [
+    "water",
+    "fire",
+    "theft",
+    "storm"
+   ],
+   "exclusions": []
+  }
+ },
+ {
+  "args": {
+   "policy_id": "P-0174",
+   "event_date": "2026-09-08"
+  },
+  "response": {
+   "active": true,
+   "covered_perils": [
+    "water",
+    "fire",
+    "theft",
+    "storm"
+   ],
+   "exclusions": []
+  }
+ },
+ {
+  "args": {
+   "policy_id": "P-0175",
+   "event_date": "2026-10-18"
+  },
+  "response": {
+   "active": true,
+   "covered_perils": [
+    "water",
+    "fire",
+    "theft",
+    "storm"
+   ],
+   "exclusions": []
+  }
+ },
+ {
+  "args": {
+   "policy_id": "P-0176",
+   "event_date": "2026-11-16"
+  },
+  "response": {
+   "active": true,
+   "covered_perils": [
+    "water",
+    "fire",
+    "theft",
+    "storm"
+   ],
+   "exclusions": []
+  }
+ },
+ {
+  "args": {
+   "policy_id": "P-0177",
+   "event_date": "2026-11-16"
+  },
+  "response": {
+   "active": true,
+   "covered_perils": [
+    "water",
+    "fire",
+    "theft",
+    "storm"
+   ],
+   "exclusions": []
+  }
+ },
+ {
+  "args": {
+   "policy_id": "P-0178",
+   "event_date": "2026-09-03"
+  },
+  "response": {
+   "active": true,
+   "covered_perils": [
+    "water",
+    "fire",
+    "theft",
+    "storm"
+   ],
+   "exclusions": []
+  }
+ },
+ {
+  "args": {
+   "policy_id": "P-0179",
+   "event_date": "2026-09-13"
+  },
+  "response": {
+   "active": true,
+   "covered_perils": [
+    "water",
+    "fire",
+    "theft",
+    "storm"
+   ],
+   "exclusions": []
+  }
+ },
+ {
+  "args": {
+   "policy_id": "P-0180",
+   "event_date": "2026-10-22"
+  },
+  "response": {
+   "active": true,
+   "covered_perils": [
+    "water",
+    "fire",
+    "theft",
+    "storm"
+   ],
+   "exclusions": []
+  }
+ },
+ {
+  "args": {
+   "policy_id": "P-0181",
+   "event_date": "2026-11-17"
+  },
+  "response": {
+   "active": true,
+   "covered_perils": [
+    "water",
+    "fire",
+    "theft",
+    "storm"
+   ],
+   "exclusions": []
+  }
+ },
+ {
+  "args": {
+   "policy_id": "P-0182",
+   "event_date": "2026-11-18"
+  },
+  "response": {
+   "active": true,
+   "covered_perils": [
+    "water",
+    "fire",
+    "theft",
+    "storm"
+   ],
+   "exclusions": []
+  }
+ },
+ {
+  "args": {
+   "policy_id": "P-0183",
+   "event_date": "2026-11-15"
+  },
+  "response": {
+   "active": true,
+   "covered_perils": [
+    "water",
+    "fire",
+    "theft",
+    "storm"
+   ],
+   "exclusions": []
+  }
+ },
+ {
+  "args": {
+   "policy_id": "P-0184",
+   "event_date": "2026-10-08"
+  },
+  "response": {
+   "active": true,
+   "covered_perils": [
+    "water",
+    "fire",
+    "theft",
+    "storm"
+   ],
+   "exclusions": []
+  }
+ },
+ {
+  "args": {
+   "policy_id": "P-0185",
+   "event_date": "2026-10-04"
+  },
+  "response": {
+   "active": true,
+   "covered_perils": [
+    "water",
+    "fire",
+    "theft",
+    "storm"
+   ],
+   "exclusions": []
+  }
+ },
+ {
+  "args": {
+   "policy_id": "P-0186",
+   "event_date": "2026-09-24"
+  },
+  "response": {
+   "active": true,
+   "covered_perils": [
+    "water",
+    "fire",
+    "theft",
+    "storm"
+   ],
+   "exclusions": []
+  }
+ },
+ {
+  "args": {
+   "policy_id": "P-0187",
+   "event_date": "2026-11-19"
+  },
+  "response": {
+   "active": true,
+   "covered_perils": [
+    "water",
+    "fire",
+    "theft",
+    "storm"
+   ],
+   "exclusions": []
+  }
+ },
+ {
+  "args": {
+   "policy_id": "P-0188",
+   "event_date": "2026-09-10"
+  },
+  "response": {
+   "active": true,
+   "covered_perils": [
+    "water",
+    "fire",
+    "theft",
+    "storm"
+   ],
+   "exclusions": []
+  }
+ },
+ {
+  "args": {
+   "policy_id": "P-0189",
+   "event_date": "2026-09-10"
+  },
+  "response": {
+   "active": true,
+   "covered_perils": [
+    "water",
+    "fire",
+    "theft",
+    "storm"
+   ],
+   "exclusions": []
+  }
+ },
+ {
+  "args": {
+   "policy_id": "P-0190",
+   "event_date": "2026-09-09"
+  },
+  "response": {
+   "active": true,
+   "covered_perils": [
+    "water",
+    "fire",
+    "theft",
+    "storm"
+   ],
+   "exclusions": []
+  }
+ },
+ {
+  "args": {
+   "policy_id": "P-0191",
+   "event_date": "2026-11-10"
+  },
+  "response": {
+   "active": true,
+   "covered_perils": [
+    "water",
+    "fire",
+    "theft",
+    "storm"
+   ],
+   "exclusions": []
+  }
+ },
+ {
+  "args": {
+   "policy_id": "P-0192",
+   "event_date": "2026-09-28"
+  },
+  "response": {
+   "active": true,
+   "covered_perils": [
+    "water",
+    "fire",
+    "theft",
+    "storm"
+   ],
+   "exclusions": []
+  }
+ },
+ {
+  "args": {
+   "policy_id": "P-0193",
+   "event_date": "2026-10-16"
+  },
+  "response": {
+   "active": true,
+   "covered_perils": [
+    "water",
+    "fire",
+    "theft",
+    "storm"
+   ],
+   "exclusions": []
+  }
+ },
+ {
+  "args": {
+   "policy_id": "P-0194",
+   "event_date": "2026-10-06"
+  },
+  "response": {
+   "active": true,
+   "covered_perils": [
+    "water",
+    "fire",
+    "theft",
+    "storm"
+   ],
+   "exclusions": []
+  }
+ },
+ {
+  "args": {
+   "policy_id": "P-0195",
+   "event_date": "2026-10-04"
+  },
+  "response": {
+   "active": true,
+   "covered_perils": [
+    "water",
+    "fire",
+    "theft",
+    "storm"
+   ],
+   "exclusions": []
+  }
+ },
+ {
+  "args": {
+   "policy_id": "P-0196",
+   "event_date": "2026-10-03"
+  },
+  "response": {
+   "active": true,
+   "covered_perils": [
+    "water",
+    "fire",
+    "theft",
+    "storm"
+   ],
+   "exclusions": []
+  }
+ },
+ {
+  "args": {
+   "policy_id": "P-0197",
+   "event_date": "2026-09-26"
+  },
+  "response": {
+   "active": true,
+   "covered_perils": [
+    "water",
+    "fire",
+    "theft",
+    "storm"
+   ],
+   "exclusions": []
+  }
+ },
+ {
+  "args": {
+   "policy_id": "P-0198",
+   "event_date": "2026-09-04"
+  },
+  "response": {
+   "active": true,
+   "covered_perils": [
+    "water",
+    "fire",
+    "theft",
+    "storm"
+   ],
+   "exclusions": []
+  }
+ },
+ {
+  "args": {
+   "policy_id": "P-0199",
+   "event_date": "2026-11-26"
+  },
+  "response": {
+   "active": true,
+   "covered_perils": [
+    "water",
+    "fire",
+    "theft",
+    "storm"
+   ],
+   "exclusions": []
+  }
+ },
+ {
+  "args": {
+   "policy_id": "P-0200",
+   "event_date": "2026-10-15"
+  },
+  "response": {
+   "active": true,
+   "covered_perils": [
+    "water",
+    "fire",
+    "theft",
+    "storm"
+   ],
+   "exclusions": []
+  }
+ },
+ {
+  "args": {
+   "policy_id": "P-0201",
+   "event_date": "2026-11-14"
+  },
+  "response": {
+   "active": true,
+   "covered_perils": [
+    "water",
+    "fire",
+    "theft",
+    "storm"
+   ],
+   "exclusions": []
+  }
+ },
+ {
+  "args": {
+   "policy_id": "P-0202",
+   "event_date": "2026-11-02"
+  },
+  "response": {
+   "active": true,
+   "covered_perils": [
+    "water",
+    "fire",
+    "theft",
+    "storm"
+   ],
+   "exclusions": []
+  }
+ },
+ {
+  "args": {
+   "policy_id": "P-0203",
+   "event_date": "2026-11-07"
+  },
+  "response": {
+   "active": true,
+   "covered_perils": [
+    "water",
+    "fire",
+    "theft",
+    "storm"
+   ],
+   "exclusions": []
+  }
+ },
+ {
+  "args": {
+   "policy_id": "P-0204",
+   "event_date": "2026-09-08"
+  },
+  "response": {
+   "active": true,
+   "covered_perils": [
+    "water",
+    "fire",
+    "theft",
+    "storm"
+   ],
+   "exclusions": []
+  }
+ },
+ {
+  "args": {
+   "policy_id": "P-0205",
+   "event_date": "2026-09-06"
+  },
+  "response": {
+   "active": true,
+   "covered_perils": [
+    "water",
+    "fire",
+    "theft",
+    "storm"
+   ],
+   "exclusions": []
+  }
+ },
+ {
+  "args": {
+   "policy_id": "P-0206",
+   "event_date": "2026-10-23"
+  },
+  "response": {
+   "active": true,
+   "covered_perils": [
+    "water",
+    "fire",
+    "theft",
+    "storm"
+   ],
+   "exclusions": []
+  }
+ },
+ {
+  "args": {
+   "policy_id": "P-0207",
+   "event_date": "2026-09-08"
+  },
+  "response": {
+   "active": true,
+   "covered_perils": [
+    "water",
+    "fire",
+    "theft",
+    "storm"
+   ],
+   "exclusions": []
+  }
+ },
+ {
+  "args": {
+   "policy_id": "P-0208",
+   "event_date": "2026-11-28"
+  },
+  "response": {
+   "active": true,
+   "covered_perils": [
+    "water",
+    "fire",
+    "theft",
+    "storm"
+   ],
+   "exclusions": []
+  }
+ },
+ {
+  "args": {
+   "policy_id": "P-0209",
+   "event_date": "2026-11-08"
+  },
+  "response": {
+   "active": true,
+   "covered_perils": [
+    "water",
+    "fire",
+    "theft",
+    "storm"
+   ],
+   "exclusions": []
+  }
+ },
+ {
+  "args": {
+   "policy_id": "P-0210",
+   "event_date": "2026-11-22"
+  },
+  "response": {
+   "active": true,
+   "covered_perils": [
+    "water",
+    "fire",
+    "theft",
+    "storm"
+   ],
+   "exclusions": []
+  }
+ },
+ {
+  "args": {
+   "policy_id": "P-0211",
+   "event_date": "2026-09-18"
+  },
+  "response": {
+   "active": false,
+   "covered_perils": [],
+   "exclusions": []
+  }
+ },
+ {
+  "args": {
+   "policy_id": "P-0212",
+   "event_date": "2026-09-09"
+  },
+  "response": {
+   "active": false,
+   "covered_perils": [],
+   "exclusions": []
+  }
+ },
+ {
+  "args": {
+   "policy_id": "P-0213",
+   "event_date": "2026-09-06"
+  },
+  "response": {
+   "active": false,
+   "covered_perils": [],
+   "exclusions": []
+  }
+ },
+ {
+  "args": {
+   "policy_id": "P-0214",
+   "event_date": "2026-11-27"
+  },
+  "response": {
+   "active": false,
+   "covered_perils": [],
+   "exclusions": []
+  }
+ },
+ {
+  "args": {
+   "policy_id": "P-0215",
+   "event_date": "2026-09-15"
+  },
+  "response": {
+   "active": false,
+   "covered_perils": [],
+   "exclusions": []
+  }
+ },
+ {
+  "args": {
+   "policy_id": "P-0216",
+   "event_date": "2026-10-09"
+  },
+  "response": {
+   "active": false,
+   "covered_perils": [],
+   "exclusions": []
+  }
+ },
+ {
+  "args": {
+   "policy_id": "P-0217",
+   "event_date": "2026-09-20"
+  },
+  "response": {
+   "active": false,
+   "covered_perils": [],
+   "exclusions": []
+  }
+ },
+ {
+  "args": {
+   "policy_id": "P-0218",
+   "event_date": "2026-11-11"
+  },
+  "response": {
+   "active": false,
+   "covered_perils": [],
+   "exclusions": []
+  }
+ },
+ {
+  "args": {
+   "policy_id": "P-0219",
+   "event_date": "2026-09-08"
+  },
+  "response": {
+   "active": false,
+   "covered_perils": [],
+   "exclusions": []
+  }
+ },
+ {
+  "args": {
+   "policy_id": "P-0220",
+   "event_date": "2026-11-27"
+  },
+  "response": {
+   "active": false,
+   "covered_perils": [],
+   "exclusions": []
+  }
+ },
+ {
+  "args": {
+   "policy_id": "P-0221",
+   "event_date": "2026-09-25"
+  },
+  "response": {
+   "active": false,
+   "covered_perils": [],
+   "exclusions": []
+  }
+ },
+ {
+  "args": {
+   "policy_id": "P-0222",
+   "event_date": "2026-11-21"
+  },
+  "response": {
+   "active": false,
+   "covered_perils": [],
+   "exclusions": []
+  }
+ },
+ {
+  "args": {
+   "policy_id": "P-0223",
+   "event_date": "2026-09-19"
+  },
+  "response": {
+   "active": false,
+   "covered_perils": [],
+   "exclusions": []
+  }
+ },
+ {
+  "args": {
+   "policy_id": "P-0224",
+   "event_date": "2026-10-03"
+  },
+  "response": {
+   "active": false,
+   "covered_perils": [],
+   "exclusions": []
+  }
+ },
+ {
+  "args": {
+   "policy_id": "P-0225",
+   "event_date": "2026-10-11"
+  },
+  "response": {
+   "active": false,
+   "covered_perils": [],
+   "exclusions": []
+  }
+ },
+ {
+  "args": {
+   "policy_id": "P-0226",
+   "event_date": "2026-09-28"
+  },
+  "response": {
+   "active": false,
+   "covered_perils": [],
+   "exclusions": []
+  }
+ },
+ {
+  "args": {
+   "policy_id": "P-0227",
+   "event_date": "2026-10-23"
+  },
+  "response": {
+   "active": false,
+   "covered_perils": [],
+   "exclusions": []
+  }
+ },
+ {
+  "args": {
+   "policy_id": "P-0228",
+   "event_date": "2026-11-13"
+  },
+  "response": {
+   "active": false,
+   "covered_perils": [],
+   "exclusions": []
+  }
+ },
+ {
+  "args": {
+   "policy_id": "P-0229",
+   "event_date": "2026-09-11"
+  },
+  "response": {
+   "active": false,
+   "covered_perils": [],
+   "exclusions": []
+  }
+ },
+ {
+  "args": {
+   "policy_id": "P-0230",
+   "event_date": "2026-09-25"
+  },
+  "response": {
+   "active": false,
+   "covered_perils": [],
+   "exclusions": []
+  }
+ },
+ {
+  "args": {
+   "policy_id": "P-0231",
+   "event_date": "2026-09-22"
+  },
+  "response": {
+   "active": true,
+   "covered_perils": [
+    "water",
+    "fire",
+    "theft",
+    "storm"
+   ],
+   "exclusions": []
+  }
+ },
+ {
+  "args": {
+   "policy_id": "P-0232",
+   "event_date": "2026-09-07"
+  },
+  "response": {
+   "active": true,
+   "covered_perils": [
+    "water",
+    "fire",
+    "theft",
+    "storm"
+   ],
+   "exclusions": []
+  }
+ },
+ {
+  "args": {
+   "policy_id": "P-0233",
+   "event_date": "2026-11-15"
+  },
+  "response": {
+   "active": true,
+   "covered_perils": [
+    "water",
+    "fire",
+    "theft",
+    "storm"
+   ],
+   "exclusions": []
+  }
+ },
+ {
+  "args": {
+   "policy_id": "P-0234",
+   "event_date": "2026-10-18"
+  },
+  "response": {
+   "active": true,
+   "covered_perils": [
+    "water",
+    "fire",
+    "theft",
+    "storm"
+   ],
+   "exclusions": []
+  }
+ },
+ {
+  "args": {
+   "policy_id": "P-0235",
+   "event_date": "2026-10-23"
+  },
+  "response": {
+   "active": true,
+   "covered_perils": [
+    "water",
+    "fire",
+    "theft",
+    "storm"
+   ],
+   "exclusions": []
+  }
+ },
+ {
+  "args": {
+   "policy_id": "P-0236",
+   "event_date": "2026-09-21"
+  },
+  "response": {
+   "active": true,
+   "covered_perils": [
+    "water",
+    "fire",
+    "theft",
+    "storm"
+   ],
+   "exclusions": []
+  }
+ },
+ {
+  "args": {
+   "policy_id": "P-0237",
+   "event_date": "2026-10-18"
+  },
+  "response": {
+   "active": true,
+   "covered_perils": [
+    "water",
+    "fire",
+    "theft",
+    "storm"
+   ],
+   "exclusions": []
+  }
+ },
+ {
+  "args": {
+   "policy_id": "P-0238",
+   "event_date": "2026-10-03"
+  },
+  "response": {
+   "active": true,
+   "covered_perils": [
+    "water",
+    "fire",
+    "theft",
+    "storm"
+   ],
+   "exclusions": []
+  }
+ },
+ {
+  "args": {
+   "policy_id": "P-0239",
+   "event_date": "2026-10-04"
+  },
+  "response": {
+   "active": true,
+   "covered_perils": [
+    "water",
+    "fire",
+    "theft",
+    "storm"
+   ],
+   "exclusions": []
+  }
+ },
+ {
+  "args": {
+   "policy_id": "P-0240",
+   "event_date": "2026-11-10"
+  },
+  "response": {
+   "active": true,
+   "covered_perils": [
+    "water",
+    "fire",
+    "theft",
+    "storm"
+   ],
+   "exclusions": []
+  }
+ },
+ {
+  "args": {
+   "policy_id": "P-0241",
+   "event_date": "2026-10-16"
+  },
+  "response": {
+   "active": true,
+   "covered_perils": [
+    "water",
+    "fire",
+    "theft",
+    "storm"
+   ],
+   "exclusions": []
+  }
+ },
+ {
+  "args": {
+   "policy_id": "P-0242",
+   "event_date": "2026-11-05"
+  },
+  "response": {
+   "active": true,
+   "covered_perils": [
+    "water",
+    "fire",
+    "theft",
+    "storm"
+   ],
+   "exclusions": []
+  }
+ },
+ {
+  "args": {
+   "policy_id": "P-0243",
+   "event_date": "2026-11-17"
+  },
+  "response": {
+   "active": true,
+   "covered_perils": [
+    "water",
+    "fire",
+    "theft",
+    "storm"
+   ],
+   "exclusions": []
+  }
+ },
+ {
+  "args": {
+   "policy_id": "P-0244",
+   "event_date": "2026-10-25"
+  },
+  "response": {
+   "active": true,
+   "covered_perils": [
+    "water",
+    "fire",
+    "theft",
+    "storm"
+   ],
+   "exclusions": []
+  }
+ },
+ {
+  "args": {
+   "policy_id": "P-0245",
+   "event_date": "2026-11-09"
+  },
+  "response": {
+   "active": true,
+   "covered_perils": [
+    "water",
+    "fire",
+    "theft",
+    "storm"
+   ],
+   "exclusions": []
+  }
+ },
+ {
+  "args": {
+   "policy_id": "P-0246",
+   "event_date": "2026-10-24"
+  },
+  "response": {
+   "active": true,
+   "covered_perils": [
+    "water",
+    "fire",
+    "theft",
+    "storm"
+   ],
+   "exclusions": []
+  }
+ },
+ {
+  "args": {
+   "policy_id": "P-0247",
+   "event_date": "2026-11-19"
+  },
+  "response": {
+   "active": true,
+   "covered_perils": [
+    "water",
+    "fire",
+    "theft",
+    "storm"
+   ],
+   "exclusions": []
+  }
+ },
+ {
+  "args": {
+   "policy_id": "P-0248",
+   "event_date": "2026-10-28"
+  },
+  "response": {
+   "active": true,
+   "covered_perils": [
+    "water",
+    "fire",
+    "theft",
+    "storm"
+   ],
+   "exclusions": []
+  }
+ },
+ {
+  "args": {
+   "policy_id": "P-0249",
+   "event_date": "2026-10-18"
+  },
+  "response": {
+   "active": true,
+   "covered_perils": [
+    "water",
+    "fire",
+    "theft",
+    "storm"
+   ],
+   "exclusions": []
+  }
+ },
+ {
+  "args": {
+   "policy_id": "P-0250",
+   "event_date": "2026-10-11"
+  },
+  "response": {
+   "active": true,
+   "covered_perils": [
+    "water",
+    "fire",
+    "theft",
+    "storm"
+   ],
+   "exclusions": []
+  }
+ },
+ {
+  "args": {
+   "policy_id": "P-0251",
+   "event_date": "2026-11-13"
+  },
+  "response": {
+   "active": true,
+   "covered_perils": [
+    "water",
+    "fire",
+    "theft",
+    "storm"
+   ],
+   "exclusions": []
+  }
+ },
+ {
+  "args": {
+   "policy_id": "P-0252",
+   "event_date": "2026-10-28"
+  },
+  "response": {
+   "active": true,
+   "covered_perils": [
+    "water",
+    "fire",
+    "theft",
+    "storm"
+   ],
+   "exclusions": []
+  }
+ },
+ {
+  "args": {
+   "policy_id": "P-0253",
+   "event_date": "2026-11-08"
+  },
+  "response": {
+   "active": true,
+   "covered_perils": [
+    "water",
+    "fire",
+    "theft",
+    "storm"
+   ],
+   "exclusions": []
+  }
+ },
+ {
+  "args": {
+   "policy_id": "P-0254",
+   "event_date": "2026-10-08"
+  },
+  "response": {
+   "active": true,
+   "covered_perils": [
+    "water",
+    "fire",
+    "theft",
+    "storm"
+   ],
+   "exclusions": []
+  }
+ },
+ {
+  "args": {
+   "policy_id": "P-0255",
+   "event_date": "2026-10-02"
+  },
+  "response": {
+   "active": true,
+   "covered_perils": [
+    "water",
+    "fire",
+    "theft",
+    "storm"
+   ],
+   "exclusions": []
+  }
+ },
+ {
+  "args": {
+   "policy_id": "P-0256",
+   "event_date": "2026-11-16"
+  },
+  "response": {
+   "active": true,
+   "covered_perils": [
+    "water",
+    "fire",
+    "theft",
+    "storm"
+   ],
+   "exclusions": []
+  }
+ },
+ {
+  "args": {
+   "policy_id": "P-0257",
+   "event_date": "2026-10-13"
+  },
+  "response": {
+   "active": true,
+   "covered_perils": [
+    "water",
+    "fire",
+    "theft",
+    "storm"
+   ],
+   "exclusions": []
+  }
+ },
+ {
+  "args": {
+   "policy_id": "P-0258",
+   "event_date": "2026-11-05"
+  },
+  "response": {
+   "active": true,
+   "covered_perils": [
+    "water",
+    "fire",
+    "theft",
+    "storm"
+   ],
+   "exclusions": []
+  }
+ },
+ {
+  "args": {
+   "policy_id": "P-0259",
+   "event_date": "2026-09-05"
+  },
+  "response": {
+   "active": true,
+   "covered_perils": [
+    "water",
+    "fire",
+    "theft",
+    "storm"
+   ],
+   "exclusions": []
+  }
+ },
+ {
+  "args": {
+   "policy_id": "P-0260",
+   "event_date": "2026-11-11"
+  },
+  "response": {
+   "active": true,
+   "covered_perils": [
+    "water",
+    "fire",
+    "theft",
+    "storm"
+   ],
+   "exclusions": []
+  }
+ },
+ {
+  "default": true,
+  "response": {
+   "status": "not_found"
+  }
+ }
 ]

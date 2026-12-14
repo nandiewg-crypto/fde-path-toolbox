@@ -48,3 +48,11 @@ jobs:
         run: |
           pip install anthropic openai google-genai
           python skills/fde-prototype-runner/tests/test_providers.py
+      - name: Run step 07 example end to end
+        working-directory: examples/claims-triage/engagement/03-build
+        run: |
+          python ../../tools/generate_fictional_cases.py
+          git diff --exit-code -- evals/sources mcp-servers   # generator is deterministic
+          python ../../../../skills/fde-golden-dataset/scripts/build_dataset.py --eval-spec ../02-design/eval-spec.yaml --sources evals/sources/fictional-snapshot.jsonl --out /tmp/datasets --version v1
+          python ../../../../skills/fde-graders/scripts/validate_graders.py evals/graders.yaml --dataset evals/datasets/v1 --calibration evals/calibration.csv
+          python ../../../../skills/fde-eval-harness/scripts/run_evals.py --dataset evals/datasets/v1 --graders evals/graders.yaml --spec agent-spec.yaml --prompts prompts --servers mcp-servers --hooks hooks.py --provider replay --human-grades evals/human-grades.csv --out /tmp/evruns

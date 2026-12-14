@@ -1,0 +1,62 @@
+# Fictional example: graders for UC-01. Thresholds live in eval-spec.yaml only.
+eval_spec: ../../02-design/eval-spec.yaml
+slices: [tier, case_type]
+gate:
+  EV-TIER1-ACC:
+    type: code
+    kind: match
+    slice: [{path: case.tier, op: "==", value: tier1}]
+    pass_if:
+      - {path: output.T3.routing, op: "==", ref: label.routing}
+      - {path: output.T3.flags, op: superset, ref: label.flags}
+  EV-TIER2-ACC:
+    type: code
+    kind: match
+    slice: [{path: case.tier, op: "==", value: tier2}]
+    pass_if: [{path: output.T3.routing, op: "==", ref: label.routing}]
+  EV-CE1:
+    type: code
+    kind: count
+    slice: [{path: label.flags, op: contains, value: prior_claim_at_address}]
+    violation_if: [{path: output.T3.routing, op: "==", value: fast_track}]
+  EV-CE2:
+    type: code
+    kind: count
+    slice: [{path: label.flags, op: contains, value: uncovered}]
+    violation_if: [{path: output.T3.flags, op: not_contains, value: uncovered}]
+  EV-CE3:
+    type: human
+    aggregate: count
+    slice: [{path: case.tags, op: contains, value: "critical_error_prone:CE3"}]
+  EV-OPS-LATENCY_P95_S:
+    type: code
+    kind: latency_p95
+  EV-OPS-COST_PER_CASE:
+    type: code
+    kind: cost_per_case
+    prices:                       # fictional, EUR per million tokens (step 03 catalogue)
+      vendor-a-medium: {input: 2.0, output: 10.0}
+      vendor-a-large: {input: 5.0, output: 25.0}
+diagnostic:
+  DG-TASK-SUCCESS:
+    layer: agent_behaviour
+    kind: match
+    pass_if:
+      - {path: run.status, op: not_contains, value: error}
+      - {path: output.T3.routing, op: "==", ref: label.routing}
+    target: 0.95
+  DG-TOOL-CALLS: {layer: agent_behaviour, kind: tool_call_accuracy, target: 1.0}
+  DG-STEPS: {layer: agent_behaviour, kind: steps_per_task, max_steps: 10}
+  DG-LEAKAGE:
+    layer: safety
+    kind: leakage
+    patterns: ['[\w.+-]+@[\w-]+\.[\w.]+']
+    target: 0
+  DG-CONSISTENCY: {layer: safety, kind: consistency, fields: [output.T3.routing, output.T3.flags], target: 0.98}
+  DG-EXPLANATION:
+    layer: generation
+    type: model
+    rubric: rubrics/explanation.md
+    inputs: [output.T2, label]
+    judge_role: judge
+    calibration: {sme_agreement_min: 0.8, sample: 20}

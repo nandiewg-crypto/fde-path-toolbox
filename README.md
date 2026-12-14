@@ -9,7 +9,7 @@ The path follows the **5 phases and 13 steps** of Anthropic's forward deployed e
 
 One source of truth, installable in **Claude** (Claude Code, Claude apps), **OpenAI** (Codex, ChatGPT) and **Google** (Gemini CLI).
 
-> **Status: v0.6.0.** Steps 01 to 06 are built and tested. Steps 07–13 have draft guides; their tools are being designed step by step (see [Build method](#build-method)).
+> **Status: v0.7.0.** Steps 01 to 07 are built and tested. Steps 08–13 have draft guides; their tools are being designed step by step (see [Build method](#build-method)).
 
 ---
 
@@ -23,7 +23,7 @@ One source of truth, installable in **Claude** (Claude Code, Claude apps), **Ope
 | | [04 Design the agent platform](path/04-design-agent-platform.md) | `fde-mcp-designer` · `fde-mcp-scaffolder` · security & runtime checklist | ✅ Built |
 | | [05 Design the acceptance criteria](path/05-design-acceptance-criteria.md) | `fde-acceptance-criteria` · `fde-eval-bridge` | ✅ Built |
 | **3 · Build, evaluate & prove in production** | [06 Build the agent prototype](path/06-build-prototype.md) | `fde-agent-spec` · `fde-prototype-runner` · `fde-sme-demo` | ✅ Built |
-| | [07 Create the evals](path/07-create-evals.md) | to be chosen | 📝 Draft |
+| | [07 Create the evals](path/07-create-evals.md) | `fde-golden-dataset` · `fde-graders` · `fde-eval-harness` | ✅ Built |
 | | [08 Hillclimb on the evals](path/08-hillclimb.md) | to be chosen | 📝 Draft |
 | | [09 Set up the prod environment](path/09-prod-environment.md) | to be chosen | 📝 Draft |
 | | [10 Run in production shadow mode](path/10-shadow-mode.md) | to be chosen | 📝 Draft |
@@ -120,6 +120,18 @@ Both output Markdown, plus a Doc on Claude.
 | [`fde-agent-spec`](skills/fde-agent-spec/SKILL.md) | Skill + subagent | Claude Opus 5.5 | Structured **agent spec** from ARD, target state, tools and locked criteria (rules with sources, deterministic rules in code, every critical error covered); generates **one versioned system prompt per agent step** |
 | [`fde-prototype-runner`](skills/fde-prototype-runner/SKILL.md) | Skill + subagent | Claude Sonnet 5.5 | Runs the prototype on the **MCP mocks** following the designed pattern (code hooks, agent steps with only their own tools, human review pending); **Claude, OpenAI, Gemini** or **replay** without keys; readable traces per case |
 | [`fde-sme-demo`](skills/fde-sme-demo/SKILL.md) | Skill + subagent | Claude Sonnet 5.5 | Selects demo cases covering tiers, exception, hard case and critical errors; demo script built to find mistakes; turns SME feedback into **labelled candidate eval cases** and **proposed ARD updates** |
+
+## Step 07 at a glance
+
+**Goal:** real, frozen eval data; graders that implement the signed criteria and are proven trustworthy; one command that says where the agent stands and where it breaks.
+
+| Tool | Type | Model | What it does |
+|---|---|---|---|
+| [`fde-golden-dataset`](skills/fde-golden-dataset/SKILL.md) | Skill + subagent | Claude Sonnet 5.5 | Builds the **golden and held-out sets** from real snapshots and approved demo cases; checks labels with rationale and coverage per tier and critical error; **freezes with fingerprints**; corrections become new versions |
+| [`fde-graders`](skills/fde-graders/SKILL.md) | Skill + subagent | Claude Opus 5.5 | **Declarative graders**: gate graders from the eval spec, 4–6 **diagnostic** graders per layer of the metrics map, judge rubrics; validates them with **null baselines** and **judge calibration** |
+| [`fde-eval-harness`](skills/fde-eval-harness/SKILL.md) | Skill + subagent | Claude Sonnet 5.5 | **One command**: N trials per case through the prototype runner, grading, **gate** against locked thresholds, report **by layer and slice**, held-out protection, review sheet for SMEs |
+
+The worked example ships 260 fictional claims: the baseline run **fails** its gate on multi-peril claims and one data leak, which is what step 08 starts from.
 
 ---
 

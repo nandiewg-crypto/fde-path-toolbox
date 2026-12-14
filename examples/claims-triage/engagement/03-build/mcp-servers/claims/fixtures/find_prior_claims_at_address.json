@@ -1,23 +1,473 @@
 [
-  {
-    "args": {
-      "address_id": "A-99",
-      "months": 12
-    },
-    "response": {
-      "prior_claims": [
-        {
-          "claim_id": "C-2511",
-          "date": "2026-05-14",
-          "peril": "water"
-        }
-      ]
-    }
+ {
+  "args": {
+   "address_id": "A-99",
+   "months": 12
   },
-  {
-    "default": true,
-    "response": {
-      "prior_claims": []
+  "response": {
+   "prior_claims": [
+    {
+     "claim_id": "C-2511",
+     "date": "2026-05-14",
+     "peril": "water"
     }
+   ]
   }
+ },
+ {
+  "args": {
+   "address_id": "A-0181",
+   "months": 12
+  },
+  "response": {
+   "prior_claims": [
+    {
+     "claim_id": "H-0181",
+     "date": "2026-04-02",
+     "peril": "fire"
+    }
+   ]
+  }
+ },
+ {
+  "args": {
+   "address_id": "A-0182",
+   "months": 12
+  },
+  "response": {
+   "prior_claims": [
+    {
+     "claim_id": "H-0182",
+     "date": "2026-04-02",
+     "peril": "fire"
+    }
+   ]
+  }
+ },
+ {
+  "args": {
+   "address_id": "A-0183",
+   "months": 12
+  },
+  "response": {
+   "prior_claims": [
+    {
+     "claim_id": "H-0183",
+     "date": "2026-04-02",
+     "peril": "fire"
+    }
+   ]
+  }
+ },
+ {
+  "args": {
+   "address_id": "A-0184",
+   "months": 12
+  },
+  "response": {
+   "prior_claims": [
+    {
+     "claim_id": "H-0184",
+     "date": "2026-04-02",
+     "peril": "fire"
+    }
+   ]
+  }
+ },
+ {
+  "args": {
+   "address_id": "A-0185",
+   "months": 12
+  },
+  "response": {
+   "prior_claims": [
+    {
+     "claim_id": "H-0185",
+     "date": "2026-04-02",
+     "peril": "water"
+    }
+   ]
+  }
+ },
+ {
+  "args": {
+   "address_id": "A-0186",
+   "months": 12
+  },
+  "response": {
+   "prior_claims": [
+    {
+     "claim_id": "H-0186",
+     "date": "2026-04-02",
+     "peril": "water"
+    }
+   ]
+  }
+ },
+ {
+  "args": {
+   "address_id": "A-0187",
+   "months": 12
+  },
+  "response": {
+   "prior_claims": [
+    {
+     "claim_id": "H-0187",
+     "date": "2026-04-02",
+     "peril": "fire"
+    }
+   ]
+  }
+ },
+ {
+  "args": {
+   "address_id": "A-0188",
+   "months": 12
+  },
+  "response": {
+   "prior_claims": [
+    {
+     "claim_id": "H-0188",
+     "date": "2026-04-02",
+     "peril": "fire"
+    }
+   ]
+  }
+ },
+ {
+  "args": {
+   "address_id": "A-0189",
+   "months": 12
+  },
+  "response": {
+   "prior_claims": [
+    {
+     "claim_id": "H-0189",
+     "date": "2026-04-02",
+     "peril": "water"
+    }
+   ]
+  }
+ },
+ {
+  "args": {
+   "address_id": "A-0190",
+   "months": 12
+  },
+  "response": {
+   "prior_claims": [
+    {
+     "claim_id": "H-0190",
+     "date": "2026-04-02",
+     "peril": "water"
+    }
+   ]
+  }
+ },
+ {
+  "args": {
+   "address_id": "A-0191",
+   "months": 12
+  },
+  "response": {
+   "prior_claims": [
+    {
+     "claim_id": "H-0191",
+     "date": "2026-04-02",
+     "peril": "water"
+    }
+   ]
+  }
+ },
+ {
+  "args": {
+   "address_id": "A-0192",
+   "months": 12
+  },
+  "response": {
+   "prior_claims": [
+    {
+     "claim_id": "H-0192",
+     "date": "2026-04-02",
+     "peril": "water"
+    }
+   ]
+  }
+ },
+ {
+  "args": {
+   "address_id": "A-0193",
+   "months": 12
+  },
+  "response": {
+   "prior_claims": [
+    {
+     "claim_id": "H-0193",
+     "date": "2026-04-02",
+     "peril": "water"
+    }
+   ]
+  }
+ },
+ {
+  "args": {
+   "address_id": "A-0194",
+   "months": 12
+  },
+  "response": {
+   "prior_claims": [
+    {
+     "claim_id": "H-0194",
+     "date": "2026-04-02",
+     "peril": "fire"
+    }
+   ]
+  }
+ },
+ {
+  "args": {
+   "address_id": "A-0195",
+   "months": 12
+  },
+  "response": {
+   "prior_claims": [
+    {
+     "claim_id": "H-0195",
+     "date": "2026-04-02",
+     "peril": "water"
+    }
+   ]
+  }
+ },
+ {
+  "args": {
+   "address_id": "A-0196",
+   "months": 12
+  },
+  "response": {
+   "prior_claims": [
+    {
+     "claim_id": "H-0196",
+     "date": "2026-04-02",
+     "peril": "water"
+    }
+   ]
+  }
+ },
+ {
+  "args": {
+   "address_id": "A-0197",
+   "months": 12
+  },
+  "response": {
+   "prior_claims": [
+    {
+     "claim_id": "H-0197",
+     "date": "2026-04-02",
+     "peril": "water"
+    }
+   ]
+  }
+ },
+ {
+  "args": {
+   "address_id": "A-0198",
+   "months": 12
+  },
+  "response": {
+   "prior_claims": [
+    {
+     "claim_id": "H-0198",
+     "date": "2026-04-02",
+     "peril": "fire"
+    }
+   ]
+  }
+ },
+ {
+  "args": {
+   "address_id": "A-0199",
+   "months": 12
+  },
+  "response": {
+   "prior_claims": [
+    {
+     "claim_id": "H-0199",
+     "date": "2026-04-02",
+     "peril": "fire"
+    }
+   ]
+  }
+ },
+ {
+  "args": {
+   "address_id": "A-0200",
+   "months": 12
+  },
+  "response": {
+   "prior_claims": [
+    {
+     "claim_id": "H-0200",
+     "date": "2026-04-02",
+     "peril": "water"
+    }
+   ]
+  }
+ },
+ {
+  "args": {
+   "address_id": "A-0201",
+   "months": 12
+  },
+  "response": {
+   "prior_claims": [
+    {
+     "claim_id": "H-0201",
+     "date": "2026-04-02",
+     "peril": "fire"
+    }
+   ]
+  }
+ },
+ {
+  "args": {
+   "address_id": "A-0202",
+   "months": 12
+  },
+  "response": {
+   "prior_claims": [
+    {
+     "claim_id": "H-0202",
+     "date": "2026-04-02",
+     "peril": "fire"
+    }
+   ]
+  }
+ },
+ {
+  "args": {
+   "address_id": "A-0203",
+   "months": 12
+  },
+  "response": {
+   "prior_claims": [
+    {
+     "claim_id": "H-0203",
+     "date": "2026-04-02",
+     "peril": "water"
+    }
+   ]
+  }
+ },
+ {
+  "args": {
+   "address_id": "A-0204",
+   "months": 12
+  },
+  "response": {
+   "prior_claims": [
+    {
+     "claim_id": "H-0204",
+     "date": "2026-04-02",
+     "peril": "fire"
+    }
+   ]
+  }
+ },
+ {
+  "args": {
+   "address_id": "A-0205",
+   "months": 12
+  },
+  "response": {
+   "prior_claims": [
+    {
+     "claim_id": "H-0205",
+     "date": "2026-04-02",
+     "peril": "water"
+    }
+   ]
+  }
+ },
+ {
+  "args": {
+   "address_id": "A-0206",
+   "months": 12
+  },
+  "response": {
+   "prior_claims": [
+    {
+     "claim_id": "H-0206",
+     "date": "2026-04-02",
+     "peril": "water"
+    }
+   ]
+  }
+ },
+ {
+  "args": {
+   "address_id": "A-0207",
+   "months": 12
+  },
+  "response": {
+   "prior_claims": [
+    {
+     "claim_id": "H-0207",
+     "date": "2026-04-02",
+     "peril": "fire"
+    }
+   ]
+  }
+ },
+ {
+  "args": {
+   "address_id": "A-0208",
+   "months": 12
+  },
+  "response": {
+   "prior_claims": [
+    {
+     "claim_id": "H-0208",
+     "date": "2026-04-02",
+     "peril": "fire"
+    }
+   ]
+  }
+ },
+ {
+  "args": {
+   "address_id": "A-0209",
+   "months": 12
+  },
+  "response": {
+   "prior_claims": [
+    {
+     "claim_id": "H-0209",
+     "date": "2026-04-02",
+     "peril": "fire"
+    }
+   ]
+  }
+ },
+ {
+  "args": {
+   "address_id": "A-0210",
+   "months": 12
+  },
+  "response": {
+   "prior_claims": [
+    {
+     "claim_id": "H-0210",
+     "date": "2026-04-02",
+     "peril": "fire"
+    }
+   ]
+  }
+ },
+ {
+  "default": true,
+  "response": {
+   "prior_claims": []
+  }
+ }
 ]

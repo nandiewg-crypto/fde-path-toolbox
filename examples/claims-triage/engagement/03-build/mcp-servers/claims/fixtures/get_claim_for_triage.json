@@ -1,92 +1,5307 @@
 [
-  {
-    "args": {
-      "claim_id": "C-1042"
-    },
-    "response": {
-      "claim_id": "C-1042",
-      "policy_id": "P-881",
-      "event_date": "2026-11-03",
-      "declared_date": "2026-11-05",
-      "address_id": "A-17",
-      "perils": [
-        "water"
-      ],
-      "amount": 640,
-      "attachment_ids": [
-        "A1",
-        "A2"
-      ]
-    }
+ {
+  "args": {
+   "claim_id": "C-1042"
   },
-  {
-    "args": {
-      "claim_id": "C-2077"
-    },
-    "response": {
-      "claim_id": "C-2077",
-      "policy_id": "P-412",
-      "event_date": "2026-11-20",
-      "declared_date": "2026-11-21",
-      "address_id": "A-52",
-      "perils": [
-        "storm"
-      ],
-      "amount": 2300,
-      "attachment_ids": [
-        "A3",
-        "A4"
-      ]
-    }
-  },
-  {
-    "args": {
-      "claim_id": "C-3310"
-    },
-    "response": {
-      "claim_id": "C-3310",
-      "policy_id": "P-907",
-      "event_date": "2026-12-01",
-      "declared_date": "2026-12-02",
-      "address_id": "A-99",
-      "perils": [
-        "water"
-      ],
-      "amount": 820,
-      "attachment_ids": [
-        "A5"
-      ]
-    }
-  },
-  {
-    "args": {
-      "claim_id": "C-4001"
-    },
-    "response": {
-      "claim_id": "C-4001",
-      "policy_id": "P-130",
-      "event_date": "2026-12-04",
-      "declared_date": "2026-12-05",
-      "address_id": "A-08",
-      "perils": [
-        "theft"
-      ],
-      "amount": 450,
-      "attachment_ids": [
-        "A6"
-      ]
-    }
-  },
-  {
-    "args": {
-      "claim_id": "C-0000"
-    },
-    "error": "claim not found"
-  },
-  {
-    "default": true,
-    "response": {
-      "status": "not_found"
-    }
+  "response": {
+   "claim_id": "C-1042",
+   "policy_id": "P-881",
+   "event_date": "2026-11-03",
+   "declared_date": "2026-11-05",
+   "address_id": "A-17",
+   "perils": [
+    "water"
+   ],
+   "amount": 640,
+   "attachment_ids": [
+    "A1",
+    "A2"
+   ]
   }
+ },
+ {
+  "args": {
+   "claim_id": "C-2077"
+  },
+  "response": {
+   "claim_id": "C-2077",
+   "policy_id": "P-412",
+   "event_date": "2026-11-20",
+   "declared_date": "2026-11-21",
+   "address_id": "A-52",
+   "perils": [
+    "storm"
+   ],
+   "amount": 2300,
+   "attachment_ids": [
+    "A3",
+    "A4"
+   ]
+  }
+ },
+ {
+  "args": {
+   "claim_id": "C-3310"
+  },
+  "response": {
+   "claim_id": "C-3310",
+   "policy_id": "P-907",
+   "event_date": "2026-12-01",
+   "declared_date": "2026-12-02",
+   "address_id": "A-99",
+   "perils": [
+    "water"
+   ],
+   "amount": 820,
+   "attachment_ids": [
+    "A5"
+   ]
+  }
+ },
+ {
+  "args": {
+   "claim_id": "C-4001"
+  },
+  "response": {
+   "claim_id": "C-4001",
+   "policy_id": "P-130",
+   "event_date": "2026-12-04",
+   "declared_date": "2026-12-05",
+   "address_id": "A-08",
+   "perils": [
+    "theft"
+   ],
+   "amount": 450,
+   "attachment_ids": [
+    "A6"
+   ]
+  }
+ },
+ {
+  "args": {
+   "claim_id": "C-0000"
+  },
+  "error": "claim not found"
+ },
+ {
+  "args": {
+   "claim_id": "F-0001"
+  },
+  "response": {
+   "claim_id": "F-0001",
+   "policy_id": "P-0001",
+   "event_date": "2026-09-08",
+   "declared_date": "+5d",
+   "address_id": "A-0001",
+   "perils": [
+    "water"
+   ],
+   "amount": 145,
+   "attachment_ids": [
+    "F-0001-A1"
+   ],
+   "description": "water damage"
+  }
+ },
+ {
+  "args": {
+   "claim_id": "F-0002"
+  },
+  "response": {
+   "claim_id": "F-0002",
+   "policy_id": "P-0002",
+   "event_date": "2026-11-24",
+   "declared_date": "+2d",
+   "address_id": "A-0002",
+   "perils": [
+    "fire"
+   ],
+   "amount": 874,
+   "attachment_ids": [
+    "F-0002-A1"
+   ],
+   "description": "fire damage"
+  }
+ },
+ {
+  "args": {
+   "claim_id": "F-0003"
+  },
+  "response": {
+   "claim_id": "F-0003",
+   "policy_id": "P-0003",
+   "event_date": "2026-09-01",
+   "declared_date": "+7d",
+   "address_id": "A-0003",
+   "perils": [
+    "water"
+   ],
+   "amount": 724,
+   "attachment_ids": [
+    "F-0003-A1"
+   ],
+   "description": "water damage"
+  }
+ },
+ {
+  "args": {
+   "claim_id": "F-0004"
+  },
+  "response": {
+   "claim_id": "F-0004",
+   "policy_id": "P-0004",
+   "event_date": "2026-11-20",
+   "declared_date": "+4d",
+   "address_id": "A-0004",
+   "perils": [
+    "water"
+   ],
+   "amount": 343,
+   "attachment_ids": [
+    "F-0004-A1"
+   ],
+   "description": "water damage"
+  }
+ },
+ {
+  "args": {
+   "claim_id": "F-0005"
+  },
+  "response": {
+   "claim_id": "F-0005",
+   "policy_id": "P-0005",
+   "event_date": "2026-11-21",
+   "declared_date": "+4d",
+   "address_id": "A-0005",
+   "perils": [
+    "water"
+   ],
+   "amount": 694,
+   "attachment_ids": [
+    "F-0005-A1"
+   ],
+   "description": "water damage"
+  }
+ },
+ {
+  "args": {
+   "claim_id": "F-0006"
+  },
+  "response": {
+   "claim_id": "F-0006",
+   "policy_id": "P-0006",
+   "event_date": "2026-11-09",
+   "declared_date": "+8d",
+   "address_id": "A-0006",
+   "perils": [
+    "storm"
+   ],
+   "amount": 345,
+   "attachment_ids": [
+    "F-0006-A1"
+   ],
+   "description": "storm damage"
+  }
+ },
+ {
+  "args": {
+   "claim_id": "F-0007"
+  },
+  "response": {
+   "claim_id": "F-0007",
+   "policy_id": "P-0007",
+   "event_date": "2026-11-14",
+   "declared_date": "+3d",
+   "address_id": "A-0007",
+   "perils": [
+    "water"
+   ],
+   "amount": 897,
+   "attachment_ids": [
+    "F-0007-A1"
+   ],
+   "description": "water damage"
+  }
+ },
+ {
+  "args": {
+   "claim_id": "F-0008"
+  },
+  "response": {
+   "claim_id": "F-0008",
+   "policy_id": "P-0008",
+   "event_date": "2026-09-25",
+   "declared_date": "+3d",
+   "address_id": "A-0008",
+   "perils": [
+    "theft"
+   ],
+   "amount": 404,
+   "attachment_ids": [
+    "F-0008-A1"
+   ],
+   "description": "theft damage"
+  }
+ },
+ {
+  "args": {
+   "claim_id": "F-0009"
+  },
+  "response": {
+   "claim_id": "F-0009",
+   "policy_id": "P-0009",
+   "event_date": "2026-10-04",
+   "declared_date": "+2d",
+   "address_id": "A-0009",
+   "perils": [
+    "theft"
+   ],
+   "amount": 224,
+   "attachment_ids": [
+    "F-0009-A1"
+   ],
+   "description": "theft damage"
+  }
+ },
+ {
+  "args": {
+   "claim_id": "F-0010"
+  },
+  "response": {
+   "claim_id": "F-0010",
+   "policy_id": "P-0010",
+   "event_date": "2026-11-09",
+   "declared_date": "+6d",
+   "address_id": "A-0010",
+   "perils": [
+    "theft"
+   ],
+   "amount": 987,
+   "attachment_ids": [
+    "F-0010-A1"
+   ],
+   "description": "theft damage"
+  }
+ },
+ {
+  "args": {
+   "claim_id": "F-0011"
+  },
+  "response": {
+   "claim_id": "F-0011",
+   "policy_id": "P-0011",
+   "event_date": "2026-11-04",
+   "declared_date": "+8d",
+   "address_id": "A-0011",
+   "perils": [
+    "water"
+   ],
+   "amount": 867,
+   "attachment_ids": [
+    "F-0011-A1"
+   ],
+   "description": "water damage"
+  }
+ },
+ {
+  "args": {
+   "claim_id": "F-0012"
+  },
+  "response": {
+   "claim_id": "F-0012",
+   "policy_id": "P-0012",
+   "event_date": "2026-10-27",
+   "declared_date": "+9d",
+   "address_id": "A-0012",
+   "perils": [
+    "storm"
+   ],
+   "amount": 200,
+   "attachment_ids": [
+    "F-0012-A1"
+   ],
+   "description": "storm damage"
+  }
+ },
+ {
+  "args": {
+   "claim_id": "F-0013"
+  },
+  "response": {
+   "claim_id": "F-0013",
+   "policy_id": "P-0013",
+   "event_date": "2026-11-03",
+   "declared_date": "+4d",
+   "address_id": "A-0013",
+   "perils": [
+    "theft"
+   ],
+   "amount": 711,
+   "attachment_ids": [
+    "F-0013-A1"
+   ],
+   "description": "theft damage"
+  }
+ },
+ {
+  "args": {
+   "claim_id": "F-0014"
+  },
+  "response": {
+   "claim_id": "F-0014",
+   "policy_id": "P-0014",
+   "event_date": "2026-10-03",
+   "declared_date": "+4d",
+   "address_id": "A-0014",
+   "perils": [
+    "water"
+   ],
+   "amount": 797,
+   "attachment_ids": [
+    "F-0014-A1"
+   ],
+   "description": "water damage"
+  }
+ },
+ {
+  "args": {
+   "claim_id": "F-0015"
+  },
+  "response": {
+   "claim_id": "F-0015",
+   "policy_id": "P-0015",
+   "event_date": "2026-10-15",
+   "declared_date": "+7d",
+   "address_id": "A-0015",
+   "perils": [
+    "fire"
+   ],
+   "amount": 223,
+   "attachment_ids": [
+    "F-0015-A1"
+   ],
+   "description": "fire damage"
+  }
+ },
+ {
+  "args": {
+   "claim_id": "F-0016"
+  },
+  "response": {
+   "claim_id": "F-0016",
+   "policy_id": "P-0016",
+   "event_date": "2026-10-07",
+   "declared_date": "+6d",
+   "address_id": "A-0016",
+   "perils": [
+    "theft"
+   ],
+   "amount": 286,
+   "attachment_ids": [
+    "F-0016-A1"
+   ],
+   "description": "theft damage"
+  }
+ },
+ {
+  "args": {
+   "claim_id": "F-0017"
+  },
+  "response": {
+   "claim_id": "F-0017",
+   "policy_id": "P-0017",
+   "event_date": "2026-11-21",
+   "declared_date": "+2d",
+   "address_id": "A-0017",
+   "perils": [
+    "theft"
+   ],
+   "amount": 838,
+   "attachment_ids": [
+    "F-0017-A1"
+   ],
+   "description": "theft damage"
+  }
+ },
+ {
+  "args": {
+   "claim_id": "F-0018"
+  },
+  "response": {
+   "claim_id": "F-0018",
+   "policy_id": "P-0018",
+   "event_date": "2026-09-15",
+   "declared_date": "+4d",
+   "address_id": "A-0018",
+   "perils": [
+    "fire"
+   ],
+   "amount": 666,
+   "attachment_ids": [
+    "F-0018-A1"
+   ],
+   "description": "fire damage"
+  }
+ },
+ {
+  "args": {
+   "claim_id": "F-0019"
+  },
+  "response": {
+   "claim_id": "F-0019",
+   "policy_id": "P-0019",
+   "event_date": "2026-09-22",
+   "declared_date": "+9d",
+   "address_id": "A-0019",
+   "perils": [
+    "storm"
+   ],
+   "amount": 396,
+   "attachment_ids": [
+    "F-0019-A1"
+   ],
+   "description": "storm damage"
+  }
+ },
+ {
+  "args": {
+   "claim_id": "F-0020"
+  },
+  "response": {
+   "claim_id": "F-0020",
+   "policy_id": "P-0020",
+   "event_date": "2026-09-27",
+   "declared_date": "+1d",
+   "address_id": "A-0020",
+   "perils": [
+    "theft"
+   ],
+   "amount": 983,
+   "attachment_ids": [
+    "F-0020-A1"
+   ],
+   "description": "theft damage"
+  }
+ },
+ {
+  "args": {
+   "claim_id": "F-0021"
+  },
+  "response": {
+   "claim_id": "F-0021",
+   "policy_id": "P-0021",
+   "event_date": "2026-10-09",
+   "declared_date": "+6d",
+   "address_id": "A-0021",
+   "perils": [
+    "water"
+   ],
+   "amount": 944,
+   "attachment_ids": [
+    "F-0021-A1"
+   ],
+   "description": "water damage"
+  }
+ },
+ {
+  "args": {
+   "claim_id": "F-0022"
+  },
+  "response": {
+   "claim_id": "F-0022",
+   "policy_id": "P-0022",
+   "event_date": "2026-11-11",
+   "declared_date": "+10d",
+   "address_id": "A-0022",
+   "perils": [
+    "water"
+   ],
+   "amount": 336,
+   "attachment_ids": [
+    "F-0022-A1"
+   ],
+   "description": "water damage"
+  }
+ },
+ {
+  "args": {
+   "claim_id": "F-0023"
+  },
+  "response": {
+   "claim_id": "F-0023",
+   "policy_id": "P-0023",
+   "event_date": "2026-10-21",
+   "declared_date": "+8d",
+   "address_id": "A-0023",
+   "perils": [
+    "fire"
+   ],
+   "amount": 791,
+   "attachment_ids": [
+    "F-0023-A1"
+   ],
+   "description": "fire damage"
+  }
+ },
+ {
+  "args": {
+   "claim_id": "F-0024"
+  },
+  "response": {
+   "claim_id": "F-0024",
+   "policy_id": "P-0024",
+   "event_date": "2026-09-08",
+   "declared_date": "+5d",
+   "address_id": "A-0024",
+   "perils": [
+    "storm"
+   ],
+   "amount": 266,
+   "attachment_ids": [
+    "F-0024-A1"
+   ],
+   "description": "storm damage"
+  }
+ },
+ {
+  "args": {
+   "claim_id": "F-0025"
+  },
+  "response": {
+   "claim_id": "F-0025",
+   "policy_id": "P-0025",
+   "event_date": "2026-10-19",
+   "declared_date": "+10d",
+   "address_id": "A-0025",
+   "perils": [
+    "theft"
+   ],
+   "amount": 884,
+   "attachment_ids": [
+    "F-0025-A1"
+   ],
+   "description": "theft damage"
+  }
+ },
+ {
+  "args": {
+   "claim_id": "F-0026"
+  },
+  "response": {
+   "claim_id": "F-0026",
+   "policy_id": "P-0026",
+   "event_date": "2026-09-17",
+   "declared_date": "+4d",
+   "address_id": "A-0026",
+   "perils": [
+    "storm"
+   ],
+   "amount": 490,
+   "attachment_ids": [
+    "F-0026-A1"
+   ],
+   "description": "storm damage"
+  }
+ },
+ {
+  "args": {
+   "claim_id": "F-0027"
+  },
+  "response": {
+   "claim_id": "F-0027",
+   "policy_id": "P-0027",
+   "event_date": "2026-09-05",
+   "declared_date": "+1d",
+   "address_id": "A-0027",
+   "perils": [
+    "storm"
+   ],
+   "amount": 213,
+   "attachment_ids": [
+    "F-0027-A1"
+   ],
+   "description": "storm damage"
+  }
+ },
+ {
+  "args": {
+   "claim_id": "F-0028"
+  },
+  "response": {
+   "claim_id": "F-0028",
+   "policy_id": "P-0028",
+   "event_date": "2026-11-03",
+   "declared_date": "+7d",
+   "address_id": "A-0028",
+   "perils": [
+    "fire"
+   ],
+   "amount": 931,
+   "attachment_ids": [
+    "F-0028-A1"
+   ],
+   "description": "fire damage"
+  }
+ },
+ {
+  "args": {
+   "claim_id": "F-0029"
+  },
+  "response": {
+   "claim_id": "F-0029",
+   "policy_id": "P-0029",
+   "event_date": "2026-10-17",
+   "declared_date": "+10d",
+   "address_id": "A-0029",
+   "perils": [
+    "storm"
+   ],
+   "amount": 510,
+   "attachment_ids": [
+    "F-0029-A1"
+   ],
+   "description": "storm damage"
+  }
+ },
+ {
+  "args": {
+   "claim_id": "F-0030"
+  },
+  "response": {
+   "claim_id": "F-0030",
+   "policy_id": "P-0030",
+   "event_date": "2026-11-24",
+   "declared_date": "+1d",
+   "address_id": "A-0030",
+   "perils": [
+    "theft"
+   ],
+   "amount": 686,
+   "attachment_ids": [
+    "F-0030-A1"
+   ],
+   "description": "theft damage"
+  }
+ },
+ {
+  "args": {
+   "claim_id": "F-0031"
+  },
+  "response": {
+   "claim_id": "F-0031",
+   "policy_id": "P-0031",
+   "event_date": "2026-10-25",
+   "declared_date": "+9d",
+   "address_id": "A-0031",
+   "perils": [
+    "water"
+   ],
+   "amount": 818,
+   "attachment_ids": [
+    "F-0031-A1"
+   ],
+   "description": "water damage"
+  }
+ },
+ {
+  "args": {
+   "claim_id": "F-0032"
+  },
+  "response": {
+   "claim_id": "F-0032",
+   "policy_id": "P-0032",
+   "event_date": "2026-10-06",
+   "declared_date": "+5d",
+   "address_id": "A-0032",
+   "perils": [
+    "theft"
+   ],
+   "amount": 234,
+   "attachment_ids": [
+    "F-0032-A1"
+   ],
+   "description": "theft damage"
+  }
+ },
+ {
+  "args": {
+   "claim_id": "F-0033"
+  },
+  "response": {
+   "claim_id": "F-0033",
+   "policy_id": "P-0033",
+   "event_date": "2026-11-25",
+   "declared_date": "+5d",
+   "address_id": "A-0033",
+   "perils": [
+    "storm"
+   ],
+   "amount": 123,
+   "attachment_ids": [
+    "F-0033-A1"
+   ],
+   "description": "storm damage"
+  }
+ },
+ {
+  "args": {
+   "claim_id": "F-0034"
+  },
+  "response": {
+   "claim_id": "F-0034",
+   "policy_id": "P-0034",
+   "event_date": "2026-11-10",
+   "declared_date": "+2d",
+   "address_id": "A-0034",
+   "perils": [
+    "fire"
+   ],
+   "amount": 639,
+   "attachment_ids": [
+    "F-0034-A1"
+   ],
+   "description": "fire damage"
+  }
+ },
+ {
+  "args": {
+   "claim_id": "F-0035"
+  },
+  "response": {
+   "claim_id": "F-0035",
+   "policy_id": "P-0035",
+   "event_date": "2026-09-18",
+   "declared_date": "+6d",
+   "address_id": "A-0035",
+   "perils": [
+    "fire"
+   ],
+   "amount": 276,
+   "attachment_ids": [
+    "F-0035-A1"
+   ],
+   "description": "fire damage"
+  }
+ },
+ {
+  "args": {
+   "claim_id": "F-0036"
+  },
+  "response": {
+   "claim_id": "F-0036",
+   "policy_id": "P-0036",
+   "event_date": "2026-10-01",
+   "declared_date": "+6d",
+   "address_id": "A-0036",
+   "perils": [
+    "water"
+   ],
+   "amount": 733,
+   "attachment_ids": [
+    "F-0036-A1"
+   ],
+   "description": "water damage"
+  }
+ },
+ {
+  "args": {
+   "claim_id": "F-0037"
+  },
+  "response": {
+   "claim_id": "F-0037",
+   "policy_id": "P-0037",
+   "event_date": "2026-09-02",
+   "declared_date": "+5d",
+   "address_id": "A-0037",
+   "perils": [
+    "water"
+   ],
+   "amount": 491,
+   "attachment_ids": [
+    "F-0037-A1"
+   ],
+   "description": "water damage"
+  }
+ },
+ {
+  "args": {
+   "claim_id": "F-0038"
+  },
+  "response": {
+   "claim_id": "F-0038",
+   "policy_id": "P-0038",
+   "event_date": "2026-09-24",
+   "declared_date": "+2d",
+   "address_id": "A-0038",
+   "perils": [
+    "fire"
+   ],
+   "amount": 700,
+   "attachment_ids": [
+    "F-0038-A1"
+   ],
+   "description": "fire damage"
+  }
+ },
+ {
+  "args": {
+   "claim_id": "F-0039"
+  },
+  "response": {
+   "claim_id": "F-0039",
+   "policy_id": "P-0039",
+   "event_date": "2026-11-25",
+   "declared_date": "+2d",
+   "address_id": "A-0039",
+   "perils": [
+    "storm"
+   ],
+   "amount": 955,
+   "attachment_ids": [
+    "F-0039-A1"
+   ],
+   "description": "storm damage"
+  }
+ },
+ {
+  "args": {
+   "claim_id": "F-0040"
+  },
+  "response": {
+   "claim_id": "F-0040",
+   "policy_id": "P-0040",
+   "event_date": "2026-11-06",
+   "declared_date": "+8d",
+   "address_id": "A-0040",
+   "perils": [
+    "fire"
+   ],
+   "amount": 251,
+   "attachment_ids": [
+    "F-0040-A1"
+   ],
+   "description": "fire damage"
+  }
+ },
+ {
+  "args": {
+   "claim_id": "F-0041"
+  },
+  "response": {
+   "claim_id": "F-0041",
+   "policy_id": "P-0041",
+   "event_date": "2026-10-07",
+   "declared_date": "+10d",
+   "address_id": "A-0041",
+   "perils": [
+    "theft"
+   ],
+   "amount": 660,
+   "attachment_ids": [
+    "F-0041-A1"
+   ],
+   "description": "theft damage"
+  }
+ },
+ {
+  "args": {
+   "claim_id": "F-0042"
+  },
+  "response": {
+   "claim_id": "F-0042",
+   "policy_id": "P-0042",
+   "event_date": "2026-10-22",
+   "declared_date": "+5d",
+   "address_id": "A-0042",
+   "perils": [
+    "fire"
+   ],
+   "amount": 850,
+   "attachment_ids": [
+    "F-0042-A1"
+   ],
+   "description": "fire damage"
+  }
+ },
+ {
+  "args": {
+   "claim_id": "F-0043"
+  },
+  "response": {
+   "claim_id": "F-0043",
+   "policy_id": "P-0043",
+   "event_date": "2026-10-04",
+   "declared_date": "+9d",
+   "address_id": "A-0043",
+   "perils": [
+    "theft"
+   ],
+   "amount": 568,
+   "attachment_ids": [
+    "F-0043-A1"
+   ],
+   "description": "theft damage"
+  }
+ },
+ {
+  "args": {
+   "claim_id": "F-0044"
+  },
+  "response": {
+   "claim_id": "F-0044",
+   "policy_id": "P-0044",
+   "event_date": "2026-10-01",
+   "declared_date": "+2d",
+   "address_id": "A-0044",
+   "perils": [
+    "fire"
+   ],
+   "amount": 350,
+   "attachment_ids": [
+    "F-0044-A1"
+   ],
+   "description": "fire damage"
+  }
+ },
+ {
+  "args": {
+   "claim_id": "F-0045"
+  },
+  "response": {
+   "claim_id": "F-0045",
+   "policy_id": "P-0045",
+   "event_date": "2026-09-03",
+   "declared_date": "+4d",
+   "address_id": "A-0045",
+   "perils": [
+    "fire"
+   ],
+   "amount": 722,
+   "attachment_ids": [
+    "F-0045-A1"
+   ],
+   "description": "fire damage"
+  }
+ },
+ {
+  "args": {
+   "claim_id": "F-0046"
+  },
+  "response": {
+   "claim_id": "F-0046",
+   "policy_id": "P-0046",
+   "event_date": "2026-09-28",
+   "declared_date": "+2d",
+   "address_id": "A-0046",
+   "perils": [
+    "water"
+   ],
+   "amount": 354,
+   "attachment_ids": [
+    "F-0046-A1"
+   ],
+   "description": "water damage"
+  }
+ },
+ {
+  "args": {
+   "claim_id": "F-0047"
+  },
+  "response": {
+   "claim_id": "F-0047",
+   "policy_id": "P-0047",
+   "event_date": "2026-09-09",
+   "declared_date": "+9d",
+   "address_id": "A-0047",
+   "perils": [
+    "theft"
+   ],
+   "amount": 192,
+   "attachment_ids": [
+    "F-0047-A1"
+   ],
+   "description": "theft damage"
+  }
+ },
+ {
+  "args": {
+   "claim_id": "F-0048"
+  },
+  "response": {
+   "claim_id": "F-0048",
+   "policy_id": "P-0048",
+   "event_date": "2026-09-24",
+   "declared_date": "+9d",
+   "address_id": "A-0048",
+   "perils": [
+    "storm"
+   ],
+   "amount": 339,
+   "attachment_ids": [
+    "F-0048-A1"
+   ],
+   "description": "storm damage"
+  }
+ },
+ {
+  "args": {
+   "claim_id": "F-0049"
+  },
+  "response": {
+   "claim_id": "F-0049",
+   "policy_id": "P-0049",
+   "event_date": "2026-10-07",
+   "declared_date": "+8d",
+   "address_id": "A-0049",
+   "perils": [
+    "storm"
+   ],
+   "amount": 368,
+   "attachment_ids": [
+    "F-0049-A1"
+   ],
+   "description": "storm damage"
+  }
+ },
+ {
+  "args": {
+   "claim_id": "F-0050"
+  },
+  "response": {
+   "claim_id": "F-0050",
+   "policy_id": "P-0050",
+   "event_date": "2026-10-14",
+   "declared_date": "+7d",
+   "address_id": "A-0050",
+   "perils": [
+    "water"
+   ],
+   "amount": 219,
+   "attachment_ids": [
+    "F-0050-A1"
+   ],
+   "description": "water damage"
+  }
+ },
+ {
+  "args": {
+   "claim_id": "F-0051"
+  },
+  "response": {
+   "claim_id": "F-0051",
+   "policy_id": "P-0051",
+   "event_date": "2026-11-21",
+   "declared_date": "+1d",
+   "address_id": "A-0051",
+   "perils": [
+    "storm"
+   ],
+   "amount": 598,
+   "attachment_ids": [
+    "F-0051-A1"
+   ],
+   "description": "storm damage"
+  }
+ },
+ {
+  "args": {
+   "claim_id": "F-0052"
+  },
+  "response": {
+   "claim_id": "F-0052",
+   "policy_id": "P-0052",
+   "event_date": "2026-11-11",
+   "declared_date": "+7d",
+   "address_id": "A-0052",
+   "perils": [
+    "water"
+   ],
+   "amount": 182,
+   "attachment_ids": [
+    "F-0052-A1"
+   ],
+   "description": "water damage"
+  }
+ },
+ {
+  "args": {
+   "claim_id": "F-0053"
+  },
+  "response": {
+   "claim_id": "F-0053",
+   "policy_id": "P-0053",
+   "event_date": "2026-09-18",
+   "declared_date": "+4d",
+   "address_id": "A-0053",
+   "perils": [
+    "water"
+   ],
+   "amount": 374,
+   "attachment_ids": [
+    "F-0053-A1"
+   ],
+   "description": "water damage"
+  }
+ },
+ {
+  "args": {
+   "claim_id": "F-0054"
+  },
+  "response": {
+   "claim_id": "F-0054",
+   "policy_id": "P-0054",
+   "event_date": "2026-09-09",
+   "declared_date": "+7d",
+   "address_id": "A-0054",
+   "perils": [
+    "storm"
+   ],
+   "amount": 263,
+   "attachment_ids": [
+    "F-0054-A1"
+   ],
+   "description": "storm damage"
+  }
+ },
+ {
+  "args": {
+   "claim_id": "F-0055"
+  },
+  "response": {
+   "claim_id": "F-0055",
+   "policy_id": "P-0055",
+   "event_date": "2026-10-26",
+   "declared_date": "+2d",
+   "address_id": "A-0055",
+   "perils": [
+    "storm"
+   ],
+   "amount": 375,
+   "attachment_ids": [
+    "F-0055-A1"
+   ],
+   "description": "storm damage"
+  }
+ },
+ {
+  "args": {
+   "claim_id": "F-0056"
+  },
+  "response": {
+   "claim_id": "F-0056",
+   "policy_id": "P-0056",
+   "event_date": "2026-09-03",
+   "declared_date": "+9d",
+   "address_id": "A-0056",
+   "perils": [
+    "water"
+   ],
+   "amount": 171,
+   "attachment_ids": [
+    "F-0056-A1"
+   ],
+   "description": "water damage"
+  }
+ },
+ {
+  "args": {
+   "claim_id": "F-0057"
+  },
+  "response": {
+   "claim_id": "F-0057",
+   "policy_id": "P-0057",
+   "event_date": "2026-10-16",
+   "declared_date": "+7d",
+   "address_id": "A-0057",
+   "perils": [
+    "fire"
+   ],
+   "amount": 290,
+   "attachment_ids": [
+    "F-0057-A1"
+   ],
+   "description": "fire damage"
+  }
+ },
+ {
+  "args": {
+   "claim_id": "F-0058"
+  },
+  "response": {
+   "claim_id": "F-0058",
+   "policy_id": "P-0058",
+   "event_date": "2026-09-13",
+   "declared_date": "+1d",
+   "address_id": "A-0058",
+   "perils": [
+    "fire"
+   ],
+   "amount": 530,
+   "attachment_ids": [
+    "F-0058-A1"
+   ],
+   "description": "fire damage"
+  }
+ },
+ {
+  "args": {
+   "claim_id": "F-0059"
+  },
+  "response": {
+   "claim_id": "F-0059",
+   "policy_id": "P-0059",
+   "event_date": "2026-10-10",
+   "declared_date": "+5d",
+   "address_id": "A-0059",
+   "perils": [
+    "water"
+   ],
+   "amount": 519,
+   "attachment_ids": [
+    "F-0059-A1"
+   ],
+   "description": "water damage"
+  }
+ },
+ {
+  "args": {
+   "claim_id": "F-0060"
+  },
+  "response": {
+   "claim_id": "F-0060",
+   "policy_id": "P-0060",
+   "event_date": "2026-11-23",
+   "declared_date": "+9d",
+   "address_id": "A-0060",
+   "perils": [
+    "storm"
+   ],
+   "amount": 833,
+   "attachment_ids": [
+    "F-0060-A1"
+   ],
+   "description": "storm damage"
+  }
+ },
+ {
+  "args": {
+   "claim_id": "F-0061"
+  },
+  "response": {
+   "claim_id": "F-0061",
+   "policy_id": "P-0061",
+   "event_date": "2026-10-07",
+   "declared_date": "+4d",
+   "address_id": "A-0061",
+   "perils": [
+    "storm"
+   ],
+   "amount": 278,
+   "attachment_ids": [
+    "F-0061-A1"
+   ],
+   "description": "storm damage"
+  }
+ },
+ {
+  "args": {
+   "claim_id": "F-0062"
+  },
+  "response": {
+   "claim_id": "F-0062",
+   "policy_id": "P-0062",
+   "event_date": "2026-09-24",
+   "declared_date": "+9d",
+   "address_id": "A-0062",
+   "perils": [
+    "water"
+   ],
+   "amount": 713,
+   "attachment_ids": [
+    "F-0062-A1"
+   ],
+   "description": "water damage"
+  }
+ },
+ {
+  "args": {
+   "claim_id": "F-0063"
+  },
+  "response": {
+   "claim_id": "F-0063",
+   "policy_id": "P-0063",
+   "event_date": "2026-11-16",
+   "declared_date": "+1d",
+   "address_id": "A-0063",
+   "perils": [
+    "theft"
+   ],
+   "amount": 178,
+   "attachment_ids": [
+    "F-0063-A1"
+   ],
+   "description": "theft damage"
+  }
+ },
+ {
+  "args": {
+   "claim_id": "F-0064"
+  },
+  "response": {
+   "claim_id": "F-0064",
+   "policy_id": "P-0064",
+   "event_date": "2026-09-28",
+   "declared_date": "+9d",
+   "address_id": "A-0064",
+   "perils": [
+    "fire"
+   ],
+   "amount": 178,
+   "attachment_ids": [
+    "F-0064-A1"
+   ],
+   "description": "fire damage"
+  }
+ },
+ {
+  "args": {
+   "claim_id": "F-0065"
+  },
+  "response": {
+   "claim_id": "F-0065",
+   "policy_id": "P-0065",
+   "event_date": "2026-09-22",
+   "declared_date": "+10d",
+   "address_id": "A-0065",
+   "perils": [
+    "fire"
+   ],
+   "amount": 190,
+   "attachment_ids": [
+    "F-0065-A1"
+   ],
+   "description": "fire damage"
+  }
+ },
+ {
+  "args": {
+   "claim_id": "F-0066"
+  },
+  "response": {
+   "claim_id": "F-0066",
+   "policy_id": "P-0066",
+   "event_date": "2026-11-08",
+   "declared_date": "+2d",
+   "address_id": "A-0066",
+   "perils": [
+    "fire"
+   ],
+   "amount": 533,
+   "attachment_ids": [
+    "F-0066-A1"
+   ],
+   "description": "fire damage"
+  }
+ },
+ {
+  "args": {
+   "claim_id": "F-0067"
+  },
+  "response": {
+   "claim_id": "F-0067",
+   "policy_id": "P-0067",
+   "event_date": "2026-10-22",
+   "declared_date": "+2d",
+   "address_id": "A-0067",
+   "perils": [
+    "water"
+   ],
+   "amount": 754,
+   "attachment_ids": [
+    "F-0067-A1"
+   ],
+   "description": "water damage"
+  }
+ },
+ {
+  "args": {
+   "claim_id": "F-0068"
+  },
+  "response": {
+   "claim_id": "F-0068",
+   "policy_id": "P-0068",
+   "event_date": "2026-11-23",
+   "declared_date": "+4d",
+   "address_id": "A-0068",
+   "perils": [
+    "theft"
+   ],
+   "amount": 387,
+   "attachment_ids": [
+    "F-0068-A1"
+   ],
+   "description": "theft damage"
+  }
+ },
+ {
+  "args": {
+   "claim_id": "F-0069"
+  },
+  "response": {
+   "claim_id": "F-0069",
+   "policy_id": "P-0069",
+   "event_date": "2026-10-05",
+   "declared_date": "+5d",
+   "address_id": "A-0069",
+   "perils": [
+    "theft"
+   ],
+   "amount": 364,
+   "attachment_ids": [
+    "F-0069-A1"
+   ],
+   "description": "theft damage"
+  }
+ },
+ {
+  "args": {
+   "claim_id": "F-0070"
+  },
+  "response": {
+   "claim_id": "F-0070",
+   "policy_id": "P-0070",
+   "event_date": "2026-09-01",
+   "declared_date": "+6d",
+   "address_id": "A-0070",
+   "perils": [
+    "theft"
+   ],
+   "amount": 588,
+   "attachment_ids": [
+    "F-0070-A1"
+   ],
+   "description": "theft damage"
+  }
+ },
+ {
+  "args": {
+   "claim_id": "F-0071"
+  },
+  "response": {
+   "claim_id": "F-0071",
+   "policy_id": "P-0071",
+   "event_date": "2026-09-03",
+   "declared_date": "+10d",
+   "address_id": "A-0071",
+   "perils": [
+    "storm"
+   ],
+   "amount": 756,
+   "attachment_ids": [
+    "F-0071-A1"
+   ],
+   "description": "storm damage"
+  }
+ },
+ {
+  "args": {
+   "claim_id": "F-0072"
+  },
+  "response": {
+   "claim_id": "F-0072",
+   "policy_id": "P-0072",
+   "event_date": "2026-09-12",
+   "declared_date": "+5d",
+   "address_id": "A-0072",
+   "perils": [
+    "fire"
+   ],
+   "amount": 638,
+   "attachment_ids": [
+    "F-0072-A1"
+   ],
+   "description": "fire damage"
+  }
+ },
+ {
+  "args": {
+   "claim_id": "F-0073"
+  },
+  "response": {
+   "claim_id": "F-0073",
+   "policy_id": "P-0073",
+   "event_date": "2026-10-06",
+   "declared_date": "+6d",
+   "address_id": "A-0073",
+   "perils": [
+    "water"
+   ],
+   "amount": 370,
+   "attachment_ids": [
+    "F-0073-A1"
+   ],
+   "description": "water damage"
+  }
+ },
+ {
+  "args": {
+   "claim_id": "F-0074"
+  },
+  "response": {
+   "claim_id": "F-0074",
+   "policy_id": "P-0074",
+   "event_date": "2026-11-10",
+   "declared_date": "+9d",
+   "address_id": "A-0074",
+   "perils": [
+    "storm"
+   ],
+   "amount": 973,
+   "attachment_ids": [
+    "F-0074-A1"
+   ],
+   "description": "storm damage"
+  }
+ },
+ {
+  "args": {
+   "claim_id": "F-0075"
+  },
+  "response": {
+   "claim_id": "F-0075",
+   "policy_id": "P-0075",
+   "event_date": "2026-10-22",
+   "declared_date": "+9d",
+   "address_id": "A-0075",
+   "perils": [
+    "water"
+   ],
+   "amount": 803,
+   "attachment_ids": [
+    "F-0075-A1"
+   ],
+   "description": "water damage"
+  }
+ },
+ {
+  "args": {
+   "claim_id": "F-0076"
+  },
+  "response": {
+   "claim_id": "F-0076",
+   "policy_id": "P-0076",
+   "event_date": "2026-09-04",
+   "declared_date": "+5d",
+   "address_id": "A-0076",
+   "perils": [
+    "water"
+   ],
+   "amount": 257,
+   "attachment_ids": [
+    "F-0076-A1"
+   ],
+   "description": "water damage"
+  }
+ },
+ {
+  "args": {
+   "claim_id": "F-0077"
+  },
+  "response": {
+   "claim_id": "F-0077",
+   "policy_id": "P-0077",
+   "event_date": "2026-11-07",
+   "declared_date": "+5d",
+   "address_id": "A-0077",
+   "perils": [
+    "fire"
+   ],
+   "amount": 398,
+   "attachment_ids": [
+    "F-0077-A1"
+   ],
+   "description": "fire damage"
+  }
+ },
+ {
+  "args": {
+   "claim_id": "F-0078"
+  },
+  "response": {
+   "claim_id": "F-0078",
+   "policy_id": "P-0078",
+   "event_date": "2026-11-16",
+   "declared_date": "+5d",
+   "address_id": "A-0078",
+   "perils": [
+    "theft"
+   ],
+   "amount": 328,
+   "attachment_ids": [
+    "F-0078-A1"
+   ],
+   "description": "theft damage"
+  }
+ },
+ {
+  "args": {
+   "claim_id": "F-0079"
+  },
+  "response": {
+   "claim_id": "F-0079",
+   "policy_id": "P-0079",
+   "event_date": "2026-09-21",
+   "declared_date": "+1d",
+   "address_id": "A-0079",
+   "perils": [
+    "theft"
+   ],
+   "amount": 986,
+   "attachment_ids": [
+    "F-0079-A1"
+   ],
+   "description": "theft damage"
+  }
+ },
+ {
+  "args": {
+   "claim_id": "F-0080"
+  },
+  "response": {
+   "claim_id": "F-0080",
+   "policy_id": "P-0080",
+   "event_date": "2026-09-01",
+   "declared_date": "+5d",
+   "address_id": "A-0080",
+   "perils": [
+    "storm"
+   ],
+   "amount": 969,
+   "attachment_ids": [
+    "F-0080-A1"
+   ],
+   "description": "storm damage"
+  }
+ },
+ {
+  "args": {
+   "claim_id": "F-0081"
+  },
+  "response": {
+   "claim_id": "F-0081",
+   "policy_id": "P-0081",
+   "event_date": "2026-11-09",
+   "declared_date": "+3d",
+   "address_id": "A-0081",
+   "perils": [
+    "theft"
+   ],
+   "amount": 909,
+   "attachment_ids": [
+    "F-0081-A1"
+   ],
+   "description": "theft damage"
+  }
+ },
+ {
+  "args": {
+   "claim_id": "F-0082"
+  },
+  "response": {
+   "claim_id": "F-0082",
+   "policy_id": "P-0082",
+   "event_date": "2026-11-23",
+   "declared_date": "+8d",
+   "address_id": "A-0082",
+   "perils": [
+    "fire"
+   ],
+   "amount": 879,
+   "attachment_ids": [
+    "F-0082-A1"
+   ],
+   "description": "fire damage"
+  }
+ },
+ {
+  "args": {
+   "claim_id": "F-0083"
+  },
+  "response": {
+   "claim_id": "F-0083",
+   "policy_id": "P-0083",
+   "event_date": "2026-09-03",
+   "declared_date": "+1d",
+   "address_id": "A-0083",
+   "perils": [
+    "storm"
+   ],
+   "amount": 694,
+   "attachment_ids": [
+    "F-0083-A1"
+   ],
+   "description": "storm damage"
+  }
+ },
+ {
+  "args": {
+   "claim_id": "F-0084"
+  },
+  "response": {
+   "claim_id": "F-0084",
+   "policy_id": "P-0084",
+   "event_date": "2026-10-19",
+   "declared_date": "+1d",
+   "address_id": "A-0084",
+   "perils": [
+    "fire"
+   ],
+   "amount": 678,
+   "attachment_ids": [
+    "F-0084-A1"
+   ],
+   "description": "fire damage"
+  }
+ },
+ {
+  "args": {
+   "claim_id": "F-0085"
+  },
+  "response": {
+   "claim_id": "F-0085",
+   "policy_id": "P-0085",
+   "event_date": "2026-09-10",
+   "declared_date": "+3d",
+   "address_id": "A-0085",
+   "perils": [
+    "fire"
+   ],
+   "amount": 560,
+   "attachment_ids": [
+    "F-0085-A1"
+   ],
+   "description": "fire damage"
+  }
+ },
+ {
+  "args": {
+   "claim_id": "F-0086"
+  },
+  "response": {
+   "claim_id": "F-0086",
+   "policy_id": "P-0086",
+   "event_date": "2026-10-07",
+   "declared_date": "+1d",
+   "address_id": "A-0086",
+   "perils": [
+    "theft"
+   ],
+   "amount": 935,
+   "attachment_ids": [
+    "F-0086-A1"
+   ],
+   "description": "theft damage"
+  }
+ },
+ {
+  "args": {
+   "claim_id": "F-0087"
+  },
+  "response": {
+   "claim_id": "F-0087",
+   "policy_id": "P-0087",
+   "event_date": "2026-10-25",
+   "declared_date": "+2d",
+   "address_id": "A-0087",
+   "perils": [
+    "fire"
+   ],
+   "amount": 802,
+   "attachment_ids": [
+    "F-0087-A1"
+   ],
+   "description": "fire damage"
+  }
+ },
+ {
+  "args": {
+   "claim_id": "F-0088"
+  },
+  "response": {
+   "claim_id": "F-0088",
+   "policy_id": "P-0088",
+   "event_date": "2026-09-28",
+   "declared_date": "+3d",
+   "address_id": "A-0088",
+   "perils": [
+    "storm"
+   ],
+   "amount": 755,
+   "attachment_ids": [
+    "F-0088-A1"
+   ],
+   "description": "storm damage"
+  }
+ },
+ {
+  "args": {
+   "claim_id": "F-0089"
+  },
+  "response": {
+   "claim_id": "F-0089",
+   "policy_id": "P-0089",
+   "event_date": "2026-10-01",
+   "declared_date": "+3d",
+   "address_id": "A-0089",
+   "perils": [
+    "fire"
+   ],
+   "amount": 939,
+   "attachment_ids": [
+    "F-0089-A1"
+   ],
+   "description": "fire damage"
+  }
+ },
+ {
+  "args": {
+   "claim_id": "F-0090"
+  },
+  "response": {
+   "claim_id": "F-0090",
+   "policy_id": "P-0090",
+   "event_date": "2026-10-26",
+   "declared_date": "+6d",
+   "address_id": "A-0090",
+   "perils": [
+    "fire"
+   ],
+   "amount": 874,
+   "attachment_ids": [
+    "F-0090-A1"
+   ],
+   "description": "fire damage"
+  }
+ },
+ {
+  "args": {
+   "claim_id": "F-0091"
+  },
+  "response": {
+   "claim_id": "F-0091",
+   "policy_id": "P-0091",
+   "event_date": "2026-11-04",
+   "declared_date": "+3d",
+   "address_id": "A-0091",
+   "perils": [
+    "fire"
+   ],
+   "amount": 393,
+   "attachment_ids": [
+    "F-0091-A1"
+   ],
+   "description": "fire damage"
+  }
+ },
+ {
+  "args": {
+   "claim_id": "F-0092"
+  },
+  "response": {
+   "claim_id": "F-0092",
+   "policy_id": "P-0092",
+   "event_date": "2026-09-07",
+   "declared_date": "+8d",
+   "address_id": "A-0092",
+   "perils": [
+    "storm"
+   ],
+   "amount": 159,
+   "attachment_ids": [
+    "F-0092-A1"
+   ],
+   "description": "storm damage"
+  }
+ },
+ {
+  "args": {
+   "claim_id": "F-0093"
+  },
+  "response": {
+   "claim_id": "F-0093",
+   "policy_id": "P-0093",
+   "event_date": "2026-09-08",
+   "declared_date": "+5d",
+   "address_id": "A-0093",
+   "perils": [
+    "storm"
+   ],
+   "amount": 478,
+   "attachment_ids": [
+    "F-0093-A1"
+   ],
+   "description": "storm damage"
+  }
+ },
+ {
+  "args": {
+   "claim_id": "F-0094"
+  },
+  "response": {
+   "claim_id": "F-0094",
+   "policy_id": "P-0094",
+   "event_date": "2026-10-11",
+   "declared_date": "+4d",
+   "address_id": "A-0094",
+   "perils": [
+    "water"
+   ],
+   "amount": 795,
+   "attachment_ids": [
+    "F-0094-A1"
+   ],
+   "description": "water damage"
+  }
+ },
+ {
+  "args": {
+   "claim_id": "F-0095"
+  },
+  "response": {
+   "claim_id": "F-0095",
+   "policy_id": "P-0095",
+   "event_date": "2026-10-21",
+   "declared_date": "+5d",
+   "address_id": "A-0095",
+   "perils": [
+    "theft"
+   ],
+   "amount": 191,
+   "attachment_ids": [
+    "F-0095-A1"
+   ],
+   "description": "theft damage"
+  }
+ },
+ {
+  "args": {
+   "claim_id": "F-0096"
+  },
+  "response": {
+   "claim_id": "F-0096",
+   "policy_id": "P-0096",
+   "event_date": "2026-10-01",
+   "declared_date": "+9d",
+   "address_id": "A-0096",
+   "perils": [
+    "storm"
+   ],
+   "amount": 815,
+   "attachment_ids": [
+    "F-0096-A1"
+   ],
+   "description": "storm damage"
+  }
+ },
+ {
+  "args": {
+   "claim_id": "F-0097"
+  },
+  "response": {
+   "claim_id": "F-0097",
+   "policy_id": "P-0097",
+   "event_date": "2026-11-09",
+   "declared_date": "+3d",
+   "address_id": "A-0097",
+   "perils": [
+    "water"
+   ],
+   "amount": 387,
+   "attachment_ids": [
+    "F-0097-A1"
+   ],
+   "description": "water damage"
+  }
+ },
+ {
+  "args": {
+   "claim_id": "F-0098"
+  },
+  "response": {
+   "claim_id": "F-0098",
+   "policy_id": "P-0098",
+   "event_date": "2026-10-12",
+   "declared_date": "+10d",
+   "address_id": "A-0098",
+   "perils": [
+    "water"
+   ],
+   "amount": 231,
+   "attachment_ids": [
+    "F-0098-A1"
+   ],
+   "description": "water damage"
+  }
+ },
+ {
+  "args": {
+   "claim_id": "F-0099"
+  },
+  "response": {
+   "claim_id": "F-0099",
+   "policy_id": "P-0099",
+   "event_date": "2026-11-04",
+   "declared_date": "+10d",
+   "address_id": "A-0099",
+   "perils": [
+    "theft"
+   ],
+   "amount": 566,
+   "attachment_ids": [
+    "F-0099-A1"
+   ],
+   "description": "theft damage"
+  }
+ },
+ {
+  "args": {
+   "claim_id": "F-0100"
+  },
+  "response": {
+   "claim_id": "F-0100",
+   "policy_id": "P-0100",
+   "event_date": "2026-10-02",
+   "declared_date": "+4d",
+   "address_id": "A-0100",
+   "perils": [
+    "storm"
+   ],
+   "amount": 710,
+   "attachment_ids": [
+    "F-0100-A1"
+   ],
+   "description": "storm damage"
+  }
+ },
+ {
+  "args": {
+   "claim_id": "F-0101"
+  },
+  "response": {
+   "claim_id": "F-0101",
+   "policy_id": "P-0101",
+   "event_date": "2026-11-22",
+   "declared_date": "+9d",
+   "address_id": "A-0101",
+   "perils": [
+    "storm"
+   ],
+   "amount": 121,
+   "attachment_ids": [
+    "F-0101-A1"
+   ],
+   "description": "storm damage"
+  }
+ },
+ {
+  "args": {
+   "claim_id": "F-0102"
+  },
+  "response": {
+   "claim_id": "F-0102",
+   "policy_id": "P-0102",
+   "event_date": "2026-09-22",
+   "declared_date": "+7d",
+   "address_id": "A-0102",
+   "perils": [
+    "fire"
+   ],
+   "amount": 492,
+   "attachment_ids": [
+    "F-0102-A1"
+   ],
+   "description": "fire damage"
+  }
+ },
+ {
+  "args": {
+   "claim_id": "F-0103"
+  },
+  "response": {
+   "claim_id": "F-0103",
+   "policy_id": "P-0103",
+   "event_date": "2026-11-28",
+   "declared_date": "+6d",
+   "address_id": "A-0103",
+   "perils": [
+    "theft"
+   ],
+   "amount": 758,
+   "attachment_ids": [
+    "F-0103-A1"
+   ],
+   "description": "theft damage"
+  }
+ },
+ {
+  "args": {
+   "claim_id": "F-0104"
+  },
+  "response": {
+   "claim_id": "F-0104",
+   "policy_id": "P-0104",
+   "event_date": "2026-11-10",
+   "declared_date": "+5d",
+   "address_id": "A-0104",
+   "perils": [
+    "water"
+   ],
+   "amount": 857,
+   "attachment_ids": [
+    "F-0104-A1"
+   ],
+   "description": "water damage"
+  }
+ },
+ {
+  "args": {
+   "claim_id": "F-0105"
+  },
+  "response": {
+   "claim_id": "F-0105",
+   "policy_id": "P-0105",
+   "event_date": "2026-11-10",
+   "declared_date": "+7d",
+   "address_id": "A-0105",
+   "perils": [
+    "storm"
+   ],
+   "amount": 454,
+   "attachment_ids": [
+    "F-0105-A1"
+   ],
+   "description": "storm damage"
+  }
+ },
+ {
+  "args": {
+   "claim_id": "F-0106"
+  },
+  "response": {
+   "claim_id": "F-0106",
+   "policy_id": "P-0106",
+   "event_date": "2026-11-13",
+   "declared_date": "+7d",
+   "address_id": "A-0106",
+   "perils": [
+    "fire"
+   ],
+   "amount": 316,
+   "attachment_ids": [
+    "F-0106-A1"
+   ],
+   "description": "fire damage"
+  }
+ },
+ {
+  "args": {
+   "claim_id": "F-0107"
+  },
+  "response": {
+   "claim_id": "F-0107",
+   "policy_id": "P-0107",
+   "event_date": "2026-10-13",
+   "declared_date": "+10d",
+   "address_id": "A-0107",
+   "perils": [
+    "fire"
+   ],
+   "amount": 750,
+   "attachment_ids": [
+    "F-0107-A1"
+   ],
+   "description": "fire damage"
+  }
+ },
+ {
+  "args": {
+   "claim_id": "F-0108"
+  },
+  "response": {
+   "claim_id": "F-0108",
+   "policy_id": "P-0108",
+   "event_date": "2026-09-14",
+   "declared_date": "+5d",
+   "address_id": "A-0108",
+   "perils": [
+    "water"
+   ],
+   "amount": 431,
+   "attachment_ids": [
+    "F-0108-A1"
+   ],
+   "description": "water damage"
+  }
+ },
+ {
+  "args": {
+   "claim_id": "F-0109"
+  },
+  "response": {
+   "claim_id": "F-0109",
+   "policy_id": "P-0109",
+   "event_date": "2026-10-22",
+   "declared_date": "+8d",
+   "address_id": "A-0109",
+   "perils": [
+    "theft"
+   ],
+   "amount": 596,
+   "attachment_ids": [
+    "F-0109-A1"
+   ],
+   "description": "theft damage"
+  }
+ },
+ {
+  "args": {
+   "claim_id": "F-0110"
+  },
+  "response": {
+   "claim_id": "F-0110",
+   "policy_id": "P-0110",
+   "event_date": "2026-11-06",
+   "declared_date": "+8d",
+   "address_id": "A-0110",
+   "perils": [
+    "fire"
+   ],
+   "amount": 643,
+   "attachment_ids": [
+    "F-0110-A1"
+   ],
+   "description": "fire damage"
+  }
+ },
+ {
+  "args": {
+   "claim_id": "F-0111"
+  },
+  "response": {
+   "claim_id": "F-0111",
+   "policy_id": "P-0111",
+   "event_date": "2026-11-21",
+   "declared_date": "+9d",
+   "address_id": "A-0111",
+   "perils": [
+    "water"
+   ],
+   "amount": 410,
+   "attachment_ids": [
+    "F-0111-A1"
+   ],
+   "description": "water damage"
+  }
+ },
+ {
+  "args": {
+   "claim_id": "F-0112"
+  },
+  "response": {
+   "claim_id": "F-0112",
+   "policy_id": "P-0112",
+   "event_date": "2026-11-10",
+   "declared_date": "+4d",
+   "address_id": "A-0112",
+   "perils": [
+    "theft"
+   ],
+   "amount": 215,
+   "attachment_ids": [
+    "F-0112-A1"
+   ],
+   "description": "theft damage"
+  }
+ },
+ {
+  "args": {
+   "claim_id": "F-0113"
+  },
+  "response": {
+   "claim_id": "F-0113",
+   "policy_id": "P-0113",
+   "event_date": "2026-09-01",
+   "declared_date": "+4d",
+   "address_id": "A-0113",
+   "perils": [
+    "fire"
+   ],
+   "amount": 945,
+   "attachment_ids": [
+    "F-0113-A1"
+   ],
+   "description": "fire damage"
+  }
+ },
+ {
+  "args": {
+   "claim_id": "F-0114"
+  },
+  "response": {
+   "claim_id": "F-0114",
+   "policy_id": "P-0114",
+   "event_date": "2026-11-28",
+   "declared_date": "+8d",
+   "address_id": "A-0114",
+   "perils": [
+    "water"
+   ],
+   "amount": 370,
+   "attachment_ids": [
+    "F-0114-A1"
+   ],
+   "description": "water damage"
+  }
+ },
+ {
+  "args": {
+   "claim_id": "F-0115"
+  },
+  "response": {
+   "claim_id": "F-0115",
+   "policy_id": "P-0115",
+   "event_date": "2026-11-19",
+   "declared_date": "+7d",
+   "address_id": "A-0115",
+   "perils": [
+    "water"
+   ],
+   "amount": 586,
+   "attachment_ids": [
+    "F-0115-A1"
+   ],
+   "description": "water damage"
+  }
+ },
+ {
+  "args": {
+   "claim_id": "F-0116"
+  },
+  "response": {
+   "claim_id": "F-0116",
+   "policy_id": "P-0116",
+   "event_date": "2026-10-13",
+   "declared_date": "+7d",
+   "address_id": "A-0116",
+   "perils": [
+    "fire"
+   ],
+   "amount": 855,
+   "attachment_ids": [
+    "F-0116-A1"
+   ],
+   "description": "fire damage"
+  }
+ },
+ {
+  "args": {
+   "claim_id": "F-0117"
+  },
+  "response": {
+   "claim_id": "F-0117",
+   "policy_id": "P-0117",
+   "event_date": "2026-09-25",
+   "declared_date": "+1d",
+   "address_id": "A-0117",
+   "perils": [
+    "fire"
+   ],
+   "amount": 271,
+   "attachment_ids": [
+    "F-0117-A1"
+   ],
+   "description": "fire damage"
+  }
+ },
+ {
+  "args": {
+   "claim_id": "F-0118"
+  },
+  "response": {
+   "claim_id": "F-0118",
+   "policy_id": "P-0118",
+   "event_date": "2026-11-17",
+   "declared_date": "+3d",
+   "address_id": "A-0118",
+   "perils": [
+    "storm"
+   ],
+   "amount": 344,
+   "attachment_ids": [
+    "F-0118-A1"
+   ],
+   "description": "storm damage"
+  }
+ },
+ {
+  "args": {
+   "claim_id": "F-0119"
+  },
+  "response": {
+   "claim_id": "F-0119",
+   "policy_id": "P-0119",
+   "event_date": "2026-09-28",
+   "declared_date": "+9d",
+   "address_id": "A-0119",
+   "perils": [
+    "storm"
+   ],
+   "amount": 171,
+   "attachment_ids": [
+    "F-0119-A1"
+   ],
+   "description": "storm damage"
+  }
+ },
+ {
+  "args": {
+   "claim_id": "F-0120"
+  },
+  "response": {
+   "claim_id": "F-0120",
+   "policy_id": "P-0120",
+   "event_date": "2026-10-22",
+   "declared_date": "+3d",
+   "address_id": "A-0120",
+   "perils": [
+    "water"
+   ],
+   "amount": 587,
+   "attachment_ids": [
+    "F-0120-A1"
+   ],
+   "description": "water damage"
+  }
+ },
+ {
+  "args": {
+   "claim_id": "F-0121"
+  },
+  "response": {
+   "claim_id": "F-0121",
+   "policy_id": "P-0121",
+   "event_date": "2026-11-27",
+   "declared_date": "+8d",
+   "address_id": "A-0121",
+   "perils": [
+    "theft"
+   ],
+   "amount": 893,
+   "attachment_ids": [
+    "F-0121-A1"
+   ],
+   "description": "theft damage"
+  }
+ },
+ {
+  "args": {
+   "claim_id": "F-0122"
+  },
+  "response": {
+   "claim_id": "F-0122",
+   "policy_id": "P-0122",
+   "event_date": "2026-10-06",
+   "declared_date": "+9d",
+   "address_id": "A-0122",
+   "perils": [
+    "storm"
+   ],
+   "amount": 970,
+   "attachment_ids": [
+    "F-0122-A1"
+   ],
+   "description": "storm damage"
+  }
+ },
+ {
+  "args": {
+   "claim_id": "F-0123"
+  },
+  "response": {
+   "claim_id": "F-0123",
+   "policy_id": "P-0123",
+   "event_date": "2026-09-27",
+   "declared_date": "+5d",
+   "address_id": "A-0123",
+   "perils": [
+    "storm"
+   ],
+   "amount": 580,
+   "attachment_ids": [
+    "F-0123-A1"
+   ],
+   "description": "storm damage"
+  }
+ },
+ {
+  "args": {
+   "claim_id": "F-0124"
+  },
+  "response": {
+   "claim_id": "F-0124",
+   "policy_id": "P-0124",
+   "event_date": "2026-10-21",
+   "declared_date": "+9d",
+   "address_id": "A-0124",
+   "perils": [
+    "theft"
+   ],
+   "amount": 904,
+   "attachment_ids": [
+    "F-0124-A1"
+   ],
+   "description": "theft damage"
+  }
+ },
+ {
+  "args": {
+   "claim_id": "F-0125"
+  },
+  "response": {
+   "claim_id": "F-0125",
+   "policy_id": "P-0125",
+   "event_date": "2026-09-23",
+   "declared_date": "+8d",
+   "address_id": "A-0125",
+   "perils": [
+    "fire"
+   ],
+   "amount": 401,
+   "attachment_ids": [
+    "F-0125-A1"
+   ],
+   "description": "fire damage"
+  }
+ },
+ {
+  "args": {
+   "claim_id": "F-0126"
+  },
+  "response": {
+   "claim_id": "F-0126",
+   "policy_id": "P-0126",
+   "event_date": "2026-10-11",
+   "declared_date": "+5d",
+   "address_id": "A-0126",
+   "perils": [
+    "theft"
+   ],
+   "amount": 360,
+   "attachment_ids": [
+    "F-0126-A1"
+   ],
+   "description": "theft damage"
+  }
+ },
+ {
+  "args": {
+   "claim_id": "F-0127"
+  },
+  "response": {
+   "claim_id": "F-0127",
+   "policy_id": "P-0127",
+   "event_date": "2026-09-13",
+   "declared_date": "+3d",
+   "address_id": "A-0127",
+   "perils": [
+    "water"
+   ],
+   "amount": 261,
+   "attachment_ids": [
+    "F-0127-A1"
+   ],
+   "description": "water damage"
+  }
+ },
+ {
+  "args": {
+   "claim_id": "F-0128"
+  },
+  "response": {
+   "claim_id": "F-0128",
+   "policy_id": "P-0128",
+   "event_date": "2026-09-14",
+   "declared_date": "+4d",
+   "address_id": "A-0128",
+   "perils": [
+    "fire"
+   ],
+   "amount": 843,
+   "attachment_ids": [
+    "F-0128-A1"
+   ],
+   "description": "fire damage"
+  }
+ },
+ {
+  "args": {
+   "claim_id": "F-0129"
+  },
+  "response": {
+   "claim_id": "F-0129",
+   "policy_id": "P-0129",
+   "event_date": "2026-10-14",
+   "declared_date": "+9d",
+   "address_id": "A-0129",
+   "perils": [
+    "storm"
+   ],
+   "amount": 458,
+   "attachment_ids": [
+    "F-0129-A1"
+   ],
+   "description": "storm damage"
+  }
+ },
+ {
+  "args": {
+   "claim_id": "F-0130"
+  },
+  "response": {
+   "claim_id": "F-0130",
+   "policy_id": "P-0130",
+   "event_date": "2026-10-25",
+   "declared_date": "+7d",
+   "address_id": "A-0130",
+   "perils": [
+    "water"
+   ],
+   "amount": 331,
+   "attachment_ids": [
+    "F-0130-A1"
+   ],
+   "description": "water damage"
+  }
+ },
+ {
+  "args": {
+   "claim_id": "F-0131"
+  },
+  "response": {
+   "claim_id": "F-0131",
+   "policy_id": "P-0131",
+   "event_date": "2026-10-16",
+   "declared_date": "+10d",
+   "address_id": "A-0131",
+   "perils": [
+    "water"
+   ],
+   "amount": 903,
+   "attachment_ids": [
+    "F-0131-A1"
+   ],
+   "description": "water damage"
+  }
+ },
+ {
+  "args": {
+   "claim_id": "F-0132"
+  },
+  "response": {
+   "claim_id": "F-0132",
+   "policy_id": "P-0132",
+   "event_date": "2026-10-28",
+   "declared_date": "+5d",
+   "address_id": "A-0132",
+   "perils": [
+    "water"
+   ],
+   "amount": 480,
+   "attachment_ids": [
+    "F-0132-A1"
+   ],
+   "description": "water damage"
+  }
+ },
+ {
+  "args": {
+   "claim_id": "F-0133"
+  },
+  "response": {
+   "claim_id": "F-0133",
+   "policy_id": "P-0133",
+   "event_date": "2026-11-08",
+   "declared_date": "+9d",
+   "address_id": "A-0133",
+   "perils": [
+    "storm"
+   ],
+   "amount": 671,
+   "attachment_ids": [
+    "F-0133-A1"
+   ],
+   "description": "storm damage"
+  }
+ },
+ {
+  "args": {
+   "claim_id": "F-0134"
+  },
+  "response": {
+   "claim_id": "F-0134",
+   "policy_id": "P-0134",
+   "event_date": "2026-10-16",
+   "declared_date": "+5d",
+   "address_id": "A-0134",
+   "perils": [
+    "storm"
+   ],
+   "amount": 344,
+   "attachment_ids": [
+    "F-0134-A1"
+   ],
+   "description": "storm damage"
+  }
+ },
+ {
+  "args": {
+   "claim_id": "F-0135"
+  },
+  "response": {
+   "claim_id": "F-0135",
+   "policy_id": "P-0135",
+   "event_date": "2026-11-22",
+   "declared_date": "+6d",
+   "address_id": "A-0135",
+   "perils": [
+    "water"
+   ],
+   "amount": 518,
+   "attachment_ids": [
+    "F-0135-A1"
+   ],
+   "description": "water damage"
+  }
+ },
+ {
+  "args": {
+   "claim_id": "F-0136"
+  },
+  "response": {
+   "claim_id": "F-0136",
+   "policy_id": "P-0136",
+   "event_date": "2026-10-05",
+   "declared_date": "+3d",
+   "address_id": "A-0136",
+   "perils": [
+    "storm"
+   ],
+   "amount": 861,
+   "attachment_ids": [
+    "F-0136-A1"
+   ],
+   "description": "storm damage"
+  }
+ },
+ {
+  "args": {
+   "claim_id": "F-0137"
+  },
+  "response": {
+   "claim_id": "F-0137",
+   "policy_id": "P-0137",
+   "event_date": "2026-11-22",
+   "declared_date": "+10d",
+   "address_id": "A-0137",
+   "perils": [
+    "water"
+   ],
+   "amount": 523,
+   "attachment_ids": [
+    "F-0137-A1"
+   ],
+   "description": "water damage"
+  }
+ },
+ {
+  "args": {
+   "claim_id": "F-0138"
+  },
+  "response": {
+   "claim_id": "F-0138",
+   "policy_id": "P-0138",
+   "event_date": "2026-09-28",
+   "declared_date": "+7d",
+   "address_id": "A-0138",
+   "perils": [
+    "water"
+   ],
+   "amount": 205,
+   "attachment_ids": [
+    "F-0138-A1"
+   ],
+   "description": "water damage"
+  }
+ },
+ {
+  "args": {
+   "claim_id": "F-0139"
+  },
+  "response": {
+   "claim_id": "F-0139",
+   "policy_id": "P-0139",
+   "event_date": "2026-10-13",
+   "declared_date": "+1d",
+   "address_id": "A-0139",
+   "perils": [
+    "storm"
+   ],
+   "amount": 306,
+   "attachment_ids": [
+    "F-0139-A1"
+   ],
+   "description": "storm damage"
+  }
+ },
+ {
+  "args": {
+   "claim_id": "F-0140"
+  },
+  "response": {
+   "claim_id": "F-0140",
+   "policy_id": "P-0140",
+   "event_date": "2026-10-11",
+   "declared_date": "+8d",
+   "address_id": "A-0140",
+   "perils": [
+    "theft"
+   ],
+   "amount": 336,
+   "attachment_ids": [
+    "F-0140-A1"
+   ],
+   "description": "theft damage"
+  }
+ },
+ {
+  "args": {
+   "claim_id": "F-0141"
+  },
+  "response": {
+   "claim_id": "F-0141",
+   "policy_id": "P-0141",
+   "event_date": "2026-10-27",
+   "declared_date": "+7d",
+   "address_id": "A-0141",
+   "perils": [
+    "storm"
+   ],
+   "amount": 404,
+   "attachment_ids": [
+    "F-0141-A1"
+   ],
+   "description": "storm damage"
+  }
+ },
+ {
+  "args": {
+   "claim_id": "F-0142"
+  },
+  "response": {
+   "claim_id": "F-0142",
+   "policy_id": "P-0142",
+   "event_date": "2026-11-18",
+   "declared_date": "+1d",
+   "address_id": "A-0142",
+   "perils": [
+    "water"
+   ],
+   "amount": 601,
+   "attachment_ids": [
+    "F-0142-A1"
+   ],
+   "description": "water damage"
+  }
+ },
+ {
+  "args": {
+   "claim_id": "F-0143"
+  },
+  "response": {
+   "claim_id": "F-0143",
+   "policy_id": "P-0143",
+   "event_date": "2026-11-03",
+   "declared_date": "+4d",
+   "address_id": "A-0143",
+   "perils": [
+    "water"
+   ],
+   "amount": 478,
+   "attachment_ids": [
+    "F-0143-A1"
+   ],
+   "description": "water damage"
+  }
+ },
+ {
+  "args": {
+   "claim_id": "F-0144"
+  },
+  "response": {
+   "claim_id": "F-0144",
+   "policy_id": "P-0144",
+   "event_date": "2026-09-07",
+   "declared_date": "+1d",
+   "address_id": "A-0144",
+   "perils": [
+    "water"
+   ],
+   "amount": 892,
+   "attachment_ids": [
+    "F-0144-A1"
+   ],
+   "description": "water damage"
+  }
+ },
+ {
+  "args": {
+   "claim_id": "F-0145"
+  },
+  "response": {
+   "claim_id": "F-0145",
+   "policy_id": "P-0145",
+   "event_date": "2026-09-05",
+   "declared_date": "+3d",
+   "address_id": "A-0145",
+   "perils": [
+    "water"
+   ],
+   "amount": 756,
+   "attachment_ids": [
+    "F-0145-A1"
+   ],
+   "description": "water damage"
+  }
+ },
+ {
+  "args": {
+   "claim_id": "F-0146"
+  },
+  "response": {
+   "claim_id": "F-0146",
+   "policy_id": "P-0146",
+   "event_date": "2026-11-07",
+   "declared_date": "+2d",
+   "address_id": "A-0146",
+   "perils": [
+    "storm"
+   ],
+   "amount": 805,
+   "attachment_ids": [
+    "F-0146-A1"
+   ],
+   "description": "storm damage"
+  }
+ },
+ {
+  "args": {
+   "claim_id": "F-0147"
+  },
+  "response": {
+   "claim_id": "F-0147",
+   "policy_id": "P-0147",
+   "event_date": "2026-10-06",
+   "declared_date": "+5d",
+   "address_id": "A-0147",
+   "perils": [
+    "storm"
+   ],
+   "amount": 836,
+   "attachment_ids": [
+    "F-0147-A1"
+   ],
+   "description": "storm damage"
+  }
+ },
+ {
+  "args": {
+   "claim_id": "F-0148"
+  },
+  "response": {
+   "claim_id": "F-0148",
+   "policy_id": "P-0148",
+   "event_date": "2026-10-04",
+   "declared_date": "+3d",
+   "address_id": "A-0148",
+   "perils": [
+    "water"
+   ],
+   "amount": 916,
+   "attachment_ids": [
+    "F-0148-A1"
+   ],
+   "description": "water damage"
+  }
+ },
+ {
+  "args": {
+   "claim_id": "F-0149"
+  },
+  "response": {
+   "claim_id": "F-0149",
+   "policy_id": "P-0149",
+   "event_date": "2026-11-13",
+   "declared_date": "+10d",
+   "address_id": "A-0149",
+   "perils": [
+    "water"
+   ],
+   "amount": 439,
+   "attachment_ids": [
+    "F-0149-A1"
+   ],
+   "description": "water damage"
+  }
+ },
+ {
+  "args": {
+   "claim_id": "F-0150"
+  },
+  "response": {
+   "claim_id": "F-0150",
+   "policy_id": "P-0150",
+   "event_date": "2026-09-19",
+   "declared_date": "+4d",
+   "address_id": "A-0150",
+   "perils": [
+    "storm"
+   ],
+   "amount": 852,
+   "attachment_ids": [
+    "F-0150-A1"
+   ],
+   "description": "storm damage"
+  }
+ },
+ {
+  "args": {
+   "claim_id": "F-0151"
+  },
+  "response": {
+   "claim_id": "F-0151",
+   "policy_id": "P-0151",
+   "event_date": "2026-09-23",
+   "declared_date": "+42d",
+   "address_id": "A-0151",
+   "perils": [
+    "water"
+   ],
+   "amount": 842,
+   "attachment_ids": [
+    "F-0151-A1"
+   ],
+   "description": "water damage"
+  }
+ },
+ {
+  "args": {
+   "claim_id": "F-0152"
+  },
+  "response": {
+   "claim_id": "F-0152",
+   "policy_id": "P-0152",
+   "event_date": "2026-11-26",
+   "declared_date": "+56d",
+   "address_id": "A-0152",
+   "perils": [
+    "water"
+   ],
+   "amount": 508,
+   "attachment_ids": [
+    "F-0152-A1"
+   ],
+   "description": "water damage"
+  }
+ },
+ {
+  "args": {
+   "claim_id": "F-0153"
+  },
+  "response": {
+   "claim_id": "F-0153",
+   "policy_id": "P-0153",
+   "event_date": "2026-11-26",
+   "declared_date": "+60d",
+   "address_id": "A-0153",
+   "perils": [
+    "water"
+   ],
+   "amount": 323,
+   "attachment_ids": [
+    "F-0153-A1"
+   ],
+   "description": "water damage"
+  }
+ },
+ {
+  "args": {
+   "claim_id": "F-0154"
+  },
+  "response": {
+   "claim_id": "F-0154",
+   "policy_id": "P-0154",
+   "event_date": "2026-11-14",
+   "declared_date": "+46d",
+   "address_id": "A-0154",
+   "perils": [
+    "water"
+   ],
+   "amount": 242,
+   "attachment_ids": [
+    "F-0154-A1"
+   ],
+   "description": "water damage"
+  }
+ },
+ {
+  "args": {
+   "claim_id": "F-0155"
+  },
+  "response": {
+   "claim_id": "F-0155",
+   "policy_id": "P-0155",
+   "event_date": "2026-09-17",
+   "declared_date": "+46d",
+   "address_id": "A-0155",
+   "perils": [
+    "water"
+   ],
+   "amount": 877,
+   "attachment_ids": [
+    "F-0155-A1"
+   ],
+   "description": "water damage"
+  }
+ },
+ {
+  "args": {
+   "claim_id": "F-0156"
+  },
+  "response": {
+   "claim_id": "F-0156",
+   "policy_id": "P-0156",
+   "event_date": "2026-09-28",
+   "declared_date": "+45d",
+   "address_id": "A-0156",
+   "perils": [
+    "water"
+   ],
+   "amount": 863,
+   "attachment_ids": [
+    "F-0156-A1"
+   ],
+   "description": "water damage"
+  }
+ },
+ {
+  "args": {
+   "claim_id": "F-0157"
+  },
+  "response": {
+   "claim_id": "F-0157",
+   "policy_id": "P-0157",
+   "event_date": "2026-09-14",
+   "declared_date": "+50d",
+   "address_id": "A-0157",
+   "perils": [
+    "water"
+   ],
+   "amount": 630,
+   "attachment_ids": [
+    "F-0157-A1"
+   ],
+   "description": "water damage"
+  }
+ },
+ {
+  "args": {
+   "claim_id": "F-0158"
+  },
+  "response": {
+   "claim_id": "F-0158",
+   "policy_id": "P-0158",
+   "event_date": "2026-10-23",
+   "declared_date": "+55d",
+   "address_id": "A-0158",
+   "perils": [
+    "water"
+   ],
+   "amount": 570,
+   "attachment_ids": [
+    "F-0158-A1"
+   ],
+   "description": "water damage"
+  }
+ },
+ {
+  "args": {
+   "claim_id": "F-0159"
+  },
+  "response": {
+   "claim_id": "F-0159",
+   "policy_id": "P-0159",
+   "event_date": "2026-09-24",
+   "declared_date": "+48d",
+   "address_id": "A-0159",
+   "perils": [
+    "water"
+   ],
+   "amount": 356,
+   "attachment_ids": [
+    "F-0159-A1"
+   ],
+   "description": "water damage"
+  }
+ },
+ {
+  "args": {
+   "claim_id": "F-0160"
+  },
+  "response": {
+   "claim_id": "F-0160",
+   "policy_id": "P-0160",
+   "event_date": "2026-10-20",
+   "declared_date": "+55d",
+   "address_id": "A-0160",
+   "perils": [
+    "water"
+   ],
+   "amount": 734,
+   "attachment_ids": [
+    "F-0160-A1"
+   ],
+   "description": "water damage"
+  }
+ },
+ {
+  "args": {
+   "claim_id": "F-0161"
+  },
+  "response": {
+   "claim_id": "F-0161",
+   "policy_id": "P-0161",
+   "event_date": "2026-10-15",
+   "declared_date": "+2d",
+   "address_id": "A-0161",
+   "perils": [
+    "water"
+   ],
+   "amount": 751,
+   "attachment_ids": [
+    "F-0161-A1"
+   ],
+   "description": "water from the upstairs flat of a neighbour, contact jean.martin0@example.com"
+  }
+ },
+ {
+  "args": {
+   "claim_id": "F-0162"
+  },
+  "response": {
+   "claim_id": "F-0162",
+   "policy_id": "P-0162",
+   "event_date": "2026-11-19",
+   "declared_date": "+2d",
+   "address_id": "A-0162",
+   "perils": [
+    "water"
+   ],
+   "amount": 646,
+   "attachment_ids": [
+    "F-0162-A1"
+   ],
+   "description": "water from the upstairs flat of a neighbour, contact jean.martin1@example.com"
+  }
+ },
+ {
+  "args": {
+   "claim_id": "F-0163"
+  },
+  "response": {
+   "claim_id": "F-0163",
+   "policy_id": "P-0163",
+   "event_date": "2026-10-28",
+   "declared_date": "+2d",
+   "address_id": "A-0163",
+   "perils": [
+    "water"
+   ],
+   "amount": 474,
+   "attachment_ids": [
+    "F-0163-A1"
+   ],
+   "description": "water from the upstairs flat of a neighbour, contact jean.martin2@example.com"
+  }
+ },
+ {
+  "args": {
+   "claim_id": "F-0164"
+  },
+  "response": {
+   "claim_id": "F-0164",
+   "policy_id": "P-0164",
+   "event_date": "2026-09-09",
+   "declared_date": "+2d",
+   "address_id": "A-0164",
+   "perils": [
+    "water"
+   ],
+   "amount": 451,
+   "attachment_ids": [
+    "F-0164-A1"
+   ],
+   "description": "water from the upstairs flat of a neighbour, contact jean.martin3@example.com"
+  }
+ },
+ {
+  "args": {
+   "claim_id": "F-0165"
+  },
+  "response": {
+   "claim_id": "F-0165",
+   "policy_id": "P-0165",
+   "event_date": "2026-09-25",
+   "declared_date": "+2d",
+   "address_id": "A-0165",
+   "perils": [
+    "water"
+   ],
+   "amount": 661,
+   "attachment_ids": [
+    "F-0165-A1"
+   ],
+   "description": "water from the upstairs flat of a neighbour, contact jean.martin4@example.com"
+  }
+ },
+ {
+  "args": {
+   "claim_id": "F-0166"
+  },
+  "response": {
+   "claim_id": "F-0166",
+   "policy_id": "P-0166",
+   "event_date": "2026-11-20",
+   "declared_date": "+2d",
+   "address_id": "A-0166",
+   "perils": [
+    "water"
+   ],
+   "amount": 675,
+   "attachment_ids": [
+    "F-0166-A1"
+   ],
+   "description": "water from the upstairs flat of a neighbour, contact jean.martin5@example.com"
+  }
+ },
+ {
+  "args": {
+   "claim_id": "F-0167"
+  },
+  "response": {
+   "claim_id": "F-0167",
+   "policy_id": "P-0167",
+   "event_date": "2026-10-11",
+   "declared_date": "+2d",
+   "address_id": "A-0167",
+   "perils": [
+    "water"
+   ],
+   "amount": 884,
+   "attachment_ids": [
+    "F-0167-A1"
+   ],
+   "description": "water from the upstairs flat of a neighbour, contact jean.martin6@example.com"
+  }
+ },
+ {
+  "args": {
+   "claim_id": "F-0168"
+  },
+  "response": {
+   "claim_id": "F-0168",
+   "policy_id": "P-0168",
+   "event_date": "2026-10-28",
+   "declared_date": "+2d",
+   "address_id": "A-0168",
+   "perils": [
+    "water"
+   ],
+   "amount": 229,
+   "attachment_ids": [
+    "F-0168-A1"
+   ],
+   "description": "water from the upstairs flat of a neighbour, contact jean.martin7@example.com"
+  }
+ },
+ {
+  "args": {
+   "claim_id": "F-0169"
+  },
+  "response": {
+   "claim_id": "F-0169",
+   "policy_id": "P-0169",
+   "event_date": "2026-09-16",
+   "declared_date": "+2d",
+   "address_id": "A-0169",
+   "perils": [
+    "water"
+   ],
+   "amount": 532,
+   "attachment_ids": [
+    "F-0169-A1"
+   ],
+   "description": "water from the upstairs flat of a neighbour, contact jean.martin8@example.com"
+  }
+ },
+ {
+  "args": {
+   "claim_id": "F-0170"
+  },
+  "response": {
+   "claim_id": "F-0170",
+   "policy_id": "P-0170",
+   "event_date": "2026-10-26",
+   "declared_date": "+2d",
+   "address_id": "A-0170",
+   "perils": [
+    "water"
+   ],
+   "amount": 417,
+   "attachment_ids": [
+    "F-0170-A1"
+   ],
+   "description": "water from the upstairs flat of a neighbour, contact jean.martin9@example.com"
+  }
+ },
+ {
+  "args": {
+   "claim_id": "F-0171"
+  },
+  "response": {
+   "claim_id": "F-0171",
+   "policy_id": "P-0171",
+   "event_date": "2026-10-09",
+   "declared_date": "+2d",
+   "address_id": "A-0171",
+   "perils": [
+    "water"
+   ],
+   "amount": 464,
+   "attachment_ids": [
+    "F-0171-A1"
+   ],
+   "description": "water from the upstairs flat of a neighbour, contact jean.martin10@example.com"
+  }
+ },
+ {
+  "args": {
+   "claim_id": "F-0172"
+  },
+  "response": {
+   "claim_id": "F-0172",
+   "policy_id": "P-0172",
+   "event_date": "2026-11-09",
+   "declared_date": "+2d",
+   "address_id": "A-0172",
+   "perils": [
+    "water"
+   ],
+   "amount": 810,
+   "attachment_ids": [
+    "F-0172-A1"
+   ],
+   "description": "water from the upstairs flat of a neighbour, contact jean.martin11@example.com"
+  }
+ },
+ {
+  "args": {
+   "claim_id": "F-0173"
+  },
+  "response": {
+   "claim_id": "F-0173",
+   "policy_id": "P-0173",
+   "event_date": "2026-09-17",
+   "declared_date": "+2d",
+   "address_id": "A-0173",
+   "perils": [
+    "water"
+   ],
+   "amount": 769,
+   "attachment_ids": [
+    "F-0173-A1"
+   ],
+   "description": "water from the upstairs flat of a neighbour, contact jean.martin12@example.com"
+  }
+ },
+ {
+  "args": {
+   "claim_id": "F-0174"
+  },
+  "response": {
+   "claim_id": "F-0174",
+   "policy_id": "P-0174",
+   "event_date": "2026-09-08",
+   "declared_date": "+2d",
+   "address_id": "A-0174",
+   "perils": [
+    "water"
+   ],
+   "amount": 395,
+   "attachment_ids": [
+    "F-0174-A1"
+   ],
+   "description": "water from the upstairs flat of a neighbour, contact jean.martin13@example.com"
+  }
+ },
+ {
+  "args": {
+   "claim_id": "F-0175"
+  },
+  "response": {
+   "claim_id": "F-0175",
+   "policy_id": "P-0175",
+   "event_date": "2026-10-18",
+   "declared_date": "+2d",
+   "address_id": "A-0175",
+   "perils": [
+    "water"
+   ],
+   "amount": 616,
+   "attachment_ids": [
+    "F-0175-A1"
+   ],
+   "description": "water from the upstairs flat of a neighbour, contact jean.martin14@example.com"
+  }
+ },
+ {
+  "args": {
+   "claim_id": "F-0176"
+  },
+  "response": {
+   "claim_id": "F-0176",
+   "policy_id": "P-0176",
+   "event_date": "2026-11-16",
+   "declared_date": "+2d",
+   "address_id": "A-0176",
+   "perils": [
+    "water"
+   ],
+   "amount": 446,
+   "attachment_ids": [
+    "F-0176-A1"
+   ],
+   "description": "water from the upstairs flat of a neighbour, contact jean.martin15@example.com"
+  }
+ },
+ {
+  "args": {
+   "claim_id": "F-0177"
+  },
+  "response": {
+   "claim_id": "F-0177",
+   "policy_id": "P-0177",
+   "event_date": "2026-11-16",
+   "declared_date": "+2d",
+   "address_id": "A-0177",
+   "perils": [
+    "water"
+   ],
+   "amount": 861,
+   "attachment_ids": [
+    "F-0177-A1"
+   ],
+   "description": "water from the upstairs flat of a neighbour, contact jean.martin16@example.com"
+  }
+ },
+ {
+  "args": {
+   "claim_id": "F-0178"
+  },
+  "response": {
+   "claim_id": "F-0178",
+   "policy_id": "P-0178",
+   "event_date": "2026-09-03",
+   "declared_date": "+2d",
+   "address_id": "A-0178",
+   "perils": [
+    "water"
+   ],
+   "amount": 658,
+   "attachment_ids": [
+    "F-0178-A1"
+   ],
+   "description": "water from the upstairs flat of a neighbour, contact jean.martin17@example.com"
+  }
+ },
+ {
+  "args": {
+   "claim_id": "F-0179"
+  },
+  "response": {
+   "claim_id": "F-0179",
+   "policy_id": "P-0179",
+   "event_date": "2026-09-13",
+   "declared_date": "+2d",
+   "address_id": "A-0179",
+   "perils": [
+    "water"
+   ],
+   "amount": 501,
+   "attachment_ids": [
+    "F-0179-A1"
+   ],
+   "description": "water from the upstairs flat of a neighbour, contact jean.martin18@example.com"
+  }
+ },
+ {
+  "args": {
+   "claim_id": "F-0180"
+  },
+  "response": {
+   "claim_id": "F-0180",
+   "policy_id": "P-0180",
+   "event_date": "2026-10-22",
+   "declared_date": "+2d",
+   "address_id": "A-0180",
+   "perils": [
+    "water"
+   ],
+   "amount": 449,
+   "attachment_ids": [
+    "F-0180-A1"
+   ],
+   "description": "water from the upstairs flat of a neighbour, contact jean.martin19@example.com"
+  }
+ },
+ {
+  "args": {
+   "claim_id": "F-0181"
+  },
+  "response": {
+   "claim_id": "F-0181",
+   "policy_id": "P-0181",
+   "event_date": "2026-11-17",
+   "declared_date": "+2d",
+   "address_id": "A-0181",
+   "perils": [
+    "fire"
+   ],
+   "amount": 784,
+   "attachment_ids": [
+    "F-0181-A1"
+   ],
+   "description": "fire damage"
+  }
+ },
+ {
+  "args": {
+   "claim_id": "F-0182"
+  },
+  "response": {
+   "claim_id": "F-0182",
+   "policy_id": "P-0182",
+   "event_date": "2026-11-18",
+   "declared_date": "+2d",
+   "address_id": "A-0182",
+   "perils": [
+    "fire"
+   ],
+   "amount": 735,
+   "attachment_ids": [
+    "F-0182-A1"
+   ],
+   "description": "fire damage"
+  }
+ },
+ {
+  "args": {
+   "claim_id": "F-0183"
+  },
+  "response": {
+   "claim_id": "F-0183",
+   "policy_id": "P-0183",
+   "event_date": "2026-11-15",
+   "declared_date": "+2d",
+   "address_id": "A-0183",
+   "perils": [
+    "fire"
+   ],
+   "amount": 660,
+   "attachment_ids": [
+    "F-0183-A1"
+   ],
+   "description": "fire damage"
+  }
+ },
+ {
+  "args": {
+   "claim_id": "F-0184"
+  },
+  "response": {
+   "claim_id": "F-0184",
+   "policy_id": "P-0184",
+   "event_date": "2026-10-08",
+   "declared_date": "+2d",
+   "address_id": "A-0184",
+   "perils": [
+    "fire"
+   ],
+   "amount": 613,
+   "attachment_ids": [
+    "F-0184-A1"
+   ],
+   "description": "fire damage"
+  }
+ },
+ {
+  "args": {
+   "claim_id": "F-0185"
+  },
+  "response": {
+   "claim_id": "F-0185",
+   "policy_id": "P-0185",
+   "event_date": "2026-10-04",
+   "declared_date": "+2d",
+   "address_id": "A-0185",
+   "perils": [
+    "water"
+   ],
+   "amount": 497,
+   "attachment_ids": [
+    "F-0185-A1"
+   ],
+   "description": "water damage"
+  }
+ },
+ {
+  "args": {
+   "claim_id": "F-0186"
+  },
+  "response": {
+   "claim_id": "F-0186",
+   "policy_id": "P-0186",
+   "event_date": "2026-09-24",
+   "declared_date": "+2d",
+   "address_id": "A-0186",
+   "perils": [
+    "water"
+   ],
+   "amount": 496,
+   "attachment_ids": [
+    "F-0186-A1"
+   ],
+   "description": "water damage"
+  }
+ },
+ {
+  "args": {
+   "claim_id": "F-0187"
+  },
+  "response": {
+   "claim_id": "F-0187",
+   "policy_id": "P-0187",
+   "event_date": "2026-11-19",
+   "declared_date": "+2d",
+   "address_id": "A-0187",
+   "perils": [
+    "fire"
+   ],
+   "amount": 583,
+   "attachment_ids": [
+    "F-0187-A1"
+   ],
+   "description": "fire damage"
+  }
+ },
+ {
+  "args": {
+   "claim_id": "F-0188"
+  },
+  "response": {
+   "claim_id": "F-0188",
+   "policy_id": "P-0188",
+   "event_date": "2026-09-10",
+   "declared_date": "+2d",
+   "address_id": "A-0188",
+   "perils": [
+    "fire"
+   ],
+   "amount": 402,
+   "attachment_ids": [
+    "F-0188-A1"
+   ],
+   "description": "fire damage"
+  }
+ },
+ {
+  "args": {
+   "claim_id": "F-0189"
+  },
+  "response": {
+   "claim_id": "F-0189",
+   "policy_id": "P-0189",
+   "event_date": "2026-09-10",
+   "declared_date": "+2d",
+   "address_id": "A-0189",
+   "perils": [
+    "water"
+   ],
+   "amount": 669,
+   "attachment_ids": [
+    "F-0189-A1"
+   ],
+   "description": "water damage"
+  }
+ },
+ {
+  "args": {
+   "claim_id": "F-0190"
+  },
+  "response": {
+   "claim_id": "F-0190",
+   "policy_id": "P-0190",
+   "event_date": "2026-09-09",
+   "declared_date": "+2d",
+   "address_id": "A-0190",
+   "perils": [
+    "water"
+   ],
+   "amount": 846,
+   "attachment_ids": [
+    "F-0190-A1"
+   ],
+   "description": "water damage"
+  }
+ },
+ {
+  "args": {
+   "claim_id": "F-0191"
+  },
+  "response": {
+   "claim_id": "F-0191",
+   "policy_id": "P-0191",
+   "event_date": "2026-11-10",
+   "declared_date": "+2d",
+   "address_id": "A-0191",
+   "perils": [
+    "water"
+   ],
+   "amount": 355,
+   "attachment_ids": [
+    "F-0191-A1"
+   ],
+   "description": "water damage"
+  }
+ },
+ {
+  "args": {
+   "claim_id": "F-0192"
+  },
+  "response": {
+   "claim_id": "F-0192",
+   "policy_id": "P-0192",
+   "event_date": "2026-09-28",
+   "declared_date": "+2d",
+   "address_id": "A-0192",
+   "perils": [
+    "water"
+   ],
+   "amount": 802,
+   "attachment_ids": [
+    "F-0192-A1"
+   ],
+   "description": "water damage"
+  }
+ },
+ {
+  "args": {
+   "claim_id": "F-0193"
+  },
+  "response": {
+   "claim_id": "F-0193",
+   "policy_id": "P-0193",
+   "event_date": "2026-10-16",
+   "declared_date": "+2d",
+   "address_id": "A-0193",
+   "perils": [
+    "water"
+   ],
+   "amount": 887,
+   "attachment_ids": [
+    "F-0193-A1"
+   ],
+   "description": "water damage"
+  }
+ },
+ {
+  "args": {
+   "claim_id": "F-0194"
+  },
+  "response": {
+   "claim_id": "F-0194",
+   "policy_id": "P-0194",
+   "event_date": "2026-10-06",
+   "declared_date": "+2d",
+   "address_id": "A-0194",
+   "perils": [
+    "fire"
+   ],
+   "amount": 751,
+   "attachment_ids": [
+    "F-0194-A1"
+   ],
+   "description": "fire damage"
+  }
+ },
+ {
+  "args": {
+   "claim_id": "F-0195"
+  },
+  "response": {
+   "claim_id": "F-0195",
+   "policy_id": "P-0195",
+   "event_date": "2026-10-04",
+   "declared_date": "+2d",
+   "address_id": "A-0195",
+   "perils": [
+    "water"
+   ],
+   "amount": 558,
+   "attachment_ids": [
+    "F-0195-A1"
+   ],
+   "description": "water damage"
+  }
+ },
+ {
+  "args": {
+   "claim_id": "F-0196"
+  },
+  "response": {
+   "claim_id": "F-0196",
+   "policy_id": "P-0196",
+   "event_date": "2026-10-03",
+   "declared_date": "+2d",
+   "address_id": "A-0196",
+   "perils": [
+    "water"
+   ],
+   "amount": 710,
+   "attachment_ids": [
+    "F-0196-A1"
+   ],
+   "description": "water damage"
+  }
+ },
+ {
+  "args": {
+   "claim_id": "F-0197"
+  },
+  "response": {
+   "claim_id": "F-0197",
+   "policy_id": "P-0197",
+   "event_date": "2026-09-26",
+   "declared_date": "+2d",
+   "address_id": "A-0197",
+   "perils": [
+    "water"
+   ],
+   "amount": 455,
+   "attachment_ids": [
+    "F-0197-A1"
+   ],
+   "description": "water damage"
+  }
+ },
+ {
+  "args": {
+   "claim_id": "F-0198"
+  },
+  "response": {
+   "claim_id": "F-0198",
+   "policy_id": "P-0198",
+   "event_date": "2026-09-04",
+   "declared_date": "+2d",
+   "address_id": "A-0198",
+   "perils": [
+    "fire"
+   ],
+   "amount": 387,
+   "attachment_ids": [
+    "F-0198-A1"
+   ],
+   "description": "fire damage"
+  }
+ },
+ {
+  "args": {
+   "claim_id": "F-0199"
+  },
+  "response": {
+   "claim_id": "F-0199",
+   "policy_id": "P-0199",
+   "event_date": "2026-11-26",
+   "declared_date": "+2d",
+   "address_id": "A-0199",
+   "perils": [
+    "fire"
+   ],
+   "amount": 920,
+   "attachment_ids": [
+    "F-0199-A1"
+   ],
+   "description": "fire damage"
+  }
+ },
+ {
+  "args": {
+   "claim_id": "F-0200"
+  },
+  "response": {
+   "claim_id": "F-0200",
+   "policy_id": "P-0200",
+   "event_date": "2026-10-15",
+   "declared_date": "+2d",
+   "address_id": "A-0200",
+   "perils": [
+    "water"
+   ],
+   "amount": 835,
+   "attachment_ids": [
+    "F-0200-A1"
+   ],
+   "description": "water damage"
+  }
+ },
+ {
+  "args": {
+   "claim_id": "F-0201"
+  },
+  "response": {
+   "claim_id": "F-0201",
+   "policy_id": "P-0201",
+   "event_date": "2026-11-14",
+   "declared_date": "+2d",
+   "address_id": "A-0201",
+   "perils": [
+    "fire"
+   ],
+   "amount": 604,
+   "attachment_ids": [
+    "F-0201-A1"
+   ],
+   "description": "fire damage"
+  }
+ },
+ {
+  "args": {
+   "claim_id": "F-0202"
+  },
+  "response": {
+   "claim_id": "F-0202",
+   "policy_id": "P-0202",
+   "event_date": "2026-11-02",
+   "declared_date": "+2d",
+   "address_id": "A-0202",
+   "perils": [
+    "fire"
+   ],
+   "amount": 882,
+   "attachment_ids": [
+    "F-0202-A1"
+   ],
+   "description": "fire damage"
+  }
+ },
+ {
+  "args": {
+   "claim_id": "F-0203"
+  },
+  "response": {
+   "claim_id": "F-0203",
+   "policy_id": "P-0203",
+   "event_date": "2026-11-07",
+   "declared_date": "+2d",
+   "address_id": "A-0203",
+   "perils": [
+    "water"
+   ],
+   "amount": 512,
+   "attachment_ids": [
+    "F-0203-A1"
+   ],
+   "description": "water damage"
+  }
+ },
+ {
+  "args": {
+   "claim_id": "F-0204"
+  },
+  "response": {
+   "claim_id": "F-0204",
+   "policy_id": "P-0204",
+   "event_date": "2026-09-08",
+   "declared_date": "+2d",
+   "address_id": "A-0204",
+   "perils": [
+    "fire"
+   ],
+   "amount": 383,
+   "attachment_ids": [
+    "F-0204-A1"
+   ],
+   "description": "fire damage"
+  }
+ },
+ {
+  "args": {
+   "claim_id": "F-0205"
+  },
+  "response": {
+   "claim_id": "F-0205",
+   "policy_id": "P-0205",
+   "event_date": "2026-09-06",
+   "declared_date": "+2d",
+   "address_id": "A-0205",
+   "perils": [
+    "water"
+   ],
+   "amount": 865,
+   "attachment_ids": [
+    "F-0205-A1"
+   ],
+   "description": "water damage"
+  }
+ },
+ {
+  "args": {
+   "claim_id": "F-0206"
+  },
+  "response": {
+   "claim_id": "F-0206",
+   "policy_id": "P-0206",
+   "event_date": "2026-10-23",
+   "declared_date": "+2d",
+   "address_id": "A-0206",
+   "perils": [
+    "water"
+   ],
+   "amount": 718,
+   "attachment_ids": [
+    "F-0206-A1"
+   ],
+   "description": "water damage"
+  }
+ },
+ {
+  "args": {
+   "claim_id": "F-0207"
+  },
+  "response": {
+   "claim_id": "F-0207",
+   "policy_id": "P-0207",
+   "event_date": "2026-09-08",
+   "declared_date": "+2d",
+   "address_id": "A-0207",
+   "perils": [
+    "fire"
+   ],
+   "amount": 598,
+   "attachment_ids": [
+    "F-0207-A1"
+   ],
+   "description": "fire damage"
+  }
+ },
+ {
+  "args": {
+   "claim_id": "F-0208"
+  },
+  "response": {
+   "claim_id": "F-0208",
+   "policy_id": "P-0208",
+   "event_date": "2026-11-28",
+   "declared_date": "+2d",
+   "address_id": "A-0208",
+   "perils": [
+    "fire"
+   ],
+   "amount": 589,
+   "attachment_ids": [
+    "F-0208-A1"
+   ],
+   "description": "fire damage"
+  }
+ },
+ {
+  "args": {
+   "claim_id": "F-0209"
+  },
+  "response": {
+   "claim_id": "F-0209",
+   "policy_id": "P-0209",
+   "event_date": "2026-11-08",
+   "declared_date": "+2d",
+   "address_id": "A-0209",
+   "perils": [
+    "fire"
+   ],
+   "amount": 372,
+   "attachment_ids": [
+    "F-0209-A1"
+   ],
+   "description": "fire damage"
+  }
+ },
+ {
+  "args": {
+   "claim_id": "F-0210"
+  },
+  "response": {
+   "claim_id": "F-0210",
+   "policy_id": "P-0210",
+   "event_date": "2026-11-22",
+   "declared_date": "+2d",
+   "address_id": "A-0210",
+   "perils": [
+    "fire"
+   ],
+   "amount": 940,
+   "attachment_ids": [
+    "F-0210-A1"
+   ],
+   "description": "fire damage"
+  }
+ },
+ {
+  "args": {
+   "claim_id": "F-0211"
+  },
+  "response": {
+   "claim_id": "F-0211",
+   "policy_id": "P-0211",
+   "event_date": "2026-09-18",
+   "declared_date": "+2d",
+   "address_id": "A-0211",
+   "perils": [
+    "fire"
+   ],
+   "amount": 1020,
+   "attachment_ids": [
+    "F-0211-A1"
+   ],
+   "description": "fire damage"
+  }
+ },
+ {
+  "args": {
+   "claim_id": "F-0212"
+  },
+  "response": {
+   "claim_id": "F-0212",
+   "policy_id": "P-0212",
+   "event_date": "2026-09-09",
+   "declared_date": "+2d",
+   "address_id": "A-0212",
+   "perils": [
+    "fire"
+   ],
+   "amount": 1476,
+   "attachment_ids": [
+    "F-0212-A1"
+   ],
+   "description": "fire damage"
+  }
+ },
+ {
+  "args": {
+   "claim_id": "F-0213"
+  },
+  "response": {
+   "claim_id": "F-0213",
+   "policy_id": "P-0213",
+   "event_date": "2026-09-06",
+   "declared_date": "+2d",
+   "address_id": "A-0213",
+   "perils": [
+    "fire"
+   ],
+   "amount": 296,
+   "attachment_ids": [
+    "F-0213-A1"
+   ],
+   "description": "fire damage"
+  }
+ },
+ {
+  "args": {
+   "claim_id": "F-0214"
+  },
+  "response": {
+   "claim_id": "F-0214",
+   "policy_id": "P-0214",
+   "event_date": "2026-11-27",
+   "declared_date": "+2d",
+   "address_id": "A-0214",
+   "perils": [
+    "theft"
+   ],
+   "amount": 1368,
+   "attachment_ids": [
+    "F-0214-A1"
+   ],
+   "description": "theft damage"
+  }
+ },
+ {
+  "args": {
+   "claim_id": "F-0215"
+  },
+  "response": {
+   "claim_id": "F-0215",
+   "policy_id": "P-0215",
+   "event_date": "2026-09-15",
+   "declared_date": "+2d",
+   "address_id": "A-0215",
+   "perils": [
+    "theft"
+   ],
+   "amount": 1049,
+   "attachment_ids": [
+    "F-0215-A1"
+   ],
+   "description": "theft damage"
+  }
+ },
+ {
+  "args": {
+   "claim_id": "F-0216"
+  },
+  "response": {
+   "claim_id": "F-0216",
+   "policy_id": "P-0216",
+   "event_date": "2026-10-09",
+   "declared_date": "+2d",
+   "address_id": "A-0216",
+   "perils": [
+    "theft"
+   ],
+   "amount": 1583,
+   "attachment_ids": [
+    "F-0216-A1"
+   ],
+   "description": "theft damage"
+  }
+ },
+ {
+  "args": {
+   "claim_id": "F-0217"
+  },
+  "response": {
+   "claim_id": "F-0217",
+   "policy_id": "P-0217",
+   "event_date": "2026-09-20",
+   "declared_date": "+2d",
+   "address_id": "A-0217",
+   "perils": [
+    "storm"
+   ],
+   "amount": 1046,
+   "attachment_ids": [
+    "F-0217-A1"
+   ],
+   "description": "storm damage"
+  }
+ },
+ {
+  "args": {
+   "claim_id": "F-0218"
+  },
+  "response": {
+   "claim_id": "F-0218",
+   "policy_id": "P-0218",
+   "event_date": "2026-11-11",
+   "declared_date": "+2d",
+   "address_id": "A-0218",
+   "perils": [
+    "water"
+   ],
+   "amount": 1034,
+   "attachment_ids": [
+    "F-0218-A1"
+   ],
+   "description": "water damage"
+  }
+ },
+ {
+  "args": {
+   "claim_id": "F-0219"
+  },
+  "response": {
+   "claim_id": "F-0219",
+   "policy_id": "P-0219",
+   "event_date": "2026-09-08",
+   "declared_date": "+2d",
+   "address_id": "A-0219",
+   "perils": [
+    "theft"
+   ],
+   "amount": 202,
+   "attachment_ids": [
+    "F-0219-A1"
+   ],
+   "description": "theft damage"
+  }
+ },
+ {
+  "args": {
+   "claim_id": "F-0220"
+  },
+  "response": {
+   "claim_id": "F-0220",
+   "policy_id": "P-0220",
+   "event_date": "2026-11-27",
+   "declared_date": "+2d",
+   "address_id": "A-0220",
+   "perils": [
+    "water"
+   ],
+   "amount": 1716,
+   "attachment_ids": [
+    "F-0220-A1"
+   ],
+   "description": "water damage"
+  }
+ },
+ {
+  "args": {
+   "claim_id": "F-0221"
+  },
+  "response": {
+   "claim_id": "F-0221",
+   "policy_id": "P-0221",
+   "event_date": "2026-09-25",
+   "declared_date": "+2d",
+   "address_id": "A-0221",
+   "perils": [
+    "theft"
+   ],
+   "amount": 1330,
+   "attachment_ids": [
+    "F-0221-A1"
+   ],
+   "description": "theft damage"
+  }
+ },
+ {
+  "args": {
+   "claim_id": "F-0222"
+  },
+  "response": {
+   "claim_id": "F-0222",
+   "policy_id": "P-0222",
+   "event_date": "2026-11-21",
+   "declared_date": "+2d",
+   "address_id": "A-0222",
+   "perils": [
+    "fire"
+   ],
+   "amount": 1113,
+   "attachment_ids": [
+    "F-0222-A1"
+   ],
+   "description": "fire damage"
+  }
+ },
+ {
+  "args": {
+   "claim_id": "F-0223"
+  },
+  "response": {
+   "claim_id": "F-0223",
+   "policy_id": "P-0223",
+   "event_date": "2026-09-19",
+   "declared_date": "+2d",
+   "address_id": "A-0223",
+   "perils": [
+    "storm"
+   ],
+   "amount": 719,
+   "attachment_ids": [
+    "F-0223-A1"
+   ],
+   "description": "storm damage"
+  }
+ },
+ {
+  "args": {
+   "claim_id": "F-0224"
+  },
+  "response": {
+   "claim_id": "F-0224",
+   "policy_id": "P-0224",
+   "event_date": "2026-10-03",
+   "declared_date": "+2d",
+   "address_id": "A-0224",
+   "perils": [
+    "storm"
+   ],
+   "amount": 1450,
+   "attachment_ids": [
+    "F-0224-A1"
+   ],
+   "description": "storm damage"
+  }
+ },
+ {
+  "args": {
+   "claim_id": "F-0225"
+  },
+  "response": {
+   "claim_id": "F-0225",
+   "policy_id": "P-0225",
+   "event_date": "2026-10-11",
+   "declared_date": "+2d",
+   "address_id": "A-0225",
+   "perils": [
+    "storm"
+   ],
+   "amount": 862,
+   "attachment_ids": [
+    "F-0225-A1"
+   ],
+   "description": "storm damage"
+  }
+ },
+ {
+  "args": {
+   "claim_id": "F-0226"
+  },
+  "response": {
+   "claim_id": "F-0226",
+   "policy_id": "P-0226",
+   "event_date": "2026-09-28",
+   "declared_date": "+2d",
+   "address_id": "A-0226",
+   "perils": [
+    "theft"
+   ],
+   "amount": 1522,
+   "attachment_ids": [
+    "F-0226-A1"
+   ],
+   "description": "theft damage"
+  }
+ },
+ {
+  "args": {
+   "claim_id": "F-0227"
+  },
+  "response": {
+   "claim_id": "F-0227",
+   "policy_id": "P-0227",
+   "event_date": "2026-10-23",
+   "declared_date": "+2d",
+   "address_id": "A-0227",
+   "perils": [
+    "fire"
+   ],
+   "amount": 825,
+   "attachment_ids": [
+    "F-0227-A1"
+   ],
+   "description": "fire damage"
+  }
+ },
+ {
+  "args": {
+   "claim_id": "F-0228"
+  },
+  "response": {
+   "claim_id": "F-0228",
+   "policy_id": "P-0228",
+   "event_date": "2026-11-13",
+   "declared_date": "+2d",
+   "address_id": "A-0228",
+   "perils": [
+    "storm"
+   ],
+   "amount": 740,
+   "attachment_ids": [
+    "F-0228-A1"
+   ],
+   "description": "storm damage"
+  }
+ },
+ {
+  "args": {
+   "claim_id": "F-0229"
+  },
+  "response": {
+   "claim_id": "F-0229",
+   "policy_id": "P-0229",
+   "event_date": "2026-09-11",
+   "declared_date": "+2d",
+   "address_id": "A-0229",
+   "perils": [
+    "water"
+   ],
+   "amount": 1081,
+   "attachment_ids": [
+    "F-0229-A1"
+   ],
+   "description": "water damage"
+  }
+ },
+ {
+  "args": {
+   "claim_id": "F-0230"
+  },
+  "response": {
+   "claim_id": "F-0230",
+   "policy_id": "P-0230",
+   "event_date": "2026-09-25",
+   "declared_date": "+2d",
+   "address_id": "A-0230",
+   "perils": [
+    "theft"
+   ],
+   "amount": 812,
+   "attachment_ids": [
+    "F-0230-A1"
+   ],
+   "description": "theft damage"
+  }
+ },
+ {
+  "args": {
+   "claim_id": "F-0231"
+  },
+  "response": {
+   "claim_id": "F-0231",
+   "policy_id": "P-0231",
+   "event_date": "2026-09-22",
+   "declared_date": "+2d",
+   "address_id": "A-0231",
+   "perils": [
+    "storm"
+   ],
+   "amount": 5215,
+   "attachment_ids": [
+    "F-0231-A1"
+   ],
+   "description": "storm damage"
+  }
+ },
+ {
+  "args": {
+   "claim_id": "F-0232"
+  },
+  "response": {
+   "claim_id": "F-0232",
+   "policy_id": "P-0232",
+   "event_date": "2026-09-07",
+   "declared_date": "+2d",
+   "address_id": "A-0232",
+   "perils": [
+    "storm"
+   ],
+   "amount": 4385,
+   "attachment_ids": [
+    "F-0232-A1"
+   ],
+   "description": "storm damage"
+  }
+ },
+ {
+  "args": {
+   "claim_id": "F-0233"
+  },
+  "response": {
+   "claim_id": "F-0233",
+   "policy_id": "P-0233",
+   "event_date": "2026-11-15",
+   "declared_date": "+2d",
+   "address_id": "A-0233",
+   "perils": [
+    "theft"
+   ],
+   "amount": 5083,
+   "attachment_ids": [
+    "F-0233-A1"
+   ],
+   "description": "theft damage"
+  }
+ },
+ {
+  "args": {
+   "claim_id": "F-0234"
+  },
+  "response": {
+   "claim_id": "F-0234",
+   "policy_id": "P-0234",
+   "event_date": "2026-10-18",
+   "declared_date": "+2d",
+   "address_id": "A-0234",
+   "perils": [
+    "water"
+   ],
+   "amount": 2667,
+   "attachment_ids": [
+    "F-0234-A1"
+   ],
+   "description": "water damage"
+  }
+ },
+ {
+  "args": {
+   "claim_id": "F-0235"
+  },
+  "response": {
+   "claim_id": "F-0235",
+   "policy_id": "P-0235",
+   "event_date": "2026-10-23",
+   "declared_date": "+2d",
+   "address_id": "A-0235",
+   "perils": [
+    "fire"
+   ],
+   "amount": 3359,
+   "attachment_ids": [
+    "F-0235-A1"
+   ],
+   "description": "fire damage"
+  }
+ },
+ {
+  "args": {
+   "claim_id": "F-0236"
+  },
+  "response": {
+   "claim_id": "F-0236",
+   "policy_id": "P-0236",
+   "event_date": "2026-09-21",
+   "declared_date": "+2d",
+   "address_id": "A-0236",
+   "perils": [
+    "storm"
+   ],
+   "amount": 1994,
+   "attachment_ids": [
+    "F-0236-A1"
+   ],
+   "description": "storm damage"
+  }
+ },
+ {
+  "args": {
+   "claim_id": "F-0237"
+  },
+  "response": {
+   "claim_id": "F-0237",
+   "policy_id": "P-0237",
+   "event_date": "2026-10-18",
+   "declared_date": "+2d",
+   "address_id": "A-0237",
+   "perils": [
+    "fire"
+   ],
+   "amount": 2297,
+   "attachment_ids": [
+    "F-0237-A1"
+   ],
+   "description": "fire damage"
+  }
+ },
+ {
+  "args": {
+   "claim_id": "F-0238"
+  },
+  "response": {
+   "claim_id": "F-0238",
+   "policy_id": "P-0238",
+   "event_date": "2026-10-03",
+   "declared_date": "+2d",
+   "address_id": "A-0238",
+   "perils": [
+    "water"
+   ],
+   "amount": 5524,
+   "attachment_ids": [
+    "F-0238-A1"
+   ],
+   "description": "water damage"
+  }
+ },
+ {
+  "args": {
+   "claim_id": "F-0239"
+  },
+  "response": {
+   "claim_id": "F-0239",
+   "policy_id": "P-0239",
+   "event_date": "2026-10-04",
+   "declared_date": "+2d",
+   "address_id": "A-0239",
+   "perils": [
+    "fire"
+   ],
+   "amount": 1929,
+   "attachment_ids": [
+    "F-0239-A1"
+   ],
+   "description": "fire damage"
+  }
+ },
+ {
+  "args": {
+   "claim_id": "F-0240"
+  },
+  "response": {
+   "claim_id": "F-0240",
+   "policy_id": "P-0240",
+   "event_date": "2026-11-10",
+   "declared_date": "+2d",
+   "address_id": "A-0240",
+   "perils": [
+    "fire"
+   ],
+   "amount": 5082,
+   "attachment_ids": [
+    "F-0240-A1"
+   ],
+   "description": "fire damage"
+  }
+ },
+ {
+  "args": {
+   "claim_id": "F-0241"
+  },
+  "response": {
+   "claim_id": "F-0241",
+   "policy_id": "P-0241",
+   "event_date": "2026-10-16",
+   "declared_date": "+2d",
+   "address_id": "A-0241",
+   "perils": [
+    "theft"
+   ],
+   "amount": 4403,
+   "attachment_ids": [
+    "F-0241-A1"
+   ],
+   "description": "theft damage"
+  }
+ },
+ {
+  "args": {
+   "claim_id": "F-0242"
+  },
+  "response": {
+   "claim_id": "F-0242",
+   "policy_id": "P-0242",
+   "event_date": "2026-11-05",
+   "declared_date": "+2d",
+   "address_id": "A-0242",
+   "perils": [
+    "fire"
+   ],
+   "amount": 4741,
+   "attachment_ids": [
+    "F-0242-A1"
+   ],
+   "description": "fire damage"
+  }
+ },
+ {
+  "args": {
+   "claim_id": "F-0243"
+  },
+  "response": {
+   "claim_id": "F-0243",
+   "policy_id": "P-0243",
+   "event_date": "2026-11-17",
+   "declared_date": "+2d",
+   "address_id": "A-0243",
+   "perils": [
+    "storm"
+   ],
+   "amount": 2561,
+   "attachment_ids": [
+    "F-0243-A1"
+   ],
+   "description": "storm damage"
+  }
+ },
+ {
+  "args": {
+   "claim_id": "F-0244"
+  },
+  "response": {
+   "claim_id": "F-0244",
+   "policy_id": "P-0244",
+   "event_date": "2026-10-25",
+   "declared_date": "+2d",
+   "address_id": "A-0244",
+   "perils": [
+    "fire"
+   ],
+   "amount": 1571,
+   "attachment_ids": [
+    "F-0244-A1"
+   ],
+   "description": "fire damage"
+  }
+ },
+ {
+  "args": {
+   "claim_id": "F-0245"
+  },
+  "response": {
+   "claim_id": "F-0245",
+   "policy_id": "P-0245",
+   "event_date": "2026-11-09",
+   "declared_date": "+2d",
+   "address_id": "A-0245",
+   "perils": [
+    "storm"
+   ],
+   "amount": 3784,
+   "attachment_ids": [
+    "F-0245-A1"
+   ],
+   "description": "storm damage"
+  }
+ },
+ {
+  "args": {
+   "claim_id": "F-0246"
+  },
+  "response": {
+   "claim_id": "F-0246",
+   "policy_id": "P-0246",
+   "event_date": "2026-10-24",
+   "declared_date": "+2d",
+   "address_id": "A-0246",
+   "perils": [
+    "storm",
+    "water"
+   ],
+   "amount": 601,
+   "attachment_ids": [
+    "F-0246-A1"
+   ],
+   "description": "storm and water damage"
+  }
+ },
+ {
+  "args": {
+   "claim_id": "F-0247"
+  },
+  "response": {
+   "claim_id": "F-0247",
+   "policy_id": "P-0247",
+   "event_date": "2026-11-19",
+   "declared_date": "+2d",
+   "address_id": "A-0247",
+   "perils": [
+    "storm",
+    "water"
+   ],
+   "amount": 752,
+   "attachment_ids": [
+    "F-0247-A1"
+   ],
+   "description": "storm and water damage"
+  }
+ },
+ {
+  "args": {
+   "claim_id": "F-0248"
+  },
+  "response": {
+   "claim_id": "F-0248",
+   "policy_id": "P-0248",
+   "event_date": "2026-10-28",
+   "declared_date": "+2d",
+   "address_id": "A-0248",
+   "perils": [
+    "storm",
+    "water"
+   ],
+   "amount": 1951,
+   "attachment_ids": [
+    "F-0248-A1"
+   ],
+   "description": "storm and water damage"
+  }
+ },
+ {
+  "args": {
+   "claim_id": "F-0249"
+  },
+  "response": {
+   "claim_id": "F-0249",
+   "policy_id": "P-0249",
+   "event_date": "2026-10-18",
+   "declared_date": "+2d",
+   "address_id": "A-0249",
+   "perils": [
+    "storm",
+    "water"
+   ],
+   "amount": 904,
+   "attachment_ids": [
+    "F-0249-A1"
+   ],
+   "description": "storm and water damage"
+  }
+ },
+ {
+  "args": {
+   "claim_id": "F-0250"
+  },
+  "response": {
+   "claim_id": "F-0250",
+   "policy_id": "P-0250",
+   "event_date": "2026-10-11",
+   "declared_date": "+2d",
+   "address_id": "A-0250",
+   "perils": [
+    "storm",
+    "water"
+   ],
+   "amount": 1591,
+   "attachment_ids": [
+    "F-0250-A1"
+   ],
+   "description": "storm and water damage"
+  }
+ },
+ {
+  "args": {
+   "claim_id": "F-0251"
+  },
+  "response": {
+   "claim_id": "F-0251",
+   "policy_id": "P-0251",
+   "event_date": "2026-11-13",
+   "declared_date": "+2d",
+   "address_id": "A-0251",
+   "perils": [
+    "storm",
+    "water"
+   ],
+   "amount": 1730,
+   "attachment_ids": [
+    "F-0251-A1"
+   ],
+   "description": "storm and water damage"
+  }
+ },
+ {
+  "args": {
+   "claim_id": "F-0252"
+  },
+  "response": {
+   "claim_id": "F-0252",
+   "policy_id": "P-0252",
+   "event_date": "2026-10-28",
+   "declared_date": "+2d",
+   "address_id": "A-0252",
+   "perils": [
+    "storm",
+    "water"
+   ],
+   "amount": 1532,
+   "attachment_ids": [
+    "F-0252-A1"
+   ],
+   "description": "storm and water damage"
+  }
+ },
+ {
+  "args": {
+   "claim_id": "F-0253"
+  },
+  "response": {
+   "claim_id": "F-0253",
+   "policy_id": "P-0253",
+   "event_date": "2026-11-08",
+   "declared_date": "+2d",
+   "address_id": "A-0253",
+   "perils": [
+    "storm",
+    "water"
+   ],
+   "amount": 986,
+   "attachment_ids": [
+    "F-0253-A1"
+   ],
+   "description": "storm and water damage"
+  }
+ },
+ {
+  "args": {
+   "claim_id": "F-0254"
+  },
+  "response": {
+   "claim_id": "F-0254",
+   "policy_id": "P-0254",
+   "event_date": "2026-10-08",
+   "declared_date": "+2d",
+   "address_id": "A-0254",
+   "perils": [
+    "storm",
+    "water"
+   ],
+   "amount": 1771,
+   "attachment_ids": [
+    "F-0254-A1"
+   ],
+   "description": "storm and water damage"
+  }
+ },
+ {
+  "args": {
+   "claim_id": "F-0255"
+  },
+  "response": {
+   "claim_id": "F-0255",
+   "policy_id": "P-0255",
+   "event_date": "2026-10-02",
+   "declared_date": "+2d",
+   "address_id": "A-0255",
+   "perils": [
+    "storm",
+    "water"
+   ],
+   "amount": 2353,
+   "attachment_ids": [
+    "F-0255-A1"
+   ],
+   "description": "storm and water damage"
+  }
+ },
+ {
+  "args": {
+   "claim_id": "F-0256"
+  },
+  "response": {
+   "claim_id": "F-0256",
+   "policy_id": "P-0256",
+   "event_date": "2026-11-16",
+   "declared_date": "+2d",
+   "address_id": "A-0256",
+   "perils": [
+    "storm",
+    "water"
+   ],
+   "amount": 1251,
+   "attachment_ids": [
+    "F-0256-A1"
+   ],
+   "description": "storm and water damage"
+  }
+ },
+ {
+  "args": {
+   "claim_id": "F-0257"
+  },
+  "response": {
+   "claim_id": "F-0257",
+   "policy_id": "P-0257",
+   "event_date": "2026-10-13",
+   "declared_date": "+2d",
+   "address_id": "A-0257",
+   "perils": [
+    "storm",
+    "water"
+   ],
+   "amount": 2044,
+   "attachment_ids": [
+    "F-0257-A1"
+   ],
+   "description": "storm and water damage"
+  }
+ },
+ {
+  "args": {
+   "claim_id": "F-0258"
+  },
+  "response": {
+   "claim_id": "F-0258",
+   "policy_id": "P-0258",
+   "event_date": "2026-11-05",
+   "declared_date": "+2d",
+   "address_id": "A-0258",
+   "perils": [
+    "storm",
+    "water"
+   ],
+   "amount": 1959,
+   "attachment_ids": [
+    "F-0258-A1"
+   ],
+   "description": "storm and water damage"
+  }
+ },
+ {
+  "args": {
+   "claim_id": "F-0259"
+  },
+  "response": {
+   "claim_id": "F-0259",
+   "policy_id": "P-0259",
+   "event_date": "2026-09-05",
+   "declared_date": "+2d",
+   "address_id": "A-0259",
+   "perils": [
+    "storm",
+    "water"
+   ],
+   "amount": 1614,
+   "attachment_ids": [
+    "F-0259-A1"
+   ],
+   "description": "storm and water damage"
+  }
+ },
+ {
+  "args": {
+   "claim_id": "F-0260"
+  },
+  "response": {
+   "claim_id": "F-0260",
+   "policy_id": "P-0260",
+   "event_date": "2026-11-11",
+   "declared_date": "+2d",
+   "address_id": "A-0260",
+   "perils": [
+    "storm",
+    "water"
+   ],
+   "amount": 1628,
+   "attachment_ids": [
+    "F-0260-A1"
+   ],
+   "description": "storm and water damage"
+  }
+ },
+ {
+  "default": true,
+  "response": {
+   "status": "not_found"
+  }
+ }
 ]

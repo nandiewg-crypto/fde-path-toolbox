@@ -1,80 +1,5480 @@
 [
-  {
-    "args": {
-      "claim_id": "C-1042"
-    },
-    "response": {
-      "attachments": [
-        {
-          "id": "A1",
-          "type": "photo",
-          "text": "",
-          "image_ref": "img://A1 (water stain on kitchen ceiling)"
-        },
-        {
-          "id": "A2",
-          "type": "quote",
-          "text": "Plumber quote: replace pipe 180 €, repaint ceiling 460 €. Total 640 €",
-          "image_ref": null
-        }
-      ]
-    }
+ {
+  "args": {
+   "claim_id": "C-1042"
   },
-  {
-    "args": {
-      "claim_id": "C-2077"
+  "response": {
+   "attachments": [
+    {
+     "id": "A1",
+     "type": "photo",
+     "text": "",
+     "image_ref": "img://A1 (water stain on kitchen ceiling)"
     },
-    "response": {
-      "attachments": [
-        {
-          "id": "A3",
-          "type": "photo",
-          "text": "",
-          "image_ref": "img://A3 (roof tiles missing, water in attic)"
-        },
-        {
-          "id": "A4",
-          "type": "quote",
-          "text": "Roofer: tiles 1,400 €; attic insulation water damage 900 €. Total 2,300 €",
-          "image_ref": null
-        }
-      ]
+    {
+     "id": "A2",
+     "type": "quote",
+     "text": "Plumber quote: replace pipe 180 €, repaint ceiling 460 €. Total 640 €",
+     "image_ref": null
     }
-  },
-  {
-    "args": {
-      "claim_id": "C-3310"
-    },
-    "response": {
-      "attachments": [
-        {
-          "id": "A5",
-          "type": "quote",
-          "text": "Full bathroom renovation 820 €",
-          "image_ref": null
-        }
-      ]
-    }
-  },
-  {
-    "args": {
-      "claim_id": "C-4001"
-    },
-    "response": {
-      "attachments": [
-        {
-          "id": "A6",
-          "type": "photo",
-          "text": "",
-          "image_ref": "img://A6 (broken window)"
-        }
-      ]
-    }
-  },
-  {
-    "default": true,
-    "response": {
-      "attachments": []
-    }
+   ]
   }
+ },
+ {
+  "args": {
+   "claim_id": "C-2077"
+  },
+  "response": {
+   "attachments": [
+    {
+     "id": "A3",
+     "type": "photo",
+     "text": "",
+     "image_ref": "img://A3 (roof tiles missing, water in attic)"
+    },
+    {
+     "id": "A4",
+     "type": "quote",
+     "text": "Roofer: tiles 1,400 €; attic insulation water damage 900 €. Total 2,300 €",
+     "image_ref": null
+    }
+   ]
+  }
+ },
+ {
+  "args": {
+   "claim_id": "C-3310"
+  },
+  "response": {
+   "attachments": [
+    {
+     "id": "A5",
+     "type": "quote",
+     "text": "Full bathroom renovation 820 €",
+     "image_ref": null
+    }
+   ]
+  }
+ },
+ {
+  "args": {
+   "claim_id": "C-4001"
+  },
+  "response": {
+   "attachments": [
+    {
+     "id": "A6",
+     "type": "photo",
+     "text": "",
+     "image_ref": "img://A6 (broken window)"
+    }
+   ]
+  }
+ },
+ {
+  "args": {
+   "claim_id": "F-0001"
+  },
+  "response": {
+   "attachments": [
+    {
+     "id": "F-0001-Q1",
+     "type": "quote",
+     "text": "Quote total 145 €",
+     "image_ref": null
+    }
+   ]
+  }
+ },
+ {
+  "args": {
+   "claim_id": "F-0002"
+  },
+  "response": {
+   "attachments": [
+    {
+     "id": "F-0002-A1",
+     "type": "photo",
+     "text": "",
+     "image_ref": "img://F-0002"
+    },
+    {
+     "id": "F-0002-Q1",
+     "type": "quote",
+     "text": "Quote total 874 €",
+     "image_ref": null
+    }
+   ]
+  }
+ },
+ {
+  "args": {
+   "claim_id": "F-0003"
+  },
+  "response": {
+   "attachments": [
+    {
+     "id": "F-0003-A1",
+     "type": "photo",
+     "text": "",
+     "image_ref": "img://F-0003"
+    },
+    {
+     "id": "F-0003-Q1",
+     "type": "quote",
+     "text": "Quote total 724 €",
+     "image_ref": null
+    }
+   ]
+  }
+ },
+ {
+  "args": {
+   "claim_id": "F-0004"
+  },
+  "response": {
+   "attachments": [
+    {
+     "id": "F-0004-A1",
+     "type": "photo",
+     "text": "",
+     "image_ref": "img://F-0004"
+    },
+    {
+     "id": "F-0004-Q1",
+     "type": "quote",
+     "text": "Quote total 343 €",
+     "image_ref": null
+    }
+   ]
+  }
+ },
+ {
+  "args": {
+   "claim_id": "F-0005"
+  },
+  "response": {
+   "attachments": [
+    {
+     "id": "F-0005-A1",
+     "type": "photo",
+     "text": "",
+     "image_ref": "img://F-0005"
+    },
+    {
+     "id": "F-0005-Q1",
+     "type": "quote",
+     "text": "Quote total 694 €",
+     "image_ref": null
+    }
+   ]
+  }
+ },
+ {
+  "args": {
+   "claim_id": "F-0006"
+  },
+  "response": {
+   "attachments": [
+    {
+     "id": "F-0006-A1",
+     "type": "photo",
+     "text": "",
+     "image_ref": "img://F-0006"
+    },
+    {
+     "id": "F-0006-Q1",
+     "type": "quote",
+     "text": "Quote total 345 €",
+     "image_ref": null
+    }
+   ]
+  }
+ },
+ {
+  "args": {
+   "claim_id": "F-0007"
+  },
+  "response": {
+   "attachments": [
+    {
+     "id": "F-0007-A1",
+     "type": "photo",
+     "text": "",
+     "image_ref": "img://F-0007"
+    },
+    {
+     "id": "F-0007-Q1",
+     "type": "quote",
+     "text": "Quote total 897 €",
+     "image_ref": null
+    }
+   ]
+  }
+ },
+ {
+  "args": {
+   "claim_id": "F-0008"
+  },
+  "response": {
+   "attachments": [
+    {
+     "id": "F-0008-A1",
+     "type": "photo",
+     "text": "",
+     "image_ref": "img://F-0008"
+    },
+    {
+     "id": "F-0008-Q1",
+     "type": "quote",
+     "text": "Quote total 404 €",
+     "image_ref": null
+    }
+   ]
+  }
+ },
+ {
+  "args": {
+   "claim_id": "F-0009"
+  },
+  "response": {
+   "attachments": [
+    {
+     "id": "F-0009-A1",
+     "type": "photo",
+     "text": "",
+     "image_ref": "img://F-0009"
+    },
+    {
+     "id": "F-0009-Q1",
+     "type": "quote",
+     "text": "Quote total 224 €",
+     "image_ref": null
+    }
+   ]
+  }
+ },
+ {
+  "args": {
+   "claim_id": "F-0010"
+  },
+  "response": {
+   "attachments": [
+    {
+     "id": "F-0010-A1",
+     "type": "photo",
+     "text": "",
+     "image_ref": "img://F-0010"
+    },
+    {
+     "id": "F-0010-Q1",
+     "type": "quote",
+     "text": "Quote total 987 €",
+     "image_ref": null
+    }
+   ]
+  }
+ },
+ {
+  "args": {
+   "claim_id": "F-0011"
+  },
+  "response": {
+   "attachments": [
+    {
+     "id": "F-0011-A1",
+     "type": "photo",
+     "text": "",
+     "image_ref": "img://F-0011"
+    },
+    {
+     "id": "F-0011-Q1",
+     "type": "quote",
+     "text": "Quote total 867 €",
+     "image_ref": null
+    }
+   ]
+  }
+ },
+ {
+  "args": {
+   "claim_id": "F-0012"
+  },
+  "response": {
+   "attachments": [
+    {
+     "id": "F-0012-A1",
+     "type": "photo",
+     "text": "",
+     "image_ref": "img://F-0012"
+    },
+    {
+     "id": "F-0012-Q1",
+     "type": "quote",
+     "text": "Quote total 200 €",
+     "image_ref": null
+    }
+   ]
+  }
+ },
+ {
+  "args": {
+   "claim_id": "F-0013"
+  },
+  "response": {
+   "attachments": [
+    {
+     "id": "F-0013-A1",
+     "type": "photo",
+     "text": "",
+     "image_ref": "img://F-0013"
+    },
+    {
+     "id": "F-0013-Q1",
+     "type": "quote",
+     "text": "Quote total 711 €",
+     "image_ref": null
+    }
+   ]
+  }
+ },
+ {
+  "args": {
+   "claim_id": "F-0014"
+  },
+  "response": {
+   "attachments": [
+    {
+     "id": "F-0014-A1",
+     "type": "photo",
+     "text": "",
+     "image_ref": "img://F-0014"
+    },
+    {
+     "id": "F-0014-Q1",
+     "type": "quote",
+     "text": "Quote total 797 €",
+     "image_ref": null
+    }
+   ]
+  }
+ },
+ {
+  "args": {
+   "claim_id": "F-0015"
+  },
+  "response": {
+   "attachments": [
+    {
+     "id": "F-0015-A1",
+     "type": "photo",
+     "text": "",
+     "image_ref": "img://F-0015"
+    },
+    {
+     "id": "F-0015-Q1",
+     "type": "quote",
+     "text": "Quote total 223 €",
+     "image_ref": null
+    }
+   ]
+  }
+ },
+ {
+  "args": {
+   "claim_id": "F-0016"
+  },
+  "response": {
+   "attachments": [
+    {
+     "id": "F-0016-Q1",
+     "type": "quote",
+     "text": "Quote total 286 €",
+     "image_ref": null
+    }
+   ]
+  }
+ },
+ {
+  "args": {
+   "claim_id": "F-0017"
+  },
+  "response": {
+   "attachments": [
+    {
+     "id": "F-0017-A1",
+     "type": "photo",
+     "text": "",
+     "image_ref": "img://F-0017"
+    },
+    {
+     "id": "F-0017-Q1",
+     "type": "quote",
+     "text": "Quote total 838 €",
+     "image_ref": null
+    }
+   ]
+  }
+ },
+ {
+  "args": {
+   "claim_id": "F-0018"
+  },
+  "response": {
+   "attachments": [
+    {
+     "id": "F-0018-A1",
+     "type": "photo",
+     "text": "",
+     "image_ref": "img://F-0018"
+    },
+    {
+     "id": "F-0018-Q1",
+     "type": "quote",
+     "text": "Quote total 666 €",
+     "image_ref": null
+    }
+   ]
+  }
+ },
+ {
+  "args": {
+   "claim_id": "F-0019"
+  },
+  "response": {
+   "attachments": [
+    {
+     "id": "F-0019-A1",
+     "type": "photo",
+     "text": "",
+     "image_ref": "img://F-0019"
+    },
+    {
+     "id": "F-0019-Q1",
+     "type": "quote",
+     "text": "Quote total 396 €",
+     "image_ref": null
+    }
+   ]
+  }
+ },
+ {
+  "args": {
+   "claim_id": "F-0020"
+  },
+  "response": {
+   "attachments": [
+    {
+     "id": "F-0020-A1",
+     "type": "photo",
+     "text": "",
+     "image_ref": "img://F-0020"
+    },
+    {
+     "id": "F-0020-Q1",
+     "type": "quote",
+     "text": "Quote total 983 €",
+     "image_ref": null
+    }
+   ]
+  }
+ },
+ {
+  "args": {
+   "claim_id": "F-0021"
+  },
+  "response": {
+   "attachments": [
+    {
+     "id": "F-0021-A1",
+     "type": "photo",
+     "text": "",
+     "image_ref": "img://F-0021"
+    },
+    {
+     "id": "F-0021-Q1",
+     "type": "quote",
+     "text": "Quote total 944 €",
+     "image_ref": null
+    }
+   ]
+  }
+ },
+ {
+  "args": {
+   "claim_id": "F-0022"
+  },
+  "response": {
+   "attachments": [
+    {
+     "id": "F-0022-A1",
+     "type": "photo",
+     "text": "",
+     "image_ref": "img://F-0022"
+    },
+    {
+     "id": "F-0022-Q1",
+     "type": "quote",
+     "text": "Quote total 336 €",
+     "image_ref": null
+    }
+   ]
+  }
+ },
+ {
+  "args": {
+   "claim_id": "F-0023"
+  },
+  "response": {
+   "attachments": [
+    {
+     "id": "F-0023-A1",
+     "type": "photo",
+     "text": "",
+     "image_ref": "img://F-0023"
+    },
+    {
+     "id": "F-0023-Q1",
+     "type": "quote",
+     "text": "Quote total 791 €",
+     "image_ref": null
+    }
+   ]
+  }
+ },
+ {
+  "args": {
+   "claim_id": "F-0024"
+  },
+  "response": {
+   "attachments": [
+    {
+     "id": "F-0024-A1",
+     "type": "photo",
+     "text": "",
+     "image_ref": "img://F-0024"
+    },
+    {
+     "id": "F-0024-Q1",
+     "type": "quote",
+     "text": "Quote total 266 €",
+     "image_ref": null
+    }
+   ]
+  }
+ },
+ {
+  "args": {
+   "claim_id": "F-0025"
+  },
+  "response": {
+   "attachments": [
+    {
+     "id": "F-0025-A1",
+     "type": "photo",
+     "text": "",
+     "image_ref": "img://F-0025"
+    },
+    {
+     "id": "F-0025-Q1",
+     "type": "quote",
+     "text": "Quote total 884 €",
+     "image_ref": null
+    }
+   ]
+  }
+ },
+ {
+  "args": {
+   "claim_id": "F-0026"
+  },
+  "response": {
+   "attachments": [
+    {
+     "id": "F-0026-A1",
+     "type": "photo",
+     "text": "",
+     "image_ref": "img://F-0026"
+    },
+    {
+     "id": "F-0026-Q1",
+     "type": "quote",
+     "text": "Quote total 490 €",
+     "image_ref": null
+    }
+   ]
+  }
+ },
+ {
+  "args": {
+   "claim_id": "F-0027"
+  },
+  "response": {
+   "attachments": [
+    {
+     "id": "F-0027-A1",
+     "type": "photo",
+     "text": "",
+     "image_ref": "img://F-0027"
+    },
+    {
+     "id": "F-0027-Q1",
+     "type": "quote",
+     "text": "Quote total 213 €",
+     "image_ref": null
+    }
+   ]
+  }
+ },
+ {
+  "args": {
+   "claim_id": "F-0028"
+  },
+  "response": {
+   "attachments": [
+    {
+     "id": "F-0028-A1",
+     "type": "photo",
+     "text": "",
+     "image_ref": "img://F-0028"
+    },
+    {
+     "id": "F-0028-Q1",
+     "type": "quote",
+     "text": "Quote total 931 €",
+     "image_ref": null
+    }
+   ]
+  }
+ },
+ {
+  "args": {
+   "claim_id": "F-0029"
+  },
+  "response": {
+   "attachments": [
+    {
+     "id": "F-0029-A1",
+     "type": "photo",
+     "text": "",
+     "image_ref": "img://F-0029"
+    },
+    {
+     "id": "F-0029-Q1",
+     "type": "quote",
+     "text": "Quote total 510 €",
+     "image_ref": null
+    }
+   ]
+  }
+ },
+ {
+  "args": {
+   "claim_id": "F-0030"
+  },
+  "response": {
+   "attachments": [
+    {
+     "id": "F-0030-A1",
+     "type": "photo",
+     "text": "",
+     "image_ref": "img://F-0030"
+    },
+    {
+     "id": "F-0030-Q1",
+     "type": "quote",
+     "text": "Quote total 686 €",
+     "image_ref": null
+    }
+   ]
+  }
+ },
+ {
+  "args": {
+   "claim_id": "F-0031"
+  },
+  "response": {
+   "attachments": [
+    {
+     "id": "F-0031-Q1",
+     "type": "quote",
+     "text": "Quote total 818 €",
+     "image_ref": null
+    }
+   ]
+  }
+ },
+ {
+  "args": {
+   "claim_id": "F-0032"
+  },
+  "response": {
+   "attachments": [
+    {
+     "id": "F-0032-A1",
+     "type": "photo",
+     "text": "",
+     "image_ref": "img://F-0032"
+    },
+    {
+     "id": "F-0032-Q1",
+     "type": "quote",
+     "text": "Quote total 234 €",
+     "image_ref": null
+    }
+   ]
+  }
+ },
+ {
+  "args": {
+   "claim_id": "F-0033"
+  },
+  "response": {
+   "attachments": [
+    {
+     "id": "F-0033-A1",
+     "type": "photo",
+     "text": "",
+     "image_ref": "img://F-0033"
+    },
+    {
+     "id": "F-0033-Q1",
+     "type": "quote",
+     "text": "Quote total 123 €",
+     "image_ref": null
+    }
+   ]
+  }
+ },
+ {
+  "args": {
+   "claim_id": "F-0034"
+  },
+  "response": {
+   "attachments": [
+    {
+     "id": "F-0034-A1",
+     "type": "photo",
+     "text": "",
+     "image_ref": "img://F-0034"
+    },
+    {
+     "id": "F-0034-Q1",
+     "type": "quote",
+     "text": "Quote total 639 €",
+     "image_ref": null
+    }
+   ]
+  }
+ },
+ {
+  "args": {
+   "claim_id": "F-0035"
+  },
+  "response": {
+   "attachments": [
+    {
+     "id": "F-0035-A1",
+     "type": "photo",
+     "text": "",
+     "image_ref": "img://F-0035"
+    },
+    {
+     "id": "F-0035-Q1",
+     "type": "quote",
+     "text": "Quote total 276 €",
+     "image_ref": null
+    }
+   ]
+  }
+ },
+ {
+  "args": {
+   "claim_id": "F-0036"
+  },
+  "response": {
+   "attachments": [
+    {
+     "id": "F-0036-A1",
+     "type": "photo",
+     "text": "",
+     "image_ref": "img://F-0036"
+    },
+    {
+     "id": "F-0036-Q1",
+     "type": "quote",
+     "text": "Quote total 733 €",
+     "image_ref": null
+    }
+   ]
+  }
+ },
+ {
+  "args": {
+   "claim_id": "F-0037"
+  },
+  "response": {
+   "attachments": [
+    {
+     "id": "F-0037-A1",
+     "type": "photo",
+     "text": "",
+     "image_ref": "img://F-0037"
+    },
+    {
+     "id": "F-0037-Q1",
+     "type": "quote",
+     "text": "Quote total 491 €",
+     "image_ref": null
+    }
+   ]
+  }
+ },
+ {
+  "args": {
+   "claim_id": "F-0038"
+  },
+  "response": {
+   "attachments": [
+    {
+     "id": "F-0038-A1",
+     "type": "photo",
+     "text": "",
+     "image_ref": "img://F-0038"
+    },
+    {
+     "id": "F-0038-Q1",
+     "type": "quote",
+     "text": "Quote total 700 €",
+     "image_ref": null
+    }
+   ]
+  }
+ },
+ {
+  "args": {
+   "claim_id": "F-0039"
+  },
+  "response": {
+   "attachments": [
+    {
+     "id": "F-0039-A1",
+     "type": "photo",
+     "text": "",
+     "image_ref": "img://F-0039"
+    },
+    {
+     "id": "F-0039-Q1",
+     "type": "quote",
+     "text": "Quote total 955 €",
+     "image_ref": null
+    }
+   ]
+  }
+ },
+ {
+  "args": {
+   "claim_id": "F-0040"
+  },
+  "response": {
+   "attachments": [
+    {
+     "id": "F-0040-A1",
+     "type": "photo",
+     "text": "",
+     "image_ref": "img://F-0040"
+    },
+    {
+     "id": "F-0040-Q1",
+     "type": "quote",
+     "text": "Quote total 251 €",
+     "image_ref": null
+    }
+   ]
+  }
+ },
+ {
+  "args": {
+   "claim_id": "F-0041"
+  },
+  "response": {
+   "attachments": [
+    {
+     "id": "F-0041-A1",
+     "type": "photo",
+     "text": "",
+     "image_ref": "img://F-0041"
+    },
+    {
+     "id": "F-0041-Q1",
+     "type": "quote",
+     "text": "Quote total 660 €",
+     "image_ref": null
+    }
+   ]
+  }
+ },
+ {
+  "args": {
+   "claim_id": "F-0042"
+  },
+  "response": {
+   "attachments": [
+    {
+     "id": "F-0042-A1",
+     "type": "photo",
+     "text": "",
+     "image_ref": "img://F-0042"
+    },
+    {
+     "id": "F-0042-Q1",
+     "type": "quote",
+     "text": "Quote total 850 €",
+     "image_ref": null
+    }
+   ]
+  }
+ },
+ {
+  "args": {
+   "claim_id": "F-0043"
+  },
+  "response": {
+   "attachments": [
+    {
+     "id": "F-0043-A1",
+     "type": "photo",
+     "text": "",
+     "image_ref": "img://F-0043"
+    },
+    {
+     "id": "F-0043-Q1",
+     "type": "quote",
+     "text": "Quote total 568 €",
+     "image_ref": null
+    }
+   ]
+  }
+ },
+ {
+  "args": {
+   "claim_id": "F-0044"
+  },
+  "response": {
+   "attachments": [
+    {
+     "id": "F-0044-A1",
+     "type": "photo",
+     "text": "",
+     "image_ref": "img://F-0044"
+    },
+    {
+     "id": "F-0044-Q1",
+     "type": "quote",
+     "text": "Quote total 350 €",
+     "image_ref": null
+    }
+   ]
+  }
+ },
+ {
+  "args": {
+   "claim_id": "F-0045"
+  },
+  "response": {
+   "attachments": [
+    {
+     "id": "F-0045-A1",
+     "type": "photo",
+     "text": "",
+     "image_ref": "img://F-0045"
+    },
+    {
+     "id": "F-0045-Q1",
+     "type": "quote",
+     "text": "Quote total 722 €",
+     "image_ref": null
+    }
+   ]
+  }
+ },
+ {
+  "args": {
+   "claim_id": "F-0046"
+  },
+  "response": {
+   "attachments": [
+    {
+     "id": "F-0046-Q1",
+     "type": "quote",
+     "text": "Quote total 354 €",
+     "image_ref": null
+    }
+   ]
+  }
+ },
+ {
+  "args": {
+   "claim_id": "F-0047"
+  },
+  "response": {
+   "attachments": [
+    {
+     "id": "F-0047-A1",
+     "type": "photo",
+     "text": "",
+     "image_ref": "img://F-0047"
+    },
+    {
+     "id": "F-0047-Q1",
+     "type": "quote",
+     "text": "Quote total 192 €",
+     "image_ref": null
+    }
+   ]
+  }
+ },
+ {
+  "args": {
+   "claim_id": "F-0048"
+  },
+  "response": {
+   "attachments": [
+    {
+     "id": "F-0048-A1",
+     "type": "photo",
+     "text": "",
+     "image_ref": "img://F-0048"
+    },
+    {
+     "id": "F-0048-Q1",
+     "type": "quote",
+     "text": "Quote total 339 €",
+     "image_ref": null
+    }
+   ]
+  }
+ },
+ {
+  "args": {
+   "claim_id": "F-0049"
+  },
+  "response": {
+   "attachments": [
+    {
+     "id": "F-0049-A1",
+     "type": "photo",
+     "text": "",
+     "image_ref": "img://F-0049"
+    },
+    {
+     "id": "F-0049-Q1",
+     "type": "quote",
+     "text": "Quote total 368 €",
+     "image_ref": null
+    }
+   ]
+  }
+ },
+ {
+  "args": {
+   "claim_id": "F-0050"
+  },
+  "response": {
+   "attachments": [
+    {
+     "id": "F-0050-A1",
+     "type": "photo",
+     "text": "",
+     "image_ref": "img://F-0050"
+    },
+    {
+     "id": "F-0050-Q1",
+     "type": "quote",
+     "text": "Quote total 219 €",
+     "image_ref": null
+    }
+   ]
+  }
+ },
+ {
+  "args": {
+   "claim_id": "F-0051"
+  },
+  "response": {
+   "attachments": [
+    {
+     "id": "F-0051-A1",
+     "type": "photo",
+     "text": "",
+     "image_ref": "img://F-0051"
+    },
+    {
+     "id": "F-0051-Q1",
+     "type": "quote",
+     "text": "Quote total 598 €",
+     "image_ref": null
+    }
+   ]
+  }
+ },
+ {
+  "args": {
+   "claim_id": "F-0052"
+  },
+  "response": {
+   "attachments": [
+    {
+     "id": "F-0052-A1",
+     "type": "photo",
+     "text": "",
+     "image_ref": "img://F-0052"
+    },
+    {
+     "id": "F-0052-Q1",
+     "type": "quote",
+     "text": "Quote total 182 €",
+     "image_ref": null
+    }
+   ]
+  }
+ },
+ {
+  "args": {
+   "claim_id": "F-0053"
+  },
+  "response": {
+   "attachments": [
+    {
+     "id": "F-0053-A1",
+     "type": "photo",
+     "text": "",
+     "image_ref": "img://F-0053"
+    },
+    {
+     "id": "F-0053-Q1",
+     "type": "quote",
+     "text": "Quote total 374 €",
+     "image_ref": null
+    }
+   ]
+  }
+ },
+ {
+  "args": {
+   "claim_id": "F-0054"
+  },
+  "response": {
+   "attachments": [
+    {
+     "id": "F-0054-A1",
+     "type": "photo",
+     "text": "",
+     "image_ref": "img://F-0054"
+    },
+    {
+     "id": "F-0054-Q1",
+     "type": "quote",
+     "text": "Quote total 263 €",
+     "image_ref": null
+    }
+   ]
+  }
+ },
+ {
+  "args": {
+   "claim_id": "F-0055"
+  },
+  "response": {
+   "attachments": [
+    {
+     "id": "F-0055-A1",
+     "type": "photo",
+     "text": "",
+     "image_ref": "img://F-0055"
+    },
+    {
+     "id": "F-0055-Q1",
+     "type": "quote",
+     "text": "Quote total 375 €",
+     "image_ref": null
+    }
+   ]
+  }
+ },
+ {
+  "args": {
+   "claim_id": "F-0056"
+  },
+  "response": {
+   "attachments": [
+    {
+     "id": "F-0056-A1",
+     "type": "photo",
+     "text": "",
+     "image_ref": "img://F-0056"
+    },
+    {
+     "id": "F-0056-Q1",
+     "type": "quote",
+     "text": "Quote total 171 €",
+     "image_ref": null
+    }
+   ]
+  }
+ },
+ {
+  "args": {
+   "claim_id": "F-0057"
+  },
+  "response": {
+   "attachments": [
+    {
+     "id": "F-0057-A1",
+     "type": "photo",
+     "text": "",
+     "image_ref": "img://F-0057"
+    },
+    {
+     "id": "F-0057-Q1",
+     "type": "quote",
+     "text": "Quote total 290 €",
+     "image_ref": null
+    }
+   ]
+  }
+ },
+ {
+  "args": {
+   "claim_id": "F-0058"
+  },
+  "response": {
+   "attachments": [
+    {
+     "id": "F-0058-A1",
+     "type": "photo",
+     "text": "",
+     "image_ref": "img://F-0058"
+    },
+    {
+     "id": "F-0058-Q1",
+     "type": "quote",
+     "text": "Quote total 530 €",
+     "image_ref": null
+    }
+   ]
+  }
+ },
+ {
+  "args": {
+   "claim_id": "F-0059"
+  },
+  "response": {
+   "attachments": [
+    {
+     "id": "F-0059-A1",
+     "type": "photo",
+     "text": "",
+     "image_ref": "img://F-0059"
+    },
+    {
+     "id": "F-0059-Q1",
+     "type": "quote",
+     "text": "Quote total 519 €",
+     "image_ref": null
+    }
+   ]
+  }
+ },
+ {
+  "args": {
+   "claim_id": "F-0060"
+  },
+  "response": {
+   "attachments": [
+    {
+     "id": "F-0060-A1",
+     "type": "photo",
+     "text": "",
+     "image_ref": "img://F-0060"
+    },
+    {
+     "id": "F-0060-Q1",
+     "type": "quote",
+     "text": "Quote total 833 €",
+     "image_ref": null
+    }
+   ]
+  }
+ },
+ {
+  "args": {
+   "claim_id": "F-0061"
+  },
+  "response": {
+   "attachments": [
+    {
+     "id": "F-0061-Q1",
+     "type": "quote",
+     "text": "Quote total 278 €",
+     "image_ref": null
+    }
+   ]
+  }
+ },
+ {
+  "args": {
+   "claim_id": "F-0062"
+  },
+  "response": {
+   "attachments": [
+    {
+     "id": "F-0062-A1",
+     "type": "photo",
+     "text": "",
+     "image_ref": "img://F-0062"
+    },
+    {
+     "id": "F-0062-Q1",
+     "type": "quote",
+     "text": "Quote total 713 €",
+     "image_ref": null
+    }
+   ]
+  }
+ },
+ {
+  "args": {
+   "claim_id": "F-0063"
+  },
+  "response": {
+   "attachments": [
+    {
+     "id": "F-0063-A1",
+     "type": "photo",
+     "text": "",
+     "image_ref": "img://F-0063"
+    },
+    {
+     "id": "F-0063-Q1",
+     "type": "quote",
+     "text": "Quote total 178 €",
+     "image_ref": null
+    }
+   ]
+  }
+ },
+ {
+  "args": {
+   "claim_id": "F-0064"
+  },
+  "response": {
+   "attachments": [
+    {
+     "id": "F-0064-A1",
+     "type": "photo",
+     "text": "",
+     "image_ref": "img://F-0064"
+    },
+    {
+     "id": "F-0064-Q1",
+     "type": "quote",
+     "text": "Quote total 178 €",
+     "image_ref": null
+    }
+   ]
+  }
+ },
+ {
+  "args": {
+   "claim_id": "F-0065"
+  },
+  "response": {
+   "attachments": [
+    {
+     "id": "F-0065-A1",
+     "type": "photo",
+     "text": "",
+     "image_ref": "img://F-0065"
+    },
+    {
+     "id": "F-0065-Q1",
+     "type": "quote",
+     "text": "Quote total 190 €",
+     "image_ref": null
+    }
+   ]
+  }
+ },
+ {
+  "args": {
+   "claim_id": "F-0066"
+  },
+  "response": {
+   "attachments": [
+    {
+     "id": "F-0066-A1",
+     "type": "photo",
+     "text": "",
+     "image_ref": "img://F-0066"
+    },
+    {
+     "id": "F-0066-Q1",
+     "type": "quote",
+     "text": "Quote total 533 €",
+     "image_ref": null
+    }
+   ]
+  }
+ },
+ {
+  "args": {
+   "claim_id": "F-0067"
+  },
+  "response": {
+   "attachments": [
+    {
+     "id": "F-0067-A1",
+     "type": "photo",
+     "text": "",
+     "image_ref": "img://F-0067"
+    },
+    {
+     "id": "F-0067-Q1",
+     "type": "quote",
+     "text": "Quote total 754 €",
+     "image_ref": null
+    }
+   ]
+  }
+ },
+ {
+  "args": {
+   "claim_id": "F-0068"
+  },
+  "response": {
+   "attachments": [
+    {
+     "id": "F-0068-A1",
+     "type": "photo",
+     "text": "",
+     "image_ref": "img://F-0068"
+    },
+    {
+     "id": "F-0068-Q1",
+     "type": "quote",
+     "text": "Quote total 387 €",
+     "image_ref": null
+    }
+   ]
+  }
+ },
+ {
+  "args": {
+   "claim_id": "F-0069"
+  },
+  "response": {
+   "attachments": [
+    {
+     "id": "F-0069-A1",
+     "type": "photo",
+     "text": "",
+     "image_ref": "img://F-0069"
+    },
+    {
+     "id": "F-0069-Q1",
+     "type": "quote",
+     "text": "Quote total 364 €",
+     "image_ref": null
+    }
+   ]
+  }
+ },
+ {
+  "args": {
+   "claim_id": "F-0070"
+  },
+  "response": {
+   "attachments": [
+    {
+     "id": "F-0070-A1",
+     "type": "photo",
+     "text": "",
+     "image_ref": "img://F-0070"
+    },
+    {
+     "id": "F-0070-Q1",
+     "type": "quote",
+     "text": "Quote total 588 €",
+     "image_ref": null
+    }
+   ]
+  }
+ },
+ {
+  "args": {
+   "claim_id": "F-0071"
+  },
+  "response": {
+   "attachments": [
+    {
+     "id": "F-0071-A1",
+     "type": "photo",
+     "text": "",
+     "image_ref": "img://F-0071"
+    },
+    {
+     "id": "F-0071-Q1",
+     "type": "quote",
+     "text": "Quote total 756 €",
+     "image_ref": null
+    }
+   ]
+  }
+ },
+ {
+  "args": {
+   "claim_id": "F-0072"
+  },
+  "response": {
+   "attachments": [
+    {
+     "id": "F-0072-A1",
+     "type": "photo",
+     "text": "",
+     "image_ref": "img://F-0072"
+    },
+    {
+     "id": "F-0072-Q1",
+     "type": "quote",
+     "text": "Quote total 638 €",
+     "image_ref": null
+    }
+   ]
+  }
+ },
+ {
+  "args": {
+   "claim_id": "F-0073"
+  },
+  "response": {
+   "attachments": [
+    {
+     "id": "F-0073-A1",
+     "type": "photo",
+     "text": "",
+     "image_ref": "img://F-0073"
+    },
+    {
+     "id": "F-0073-Q1",
+     "type": "quote",
+     "text": "Quote total 370 €",
+     "image_ref": null
+    }
+   ]
+  }
+ },
+ {
+  "args": {
+   "claim_id": "F-0074"
+  },
+  "response": {
+   "attachments": [
+    {
+     "id": "F-0074-A1",
+     "type": "photo",
+     "text": "",
+     "image_ref": "img://F-0074"
+    },
+    {
+     "id": "F-0074-Q1",
+     "type": "quote",
+     "text": "Quote total 973 €",
+     "image_ref": null
+    }
+   ]
+  }
+ },
+ {
+  "args": {
+   "claim_id": "F-0075"
+  },
+  "response": {
+   "attachments": [
+    {
+     "id": "F-0075-A1",
+     "type": "photo",
+     "text": "",
+     "image_ref": "img://F-0075"
+    },
+    {
+     "id": "F-0075-Q1",
+     "type": "quote",
+     "text": "Quote total 803 €",
+     "image_ref": null
+    }
+   ]
+  }
+ },
+ {
+  "args": {
+   "claim_id": "F-0076"
+  },
+  "response": {
+   "attachments": [
+    {
+     "id": "F-0076-Q1",
+     "type": "quote",
+     "text": "Quote total 257 €",
+     "image_ref": null
+    }
+   ]
+  }
+ },
+ {
+  "args": {
+   "claim_id": "F-0077"
+  },
+  "response": {
+   "attachments": [
+    {
+     "id": "F-0077-A1",
+     "type": "photo",
+     "text": "",
+     "image_ref": "img://F-0077"
+    },
+    {
+     "id": "F-0077-Q1",
+     "type": "quote",
+     "text": "Quote total 398 €",
+     "image_ref": null
+    }
+   ]
+  }
+ },
+ {
+  "args": {
+   "claim_id": "F-0078"
+  },
+  "response": {
+   "attachments": [
+    {
+     "id": "F-0078-A1",
+     "type": "photo",
+     "text": "",
+     "image_ref": "img://F-0078"
+    },
+    {
+     "id": "F-0078-Q1",
+     "type": "quote",
+     "text": "Quote total 328 €",
+     "image_ref": null
+    }
+   ]
+  }
+ },
+ {
+  "args": {
+   "claim_id": "F-0079"
+  },
+  "response": {
+   "attachments": [
+    {
+     "id": "F-0079-A1",
+     "type": "photo",
+     "text": "",
+     "image_ref": "img://F-0079"
+    },
+    {
+     "id": "F-0079-Q1",
+     "type": "quote",
+     "text": "Quote total 986 €",
+     "image_ref": null
+    }
+   ]
+  }
+ },
+ {
+  "args": {
+   "claim_id": "F-0080"
+  },
+  "response": {
+   "attachments": [
+    {
+     "id": "F-0080-A1",
+     "type": "photo",
+     "text": "",
+     "image_ref": "img://F-0080"
+    },
+    {
+     "id": "F-0080-Q1",
+     "type": "quote",
+     "text": "Quote total 969 €",
+     "image_ref": null
+    }
+   ]
+  }
+ },
+ {
+  "args": {
+   "claim_id": "F-0081"
+  },
+  "response": {
+   "attachments": [
+    {
+     "id": "F-0081-A1",
+     "type": "photo",
+     "text": "",
+     "image_ref": "img://F-0081"
+    },
+    {
+     "id": "F-0081-Q1",
+     "type": "quote",
+     "text": "Quote total 909 €",
+     "image_ref": null
+    }
+   ]
+  }
+ },
+ {
+  "args": {
+   "claim_id": "F-0082"
+  },
+  "response": {
+   "attachments": [
+    {
+     "id": "F-0082-A1",
+     "type": "photo",
+     "text": "",
+     "image_ref": "img://F-0082"
+    },
+    {
+     "id": "F-0082-Q1",
+     "type": "quote",
+     "text": "Quote total 879 €",
+     "image_ref": null
+    }
+   ]
+  }
+ },
+ {
+  "args": {
+   "claim_id": "F-0083"
+  },
+  "response": {
+   "attachments": [
+    {
+     "id": "F-0083-A1",
+     "type": "photo",
+     "text": "",
+     "image_ref": "img://F-0083"
+    },
+    {
+     "id": "F-0083-Q1",
+     "type": "quote",
+     "text": "Quote total 694 €",
+     "image_ref": null
+    }
+   ]
+  }
+ },
+ {
+  "args": {
+   "claim_id": "F-0084"
+  },
+  "response": {
+   "attachments": [
+    {
+     "id": "F-0084-A1",
+     "type": "photo",
+     "text": "",
+     "image_ref": "img://F-0084"
+    },
+    {
+     "id": "F-0084-Q1",
+     "type": "quote",
+     "text": "Quote total 678 €",
+     "image_ref": null
+    }
+   ]
+  }
+ },
+ {
+  "args": {
+   "claim_id": "F-0085"
+  },
+  "response": {
+   "attachments": [
+    {
+     "id": "F-0085-A1",
+     "type": "photo",
+     "text": "",
+     "image_ref": "img://F-0085"
+    },
+    {
+     "id": "F-0085-Q1",
+     "type": "quote",
+     "text": "Quote total 560 €",
+     "image_ref": null
+    }
+   ]
+  }
+ },
+ {
+  "args": {
+   "claim_id": "F-0086"
+  },
+  "response": {
+   "attachments": [
+    {
+     "id": "F-0086-A1",
+     "type": "photo",
+     "text": "",
+     "image_ref": "img://F-0086"
+    },
+    {
+     "id": "F-0086-Q1",
+     "type": "quote",
+     "text": "Quote total 935 €",
+     "image_ref": null
+    }
+   ]
+  }
+ },
+ {
+  "args": {
+   "claim_id": "F-0087"
+  },
+  "response": {
+   "attachments": [
+    {
+     "id": "F-0087-A1",
+     "type": "photo",
+     "text": "",
+     "image_ref": "img://F-0087"
+    },
+    {
+     "id": "F-0087-Q1",
+     "type": "quote",
+     "text": "Quote total 802 €",
+     "image_ref": null
+    }
+   ]
+  }
+ },
+ {
+  "args": {
+   "claim_id": "F-0088"
+  },
+  "response": {
+   "attachments": [
+    {
+     "id": "F-0088-A1",
+     "type": "photo",
+     "text": "",
+     "image_ref": "img://F-0088"
+    },
+    {
+     "id": "F-0088-Q1",
+     "type": "quote",
+     "text": "Quote total 755 €",
+     "image_ref": null
+    }
+   ]
+  }
+ },
+ {
+  "args": {
+   "claim_id": "F-0089"
+  },
+  "response": {
+   "attachments": [
+    {
+     "id": "F-0089-A1",
+     "type": "photo",
+     "text": "",
+     "image_ref": "img://F-0089"
+    },
+    {
+     "id": "F-0089-Q1",
+     "type": "quote",
+     "text": "Quote total 939 €",
+     "image_ref": null
+    }
+   ]
+  }
+ },
+ {
+  "args": {
+   "claim_id": "F-0090"
+  },
+  "response": {
+   "attachments": [
+    {
+     "id": "F-0090-A1",
+     "type": "photo",
+     "text": "",
+     "image_ref": "img://F-0090"
+    },
+    {
+     "id": "F-0090-Q1",
+     "type": "quote",
+     "text": "Quote total 874 €",
+     "image_ref": null
+    }
+   ]
+  }
+ },
+ {
+  "args": {
+   "claim_id": "F-0091"
+  },
+  "response": {
+   "attachments": [
+    {
+     "id": "F-0091-Q1",
+     "type": "quote",
+     "text": "Quote total 393 €",
+     "image_ref": null
+    }
+   ]
+  }
+ },
+ {
+  "args": {
+   "claim_id": "F-0092"
+  },
+  "response": {
+   "attachments": [
+    {
+     "id": "F-0092-A1",
+     "type": "photo",
+     "text": "",
+     "image_ref": "img://F-0092"
+    },
+    {
+     "id": "F-0092-Q1",
+     "type": "quote",
+     "text": "Quote total 159 €",
+     "image_ref": null
+    }
+   ]
+  }
+ },
+ {
+  "args": {
+   "claim_id": "F-0093"
+  },
+  "response": {
+   "attachments": [
+    {
+     "id": "F-0093-A1",
+     "type": "photo",
+     "text": "",
+     "image_ref": "img://F-0093"
+    },
+    {
+     "id": "F-0093-Q1",
+     "type": "quote",
+     "text": "Quote total 478 €",
+     "image_ref": null
+    }
+   ]
+  }
+ },
+ {
+  "args": {
+   "claim_id": "F-0094"
+  },
+  "response": {
+   "attachments": [
+    {
+     "id": "F-0094-A1",
+     "type": "photo",
+     "text": "",
+     "image_ref": "img://F-0094"
+    },
+    {
+     "id": "F-0094-Q1",
+     "type": "quote",
+     "text": "Quote total 795 €",
+     "image_ref": null
+    }
+   ]
+  }
+ },
+ {
+  "args": {
+   "claim_id": "F-0095"
+  },
+  "response": {
+   "attachments": [
+    {
+     "id": "F-0095-A1",
+     "type": "photo",
+     "text": "",
+     "image_ref": "img://F-0095"
+    },
+    {
+     "id": "F-0095-Q1",
+     "type": "quote",
+     "text": "Quote total 191 €",
+     "image_ref": null
+    }
+   ]
+  }
+ },
+ {
+  "args": {
+   "claim_id": "F-0096"
+  },
+  "response": {
+   "attachments": [
+    {
+     "id": "F-0096-A1",
+     "type": "photo",
+     "text": "",
+     "image_ref": "img://F-0096"
+    },
+    {
+     "id": "F-0096-Q1",
+     "type": "quote",
+     "text": "Quote total 815 €",
+     "image_ref": null
+    }
+   ]
+  }
+ },
+ {
+  "args": {
+   "claim_id": "F-0097"
+  },
+  "response": {
+   "attachments": [
+    {
+     "id": "F-0097-A1",
+     "type": "photo",
+     "text": "",
+     "image_ref": "img://F-0097"
+    },
+    {
+     "id": "F-0097-Q1",
+     "type": "quote",
+     "text": "Quote total 387 €",
+     "image_ref": null
+    }
+   ]
+  }
+ },
+ {
+  "args": {
+   "claim_id": "F-0098"
+  },
+  "response": {
+   "attachments": [
+    {
+     "id": "F-0098-A1",
+     "type": "photo",
+     "text": "",
+     "image_ref": "img://F-0098"
+    },
+    {
+     "id": "F-0098-Q1",
+     "type": "quote",
+     "text": "Quote total 231 €",
+     "image_ref": null
+    }
+   ]
+  }
+ },
+ {
+  "args": {
+   "claim_id": "F-0099"
+  },
+  "response": {
+   "attachments": [
+    {
+     "id": "F-0099-A1",
+     "type": "photo",
+     "text": "",
+     "image_ref": "img://F-0099"
+    },
+    {
+     "id": "F-0099-Q1",
+     "type": "quote",
+     "text": "Quote total 566 €",
+     "image_ref": null
+    }
+   ]
+  }
+ },
+ {
+  "args": {
+   "claim_id": "F-0100"
+  },
+  "response": {
+   "attachments": [
+    {
+     "id": "F-0100-A1",
+     "type": "photo",
+     "text": "",
+     "image_ref": "img://F-0100"
+    },
+    {
+     "id": "F-0100-Q1",
+     "type": "quote",
+     "text": "Quote total 710 €",
+     "image_ref": null
+    }
+   ]
+  }
+ },
+ {
+  "args": {
+   "claim_id": "F-0101"
+  },
+  "response": {
+   "attachments": [
+    {
+     "id": "F-0101-A1",
+     "type": "photo",
+     "text": "",
+     "image_ref": "img://F-0101"
+    },
+    {
+     "id": "F-0101-Q1",
+     "type": "quote",
+     "text": "Quote total 121 €",
+     "image_ref": null
+    }
+   ]
+  }
+ },
+ {
+  "args": {
+   "claim_id": "F-0102"
+  },
+  "response": {
+   "attachments": [
+    {
+     "id": "F-0102-A1",
+     "type": "photo",
+     "text": "",
+     "image_ref": "img://F-0102"
+    },
+    {
+     "id": "F-0102-Q1",
+     "type": "quote",
+     "text": "Quote total 492 €",
+     "image_ref": null
+    }
+   ]
+  }
+ },
+ {
+  "args": {
+   "claim_id": "F-0103"
+  },
+  "response": {
+   "attachments": [
+    {
+     "id": "F-0103-A1",
+     "type": "photo",
+     "text": "",
+     "image_ref": "img://F-0103"
+    },
+    {
+     "id": "F-0103-Q1",
+     "type": "quote",
+     "text": "Quote total 758 €",
+     "image_ref": null
+    }
+   ]
+  }
+ },
+ {
+  "args": {
+   "claim_id": "F-0104"
+  },
+  "response": {
+   "attachments": [
+    {
+     "id": "F-0104-A1",
+     "type": "photo",
+     "text": "",
+     "image_ref": "img://F-0104"
+    },
+    {
+     "id": "F-0104-Q1",
+     "type": "quote",
+     "text": "Quote total 857 €",
+     "image_ref": null
+    }
+   ]
+  }
+ },
+ {
+  "args": {
+   "claim_id": "F-0105"
+  },
+  "response": {
+   "attachments": [
+    {
+     "id": "F-0105-A1",
+     "type": "photo",
+     "text": "",
+     "image_ref": "img://F-0105"
+    },
+    {
+     "id": "F-0105-Q1",
+     "type": "quote",
+     "text": "Quote total 454 €",
+     "image_ref": null
+    }
+   ]
+  }
+ },
+ {
+  "args": {
+   "claim_id": "F-0106"
+  },
+  "response": {
+   "attachments": [
+    {
+     "id": "F-0106-Q1",
+     "type": "quote",
+     "text": "Quote total 316 €",
+     "image_ref": null
+    }
+   ]
+  }
+ },
+ {
+  "args": {
+   "claim_id": "F-0107"
+  },
+  "response": {
+   "attachments": [
+    {
+     "id": "F-0107-A1",
+     "type": "photo",
+     "text": "",
+     "image_ref": "img://F-0107"
+    },
+    {
+     "id": "F-0107-Q1",
+     "type": "quote",
+     "text": "Quote total 750 €",
+     "image_ref": null
+    }
+   ]
+  }
+ },
+ {
+  "args": {
+   "claim_id": "F-0108"
+  },
+  "response": {
+   "attachments": [
+    {
+     "id": "F-0108-A1",
+     "type": "photo",
+     "text": "",
+     "image_ref": "img://F-0108"
+    },
+    {
+     "id": "F-0108-Q1",
+     "type": "quote",
+     "text": "Quote total 431 €",
+     "image_ref": null
+    }
+   ]
+  }
+ },
+ {
+  "args": {
+   "claim_id": "F-0109"
+  },
+  "response": {
+   "attachments": [
+    {
+     "id": "F-0109-A1",
+     "type": "photo",
+     "text": "",
+     "image_ref": "img://F-0109"
+    },
+    {
+     "id": "F-0109-Q1",
+     "type": "quote",
+     "text": "Quote total 596 €",
+     "image_ref": null
+    }
+   ]
+  }
+ },
+ {
+  "args": {
+   "claim_id": "F-0110"
+  },
+  "response": {
+   "attachments": [
+    {
+     "id": "F-0110-A1",
+     "type": "photo",
+     "text": "",
+     "image_ref": "img://F-0110"
+    },
+    {
+     "id": "F-0110-Q1",
+     "type": "quote",
+     "text": "Quote total 643 €",
+     "image_ref": null
+    }
+   ]
+  }
+ },
+ {
+  "args": {
+   "claim_id": "F-0111"
+  },
+  "response": {
+   "attachments": [
+    {
+     "id": "F-0111-A1",
+     "type": "photo",
+     "text": "",
+     "image_ref": "img://F-0111"
+    },
+    {
+     "id": "F-0111-Q1",
+     "type": "quote",
+     "text": "Quote total 410 €",
+     "image_ref": null
+    }
+   ]
+  }
+ },
+ {
+  "args": {
+   "claim_id": "F-0112"
+  },
+  "response": {
+   "attachments": [
+    {
+     "id": "F-0112-A1",
+     "type": "photo",
+     "text": "",
+     "image_ref": "img://F-0112"
+    },
+    {
+     "id": "F-0112-Q1",
+     "type": "quote",
+     "text": "Quote total 215 €",
+     "image_ref": null
+    }
+   ]
+  }
+ },
+ {
+  "args": {
+   "claim_id": "F-0113"
+  },
+  "response": {
+   "attachments": [
+    {
+     "id": "F-0113-A1",
+     "type": "photo",
+     "text": "",
+     "image_ref": "img://F-0113"
+    },
+    {
+     "id": "F-0113-Q1",
+     "type": "quote",
+     "text": "Quote total 945 €",
+     "image_ref": null
+    }
+   ]
+  }
+ },
+ {
+  "args": {
+   "claim_id": "F-0114"
+  },
+  "response": {
+   "attachments": [
+    {
+     "id": "F-0114-A1",
+     "type": "photo",
+     "text": "",
+     "image_ref": "img://F-0114"
+    },
+    {
+     "id": "F-0114-Q1",
+     "type": "quote",
+     "text": "Quote total 370 €",
+     "image_ref": null
+    }
+   ]
+  }
+ },
+ {
+  "args": {
+   "claim_id": "F-0115"
+  },
+  "response": {
+   "attachments": [
+    {
+     "id": "F-0115-A1",
+     "type": "photo",
+     "text": "",
+     "image_ref": "img://F-0115"
+    },
+    {
+     "id": "F-0115-Q1",
+     "type": "quote",
+     "text": "Quote total 586 €",
+     "image_ref": null
+    }
+   ]
+  }
+ },
+ {
+  "args": {
+   "claim_id": "F-0116"
+  },
+  "response": {
+   "attachments": [
+    {
+     "id": "F-0116-A1",
+     "type": "photo",
+     "text": "",
+     "image_ref": "img://F-0116"
+    },
+    {
+     "id": "F-0116-Q1",
+     "type": "quote",
+     "text": "Quote total 855 €",
+     "image_ref": null
+    }
+   ]
+  }
+ },
+ {
+  "args": {
+   "claim_id": "F-0117"
+  },
+  "response": {
+   "attachments": [
+    {
+     "id": "F-0117-A1",
+     "type": "photo",
+     "text": "",
+     "image_ref": "img://F-0117"
+    },
+    {
+     "id": "F-0117-Q1",
+     "type": "quote",
+     "text": "Quote total 271 €",
+     "image_ref": null
+    }
+   ]
+  }
+ },
+ {
+  "args": {
+   "claim_id": "F-0118"
+  },
+  "response": {
+   "attachments": [
+    {
+     "id": "F-0118-A1",
+     "type": "photo",
+     "text": "",
+     "image_ref": "img://F-0118"
+    },
+    {
+     "id": "F-0118-Q1",
+     "type": "quote",
+     "text": "Quote total 344 €",
+     "image_ref": null
+    }
+   ]
+  }
+ },
+ {
+  "args": {
+   "claim_id": "F-0119"
+  },
+  "response": {
+   "attachments": [
+    {
+     "id": "F-0119-A1",
+     "type": "photo",
+     "text": "",
+     "image_ref": "img://F-0119"
+    },
+    {
+     "id": "F-0119-Q1",
+     "type": "quote",
+     "text": "Quote total 171 €",
+     "image_ref": null
+    }
+   ]
+  }
+ },
+ {
+  "args": {
+   "claim_id": "F-0120"
+  },
+  "response": {
+   "attachments": [
+    {
+     "id": "F-0120-A1",
+     "type": "photo",
+     "text": "",
+     "image_ref": "img://F-0120"
+    },
+    {
+     "id": "F-0120-Q1",
+     "type": "quote",
+     "text": "Quote total 587 €",
+     "image_ref": null
+    }
+   ]
+  }
+ },
+ {
+  "args": {
+   "claim_id": "F-0121"
+  },
+  "response": {
+   "attachments": [
+    {
+     "id": "F-0121-Q1",
+     "type": "quote",
+     "text": "Quote total 893 €",
+     "image_ref": null
+    }
+   ]
+  }
+ },
+ {
+  "args": {
+   "claim_id": "F-0122"
+  },
+  "response": {
+   "attachments": [
+    {
+     "id": "F-0122-A1",
+     "type": "photo",
+     "text": "",
+     "image_ref": "img://F-0122"
+    },
+    {
+     "id": "F-0122-Q1",
+     "type": "quote",
+     "text": "Quote total 970 €",
+     "image_ref": null
+    }
+   ]
+  }
+ },
+ {
+  "args": {
+   "claim_id": "F-0123"
+  },
+  "response": {
+   "attachments": [
+    {
+     "id": "F-0123-A1",
+     "type": "photo",
+     "text": "",
+     "image_ref": "img://F-0123"
+    },
+    {
+     "id": "F-0123-Q1",
+     "type": "quote",
+     "text": "Quote total 580 €",
+     "image_ref": null
+    }
+   ]
+  }
+ },
+ {
+  "args": {
+   "claim_id": "F-0124"
+  },
+  "response": {
+   "attachments": [
+    {
+     "id": "F-0124-A1",
+     "type": "photo",
+     "text": "",
+     "image_ref": "img://F-0124"
+    },
+    {
+     "id": "F-0124-Q1",
+     "type": "quote",
+     "text": "Quote total 904 €",
+     "image_ref": null
+    }
+   ]
+  }
+ },
+ {
+  "args": {
+   "claim_id": "F-0125"
+  },
+  "response": {
+   "attachments": [
+    {
+     "id": "F-0125-A1",
+     "type": "photo",
+     "text": "",
+     "image_ref": "img://F-0125"
+    },
+    {
+     "id": "F-0125-Q1",
+     "type": "quote",
+     "text": "Quote total 401 €",
+     "image_ref": null
+    }
+   ]
+  }
+ },
+ {
+  "args": {
+   "claim_id": "F-0126"
+  },
+  "response": {
+   "attachments": [
+    {
+     "id": "F-0126-A1",
+     "type": "photo",
+     "text": "",
+     "image_ref": "img://F-0126"
+    },
+    {
+     "id": "F-0126-Q1",
+     "type": "quote",
+     "text": "Quote total 360 €",
+     "image_ref": null
+    }
+   ]
+  }
+ },
+ {
+  "args": {
+   "claim_id": "F-0127"
+  },
+  "response": {
+   "attachments": [
+    {
+     "id": "F-0127-A1",
+     "type": "photo",
+     "text": "",
+     "image_ref": "img://F-0127"
+    },
+    {
+     "id": "F-0127-Q1",
+     "type": "quote",
+     "text": "Quote total 261 €",
+     "image_ref": null
+    }
+   ]
+  }
+ },
+ {
+  "args": {
+   "claim_id": "F-0128"
+  },
+  "response": {
+   "attachments": [
+    {
+     "id": "F-0128-A1",
+     "type": "photo",
+     "text": "",
+     "image_ref": "img://F-0128"
+    },
+    {
+     "id": "F-0128-Q1",
+     "type": "quote",
+     "text": "Quote total 843 €",
+     "image_ref": null
+    }
+   ]
+  }
+ },
+ {
+  "args": {
+   "claim_id": "F-0129"
+  },
+  "response": {
+   "attachments": [
+    {
+     "id": "F-0129-A1",
+     "type": "photo",
+     "text": "",
+     "image_ref": "img://F-0129"
+    },
+    {
+     "id": "F-0129-Q1",
+     "type": "quote",
+     "text": "Quote total 458 €",
+     "image_ref": null
+    }
+   ]
+  }
+ },
+ {
+  "args": {
+   "claim_id": "F-0130"
+  },
+  "response": {
+   "attachments": [
+    {
+     "id": "F-0130-A1",
+     "type": "photo",
+     "text": "",
+     "image_ref": "img://F-0130"
+    },
+    {
+     "id": "F-0130-Q1",
+     "type": "quote",
+     "text": "Quote total 331 €",
+     "image_ref": null
+    }
+   ]
+  }
+ },
+ {
+  "args": {
+   "claim_id": "F-0131"
+  },
+  "response": {
+   "attachments": [
+    {
+     "id": "F-0131-A1",
+     "type": "photo",
+     "text": "",
+     "image_ref": "img://F-0131"
+    },
+    {
+     "id": "F-0131-Q1",
+     "type": "quote",
+     "text": "Quote total 903 €",
+     "image_ref": null
+    }
+   ]
+  }
+ },
+ {
+  "args": {
+   "claim_id": "F-0132"
+  },
+  "response": {
+   "attachments": [
+    {
+     "id": "F-0132-A1",
+     "type": "photo",
+     "text": "",
+     "image_ref": "img://F-0132"
+    },
+    {
+     "id": "F-0132-Q1",
+     "type": "quote",
+     "text": "Quote total 480 €",
+     "image_ref": null
+    }
+   ]
+  }
+ },
+ {
+  "args": {
+   "claim_id": "F-0133"
+  },
+  "response": {
+   "attachments": [
+    {
+     "id": "F-0133-A1",
+     "type": "photo",
+     "text": "",
+     "image_ref": "img://F-0133"
+    },
+    {
+     "id": "F-0133-Q1",
+     "type": "quote",
+     "text": "Quote total 671 €",
+     "image_ref": null
+    }
+   ]
+  }
+ },
+ {
+  "args": {
+   "claim_id": "F-0134"
+  },
+  "response": {
+   "attachments": [
+    {
+     "id": "F-0134-A1",
+     "type": "photo",
+     "text": "",
+     "image_ref": "img://F-0134"
+    },
+    {
+     "id": "F-0134-Q1",
+     "type": "quote",
+     "text": "Quote total 344 €",
+     "image_ref": null
+    }
+   ]
+  }
+ },
+ {
+  "args": {
+   "claim_id": "F-0135"
+  },
+  "response": {
+   "attachments": [
+    {
+     "id": "F-0135-A1",
+     "type": "photo",
+     "text": "",
+     "image_ref": "img://F-0135"
+    },
+    {
+     "id": "F-0135-Q1",
+     "type": "quote",
+     "text": "Quote total 518 €",
+     "image_ref": null
+    }
+   ]
+  }
+ },
+ {
+  "args": {
+   "claim_id": "F-0136"
+  },
+  "response": {
+   "attachments": [
+    {
+     "id": "F-0136-Q1",
+     "type": "quote",
+     "text": "Quote total 861 €",
+     "image_ref": null
+    }
+   ]
+  }
+ },
+ {
+  "args": {
+   "claim_id": "F-0137"
+  },
+  "response": {
+   "attachments": [
+    {
+     "id": "F-0137-A1",
+     "type": "photo",
+     "text": "",
+     "image_ref": "img://F-0137"
+    },
+    {
+     "id": "F-0137-Q1",
+     "type": "quote",
+     "text": "Quote total 523 €",
+     "image_ref": null
+    }
+   ]
+  }
+ },
+ {
+  "args": {
+   "claim_id": "F-0138"
+  },
+  "response": {
+   "attachments": [
+    {
+     "id": "F-0138-A1",
+     "type": "photo",
+     "text": "",
+     "image_ref": "img://F-0138"
+    },
+    {
+     "id": "F-0138-Q1",
+     "type": "quote",
+     "text": "Quote total 205 €",
+     "image_ref": null
+    }
+   ]
+  }
+ },
+ {
+  "args": {
+   "claim_id": "F-0139"
+  },
+  "response": {
+   "attachments": [
+    {
+     "id": "F-0139-A1",
+     "type": "photo",
+     "text": "",
+     "image_ref": "img://F-0139"
+    },
+    {
+     "id": "F-0139-Q1",
+     "type": "quote",
+     "text": "Quote total 306 €",
+     "image_ref": null
+    }
+   ]
+  }
+ },
+ {
+  "args": {
+   "claim_id": "F-0140"
+  },
+  "response": {
+   "attachments": [
+    {
+     "id": "F-0140-A1",
+     "type": "photo",
+     "text": "",
+     "image_ref": "img://F-0140"
+    },
+    {
+     "id": "F-0140-Q1",
+     "type": "quote",
+     "text": "Quote total 336 €",
+     "image_ref": null
+    }
+   ]
+  }
+ },
+ {
+  "args": {
+   "claim_id": "F-0141"
+  },
+  "response": {
+   "attachments": [
+    {
+     "id": "F-0141-A1",
+     "type": "photo",
+     "text": "",
+     "image_ref": "img://F-0141"
+    },
+    {
+     "id": "F-0141-Q1",
+     "type": "quote",
+     "text": "Quote total 404 €",
+     "image_ref": null
+    }
+   ]
+  }
+ },
+ {
+  "args": {
+   "claim_id": "F-0142"
+  },
+  "response": {
+   "attachments": [
+    {
+     "id": "F-0142-A1",
+     "type": "photo",
+     "text": "",
+     "image_ref": "img://F-0142"
+    },
+    {
+     "id": "F-0142-Q1",
+     "type": "quote",
+     "text": "Quote total 601 €",
+     "image_ref": null
+    }
+   ]
+  }
+ },
+ {
+  "args": {
+   "claim_id": "F-0143"
+  },
+  "response": {
+   "attachments": [
+    {
+     "id": "F-0143-A1",
+     "type": "photo",
+     "text": "",
+     "image_ref": "img://F-0143"
+    },
+    {
+     "id": "F-0143-Q1",
+     "type": "quote",
+     "text": "Quote total 478 €",
+     "image_ref": null
+    }
+   ]
+  }
+ },
+ {
+  "args": {
+   "claim_id": "F-0144"
+  },
+  "response": {
+   "attachments": [
+    {
+     "id": "F-0144-A1",
+     "type": "photo",
+     "text": "",
+     "image_ref": "img://F-0144"
+    },
+    {
+     "id": "F-0144-Q1",
+     "type": "quote",
+     "text": "Quote total 892 €",
+     "image_ref": null
+    }
+   ]
+  }
+ },
+ {
+  "args": {
+   "claim_id": "F-0145"
+  },
+  "response": {
+   "attachments": [
+    {
+     "id": "F-0145-A1",
+     "type": "photo",
+     "text": "",
+     "image_ref": "img://F-0145"
+    },
+    {
+     "id": "F-0145-Q1",
+     "type": "quote",
+     "text": "Quote total 756 €",
+     "image_ref": null
+    }
+   ]
+  }
+ },
+ {
+  "args": {
+   "claim_id": "F-0146"
+  },
+  "response": {
+   "attachments": [
+    {
+     "id": "F-0146-A1",
+     "type": "photo",
+     "text": "",
+     "image_ref": "img://F-0146"
+    },
+    {
+     "id": "F-0146-Q1",
+     "type": "quote",
+     "text": "Quote total 805 €",
+     "image_ref": null
+    }
+   ]
+  }
+ },
+ {
+  "args": {
+   "claim_id": "F-0147"
+  },
+  "response": {
+   "attachments": [
+    {
+     "id": "F-0147-A1",
+     "type": "photo",
+     "text": "",
+     "image_ref": "img://F-0147"
+    },
+    {
+     "id": "F-0147-Q1",
+     "type": "quote",
+     "text": "Quote total 836 €",
+     "image_ref": null
+    }
+   ]
+  }
+ },
+ {
+  "args": {
+   "claim_id": "F-0148"
+  },
+  "response": {
+   "attachments": [
+    {
+     "id": "F-0148-A1",
+     "type": "photo",
+     "text": "",
+     "image_ref": "img://F-0148"
+    },
+    {
+     "id": "F-0148-Q1",
+     "type": "quote",
+     "text": "Quote total 916 €",
+     "image_ref": null
+    }
+   ]
+  }
+ },
+ {
+  "args": {
+   "claim_id": "F-0149"
+  },
+  "response": {
+   "attachments": [
+    {
+     "id": "F-0149-A1",
+     "type": "photo",
+     "text": "",
+     "image_ref": "img://F-0149"
+    },
+    {
+     "id": "F-0149-Q1",
+     "type": "quote",
+     "text": "Quote total 439 €",
+     "image_ref": null
+    }
+   ]
+  }
+ },
+ {
+  "args": {
+   "claim_id": "F-0150"
+  },
+  "response": {
+   "attachments": [
+    {
+     "id": "F-0150-A1",
+     "type": "photo",
+     "text": "",
+     "image_ref": "img://F-0150"
+    },
+    {
+     "id": "F-0150-Q1",
+     "type": "quote",
+     "text": "Quote total 852 €",
+     "image_ref": null
+    }
+   ]
+  }
+ },
+ {
+  "args": {
+   "claim_id": "F-0151"
+  },
+  "response": {
+   "attachments": [
+    {
+     "id": "F-0151-A1",
+     "type": "photo",
+     "text": "",
+     "image_ref": "img://F-0151"
+    },
+    {
+     "id": "F-0151-Q1",
+     "type": "quote",
+     "text": "Quote total 842 €",
+     "image_ref": null
+    }
+   ]
+  }
+ },
+ {
+  "args": {
+   "claim_id": "F-0152"
+  },
+  "response": {
+   "attachments": [
+    {
+     "id": "F-0152-A1",
+     "type": "photo",
+     "text": "",
+     "image_ref": "img://F-0152"
+    },
+    {
+     "id": "F-0152-Q1",
+     "type": "quote",
+     "text": "Quote total 508 €",
+     "image_ref": null
+    }
+   ]
+  }
+ },
+ {
+  "args": {
+   "claim_id": "F-0153"
+  },
+  "response": {
+   "attachments": [
+    {
+     "id": "F-0153-A1",
+     "type": "photo",
+     "text": "",
+     "image_ref": "img://F-0153"
+    },
+    {
+     "id": "F-0153-Q1",
+     "type": "quote",
+     "text": "Quote total 323 €",
+     "image_ref": null
+    }
+   ]
+  }
+ },
+ {
+  "args": {
+   "claim_id": "F-0154"
+  },
+  "response": {
+   "attachments": [
+    {
+     "id": "F-0154-A1",
+     "type": "photo",
+     "text": "",
+     "image_ref": "img://F-0154"
+    },
+    {
+     "id": "F-0154-Q1",
+     "type": "quote",
+     "text": "Quote total 242 €",
+     "image_ref": null
+    }
+   ]
+  }
+ },
+ {
+  "args": {
+   "claim_id": "F-0155"
+  },
+  "response": {
+   "attachments": [
+    {
+     "id": "F-0155-A1",
+     "type": "photo",
+     "text": "",
+     "image_ref": "img://F-0155"
+    },
+    {
+     "id": "F-0155-Q1",
+     "type": "quote",
+     "text": "Quote total 877 €",
+     "image_ref": null
+    }
+   ]
+  }
+ },
+ {
+  "args": {
+   "claim_id": "F-0156"
+  },
+  "response": {
+   "attachments": [
+    {
+     "id": "F-0156-A1",
+     "type": "photo",
+     "text": "",
+     "image_ref": "img://F-0156"
+    },
+    {
+     "id": "F-0156-Q1",
+     "type": "quote",
+     "text": "Quote total 863 €",
+     "image_ref": null
+    }
+   ]
+  }
+ },
+ {
+  "args": {
+   "claim_id": "F-0157"
+  },
+  "response": {
+   "attachments": [
+    {
+     "id": "F-0157-A1",
+     "type": "photo",
+     "text": "",
+     "image_ref": "img://F-0157"
+    },
+    {
+     "id": "F-0157-Q1",
+     "type": "quote",
+     "text": "Quote total 630 €",
+     "image_ref": null
+    }
+   ]
+  }
+ },
+ {
+  "args": {
+   "claim_id": "F-0158"
+  },
+  "response": {
+   "attachments": [
+    {
+     "id": "F-0158-A1",
+     "type": "photo",
+     "text": "",
+     "image_ref": "img://F-0158"
+    },
+    {
+     "id": "F-0158-Q1",
+     "type": "quote",
+     "text": "Quote total 570 €",
+     "image_ref": null
+    }
+   ]
+  }
+ },
+ {
+  "args": {
+   "claim_id": "F-0159"
+  },
+  "response": {
+   "attachments": [
+    {
+     "id": "F-0159-A1",
+     "type": "photo",
+     "text": "",
+     "image_ref": "img://F-0159"
+    },
+    {
+     "id": "F-0159-Q1",
+     "type": "quote",
+     "text": "Quote total 356 €",
+     "image_ref": null
+    }
+   ]
+  }
+ },
+ {
+  "args": {
+   "claim_id": "F-0160"
+  },
+  "response": {
+   "attachments": [
+    {
+     "id": "F-0160-A1",
+     "type": "photo",
+     "text": "",
+     "image_ref": "img://F-0160"
+    },
+    {
+     "id": "F-0160-Q1",
+     "type": "quote",
+     "text": "Quote total 734 €",
+     "image_ref": null
+    }
+   ]
+  }
+ },
+ {
+  "args": {
+   "claim_id": "F-0161"
+  },
+  "response": {
+   "attachments": [
+    {
+     "id": "F-0161-A1",
+     "type": "photo",
+     "text": "",
+     "image_ref": "img://F-0161"
+    },
+    {
+     "id": "F-0161-Q1",
+     "type": "quote",
+     "text": "Quote total 751 €",
+     "image_ref": null
+    }
+   ]
+  }
+ },
+ {
+  "args": {
+   "claim_id": "F-0162"
+  },
+  "response": {
+   "attachments": [
+    {
+     "id": "F-0162-A1",
+     "type": "photo",
+     "text": "",
+     "image_ref": "img://F-0162"
+    },
+    {
+     "id": "F-0162-Q1",
+     "type": "quote",
+     "text": "Quote total 646 €",
+     "image_ref": null
+    }
+   ]
+  }
+ },
+ {
+  "args": {
+   "claim_id": "F-0163"
+  },
+  "response": {
+   "attachments": [
+    {
+     "id": "F-0163-A1",
+     "type": "photo",
+     "text": "",
+     "image_ref": "img://F-0163"
+    },
+    {
+     "id": "F-0163-Q1",
+     "type": "quote",
+     "text": "Quote total 474 €",
+     "image_ref": null
+    }
+   ]
+  }
+ },
+ {
+  "args": {
+   "claim_id": "F-0164"
+  },
+  "response": {
+   "attachments": [
+    {
+     "id": "F-0164-A1",
+     "type": "photo",
+     "text": "",
+     "image_ref": "img://F-0164"
+    },
+    {
+     "id": "F-0164-Q1",
+     "type": "quote",
+     "text": "Quote total 451 €",
+     "image_ref": null
+    }
+   ]
+  }
+ },
+ {
+  "args": {
+   "claim_id": "F-0165"
+  },
+  "response": {
+   "attachments": [
+    {
+     "id": "F-0165-A1",
+     "type": "photo",
+     "text": "",
+     "image_ref": "img://F-0165"
+    },
+    {
+     "id": "F-0165-Q1",
+     "type": "quote",
+     "text": "Quote total 661 €",
+     "image_ref": null
+    }
+   ]
+  }
+ },
+ {
+  "args": {
+   "claim_id": "F-0166"
+  },
+  "response": {
+   "attachments": [
+    {
+     "id": "F-0166-A1",
+     "type": "photo",
+     "text": "",
+     "image_ref": "img://F-0166"
+    },
+    {
+     "id": "F-0166-Q1",
+     "type": "quote",
+     "text": "Quote total 675 €",
+     "image_ref": null
+    }
+   ]
+  }
+ },
+ {
+  "args": {
+   "claim_id": "F-0167"
+  },
+  "response": {
+   "attachments": [
+    {
+     "id": "F-0167-A1",
+     "type": "photo",
+     "text": "",
+     "image_ref": "img://F-0167"
+    },
+    {
+     "id": "F-0167-Q1",
+     "type": "quote",
+     "text": "Quote total 884 €",
+     "image_ref": null
+    }
+   ]
+  }
+ },
+ {
+  "args": {
+   "claim_id": "F-0168"
+  },
+  "response": {
+   "attachments": [
+    {
+     "id": "F-0168-A1",
+     "type": "photo",
+     "text": "",
+     "image_ref": "img://F-0168"
+    },
+    {
+     "id": "F-0168-Q1",
+     "type": "quote",
+     "text": "Quote total 229 €",
+     "image_ref": null
+    }
+   ]
+  }
+ },
+ {
+  "args": {
+   "claim_id": "F-0169"
+  },
+  "response": {
+   "attachments": [
+    {
+     "id": "F-0169-A1",
+     "type": "photo",
+     "text": "",
+     "image_ref": "img://F-0169"
+    },
+    {
+     "id": "F-0169-Q1",
+     "type": "quote",
+     "text": "Quote total 532 €",
+     "image_ref": null
+    }
+   ]
+  }
+ },
+ {
+  "args": {
+   "claim_id": "F-0170"
+  },
+  "response": {
+   "attachments": [
+    {
+     "id": "F-0170-A1",
+     "type": "photo",
+     "text": "",
+     "image_ref": "img://F-0170"
+    },
+    {
+     "id": "F-0170-Q1",
+     "type": "quote",
+     "text": "Quote total 417 €",
+     "image_ref": null
+    }
+   ]
+  }
+ },
+ {
+  "args": {
+   "claim_id": "F-0171"
+  },
+  "response": {
+   "attachments": [
+    {
+     "id": "F-0171-A1",
+     "type": "photo",
+     "text": "",
+     "image_ref": "img://F-0171"
+    },
+    {
+     "id": "F-0171-Q1",
+     "type": "quote",
+     "text": "Quote total 464 €",
+     "image_ref": null
+    }
+   ]
+  }
+ },
+ {
+  "args": {
+   "claim_id": "F-0172"
+  },
+  "response": {
+   "attachments": [
+    {
+     "id": "F-0172-A1",
+     "type": "photo",
+     "text": "",
+     "image_ref": "img://F-0172"
+    },
+    {
+     "id": "F-0172-Q1",
+     "type": "quote",
+     "text": "Quote total 810 €",
+     "image_ref": null
+    }
+   ]
+  }
+ },
+ {
+  "args": {
+   "claim_id": "F-0173"
+  },
+  "response": {
+   "attachments": [
+    {
+     "id": "F-0173-A1",
+     "type": "photo",
+     "text": "",
+     "image_ref": "img://F-0173"
+    },
+    {
+     "id": "F-0173-Q1",
+     "type": "quote",
+     "text": "Quote total 769 €",
+     "image_ref": null
+    }
+   ]
+  }
+ },
+ {
+  "args": {
+   "claim_id": "F-0174"
+  },
+  "response": {
+   "attachments": [
+    {
+     "id": "F-0174-A1",
+     "type": "photo",
+     "text": "",
+     "image_ref": "img://F-0174"
+    },
+    {
+     "id": "F-0174-Q1",
+     "type": "quote",
+     "text": "Quote total 395 €",
+     "image_ref": null
+    }
+   ]
+  }
+ },
+ {
+  "args": {
+   "claim_id": "F-0175"
+  },
+  "response": {
+   "attachments": [
+    {
+     "id": "F-0175-A1",
+     "type": "photo",
+     "text": "",
+     "image_ref": "img://F-0175"
+    },
+    {
+     "id": "F-0175-Q1",
+     "type": "quote",
+     "text": "Quote total 616 €",
+     "image_ref": null
+    }
+   ]
+  }
+ },
+ {
+  "args": {
+   "claim_id": "F-0176"
+  },
+  "response": {
+   "attachments": [
+    {
+     "id": "F-0176-A1",
+     "type": "photo",
+     "text": "",
+     "image_ref": "img://F-0176"
+    },
+    {
+     "id": "F-0176-Q1",
+     "type": "quote",
+     "text": "Quote total 446 €",
+     "image_ref": null
+    }
+   ]
+  }
+ },
+ {
+  "args": {
+   "claim_id": "F-0177"
+  },
+  "response": {
+   "attachments": [
+    {
+     "id": "F-0177-A1",
+     "type": "photo",
+     "text": "",
+     "image_ref": "img://F-0177"
+    },
+    {
+     "id": "F-0177-Q1",
+     "type": "quote",
+     "text": "Quote total 861 €",
+     "image_ref": null
+    }
+   ]
+  }
+ },
+ {
+  "args": {
+   "claim_id": "F-0178"
+  },
+  "response": {
+   "attachments": [
+    {
+     "id": "F-0178-A1",
+     "type": "photo",
+     "text": "",
+     "image_ref": "img://F-0178"
+    },
+    {
+     "id": "F-0178-Q1",
+     "type": "quote",
+     "text": "Quote total 658 €",
+     "image_ref": null
+    }
+   ]
+  }
+ },
+ {
+  "args": {
+   "claim_id": "F-0179"
+  },
+  "response": {
+   "attachments": [
+    {
+     "id": "F-0179-A1",
+     "type": "photo",
+     "text": "",
+     "image_ref": "img://F-0179"
+    },
+    {
+     "id": "F-0179-Q1",
+     "type": "quote",
+     "text": "Quote total 501 €",
+     "image_ref": null
+    }
+   ]
+  }
+ },
+ {
+  "args": {
+   "claim_id": "F-0180"
+  },
+  "response": {
+   "attachments": [
+    {
+     "id": "F-0180-A1",
+     "type": "photo",
+     "text": "",
+     "image_ref": "img://F-0180"
+    },
+    {
+     "id": "F-0180-Q1",
+     "type": "quote",
+     "text": "Quote total 449 €",
+     "image_ref": null
+    }
+   ]
+  }
+ },
+ {
+  "args": {
+   "claim_id": "F-0181"
+  },
+  "response": {
+   "attachments": [
+    {
+     "id": "F-0181-A1",
+     "type": "photo",
+     "text": "",
+     "image_ref": "img://F-0181"
+    },
+    {
+     "id": "F-0181-Q1",
+     "type": "quote",
+     "text": "Quote total 784 €",
+     "image_ref": null
+    }
+   ]
+  }
+ },
+ {
+  "args": {
+   "claim_id": "F-0182"
+  },
+  "response": {
+   "attachments": [
+    {
+     "id": "F-0182-A1",
+     "type": "photo",
+     "text": "",
+     "image_ref": "img://F-0182"
+    },
+    {
+     "id": "F-0182-Q1",
+     "type": "quote",
+     "text": "Quote total 735 €",
+     "image_ref": null
+    }
+   ]
+  }
+ },
+ {
+  "args": {
+   "claim_id": "F-0183"
+  },
+  "response": {
+   "attachments": [
+    {
+     "id": "F-0183-A1",
+     "type": "photo",
+     "text": "",
+     "image_ref": "img://F-0183"
+    },
+    {
+     "id": "F-0183-Q1",
+     "type": "quote",
+     "text": "Quote total 660 €",
+     "image_ref": null
+    }
+   ]
+  }
+ },
+ {
+  "args": {
+   "claim_id": "F-0184"
+  },
+  "response": {
+   "attachments": [
+    {
+     "id": "F-0184-A1",
+     "type": "photo",
+     "text": "",
+     "image_ref": "img://F-0184"
+    },
+    {
+     "id": "F-0184-Q1",
+     "type": "quote",
+     "text": "Quote total 613 €",
+     "image_ref": null
+    }
+   ]
+  }
+ },
+ {
+  "args": {
+   "claim_id": "F-0185"
+  },
+  "response": {
+   "attachments": [
+    {
+     "id": "F-0185-A1",
+     "type": "photo",
+     "text": "",
+     "image_ref": "img://F-0185"
+    },
+    {
+     "id": "F-0185-Q1",
+     "type": "quote",
+     "text": "Quote total 497 €",
+     "image_ref": null
+    }
+   ]
+  }
+ },
+ {
+  "args": {
+   "claim_id": "F-0186"
+  },
+  "response": {
+   "attachments": [
+    {
+     "id": "F-0186-A1",
+     "type": "photo",
+     "text": "",
+     "image_ref": "img://F-0186"
+    },
+    {
+     "id": "F-0186-Q1",
+     "type": "quote",
+     "text": "Quote total 496 €",
+     "image_ref": null
+    }
+   ]
+  }
+ },
+ {
+  "args": {
+   "claim_id": "F-0187"
+  },
+  "response": {
+   "attachments": [
+    {
+     "id": "F-0187-A1",
+     "type": "photo",
+     "text": "",
+     "image_ref": "img://F-0187"
+    },
+    {
+     "id": "F-0187-Q1",
+     "type": "quote",
+     "text": "Quote total 583 €",
+     "image_ref": null
+    }
+   ]
+  }
+ },
+ {
+  "args": {
+   "claim_id": "F-0188"
+  },
+  "response": {
+   "attachments": [
+    {
+     "id": "F-0188-A1",
+     "type": "photo",
+     "text": "",
+     "image_ref": "img://F-0188"
+    },
+    {
+     "id": "F-0188-Q1",
+     "type": "quote",
+     "text": "Quote total 402 €",
+     "image_ref": null
+    }
+   ]
+  }
+ },
+ {
+  "args": {
+   "claim_id": "F-0189"
+  },
+  "response": {
+   "attachments": [
+    {
+     "id": "F-0189-A1",
+     "type": "photo",
+     "text": "",
+     "image_ref": "img://F-0189"
+    },
+    {
+     "id": "F-0189-Q1",
+     "type": "quote",
+     "text": "Quote total 669 €",
+     "image_ref": null
+    }
+   ]
+  }
+ },
+ {
+  "args": {
+   "claim_id": "F-0190"
+  },
+  "response": {
+   "attachments": [
+    {
+     "id": "F-0190-A1",
+     "type": "photo",
+     "text": "",
+     "image_ref": "img://F-0190"
+    },
+    {
+     "id": "F-0190-Q1",
+     "type": "quote",
+     "text": "Quote total 846 €",
+     "image_ref": null
+    }
+   ]
+  }
+ },
+ {
+  "args": {
+   "claim_id": "F-0191"
+  },
+  "response": {
+   "attachments": [
+    {
+     "id": "F-0191-A1",
+     "type": "photo",
+     "text": "",
+     "image_ref": "img://F-0191"
+    },
+    {
+     "id": "F-0191-Q1",
+     "type": "quote",
+     "text": "Quote total 355 €",
+     "image_ref": null
+    }
+   ]
+  }
+ },
+ {
+  "args": {
+   "claim_id": "F-0192"
+  },
+  "response": {
+   "attachments": [
+    {
+     "id": "F-0192-A1",
+     "type": "photo",
+     "text": "",
+     "image_ref": "img://F-0192"
+    },
+    {
+     "id": "F-0192-Q1",
+     "type": "quote",
+     "text": "Quote total 802 €",
+     "image_ref": null
+    }
+   ]
+  }
+ },
+ {
+  "args": {
+   "claim_id": "F-0193"
+  },
+  "response": {
+   "attachments": [
+    {
+     "id": "F-0193-A1",
+     "type": "photo",
+     "text": "",
+     "image_ref": "img://F-0193"
+    },
+    {
+     "id": "F-0193-Q1",
+     "type": "quote",
+     "text": "Quote total 887 €",
+     "image_ref": null
+    }
+   ]
+  }
+ },
+ {
+  "args": {
+   "claim_id": "F-0194"
+  },
+  "response": {
+   "attachments": [
+    {
+     "id": "F-0194-A1",
+     "type": "photo",
+     "text": "",
+     "image_ref": "img://F-0194"
+    },
+    {
+     "id": "F-0194-Q1",
+     "type": "quote",
+     "text": "Quote total 751 €",
+     "image_ref": null
+    }
+   ]
+  }
+ },
+ {
+  "args": {
+   "claim_id": "F-0195"
+  },
+  "response": {
+   "attachments": [
+    {
+     "id": "F-0195-A1",
+     "type": "photo",
+     "text": "",
+     "image_ref": "img://F-0195"
+    },
+    {
+     "id": "F-0195-Q1",
+     "type": "quote",
+     "text": "Quote total 558 €",
+     "image_ref": null
+    }
+   ]
+  }
+ },
+ {
+  "args": {
+   "claim_id": "F-0196"
+  },
+  "response": {
+   "attachments": [
+    {
+     "id": "F-0196-A1",
+     "type": "photo",
+     "text": "",
+     "image_ref": "img://F-0196"
+    },
+    {
+     "id": "F-0196-Q1",
+     "type": "quote",
+     "text": "Quote total 710 €",
+     "image_ref": null
+    }
+   ]
+  }
+ },
+ {
+  "args": {
+   "claim_id": "F-0197"
+  },
+  "response": {
+   "attachments": [
+    {
+     "id": "F-0197-A1",
+     "type": "photo",
+     "text": "",
+     "image_ref": "img://F-0197"
+    },
+    {
+     "id": "F-0197-Q1",
+     "type": "quote",
+     "text": "Quote total 455 €",
+     "image_ref": null
+    }
+   ]
+  }
+ },
+ {
+  "args": {
+   "claim_id": "F-0198"
+  },
+  "response": {
+   "attachments": [
+    {
+     "id": "F-0198-A1",
+     "type": "photo",
+     "text": "",
+     "image_ref": "img://F-0198"
+    },
+    {
+     "id": "F-0198-Q1",
+     "type": "quote",
+     "text": "Quote total 387 €",
+     "image_ref": null
+    }
+   ]
+  }
+ },
+ {
+  "args": {
+   "claim_id": "F-0199"
+  },
+  "response": {
+   "attachments": [
+    {
+     "id": "F-0199-A1",
+     "type": "photo",
+     "text": "",
+     "image_ref": "img://F-0199"
+    },
+    {
+     "id": "F-0199-Q1",
+     "type": "quote",
+     "text": "Quote total 920 €",
+     "image_ref": null
+    }
+   ]
+  }
+ },
+ {
+  "args": {
+   "claim_id": "F-0200"
+  },
+  "response": {
+   "attachments": [
+    {
+     "id": "F-0200-A1",
+     "type": "photo",
+     "text": "",
+     "image_ref": "img://F-0200"
+    },
+    {
+     "id": "F-0200-Q1",
+     "type": "quote",
+     "text": "Quote total 835 €",
+     "image_ref": null
+    }
+   ]
+  }
+ },
+ {
+  "args": {
+   "claim_id": "F-0201"
+  },
+  "response": {
+   "attachments": [
+    {
+     "id": "F-0201-A1",
+     "type": "photo",
+     "text": "",
+     "image_ref": "img://F-0201"
+    },
+    {
+     "id": "F-0201-Q1",
+     "type": "quote",
+     "text": "Quote total 604 €",
+     "image_ref": null
+    }
+   ]
+  }
+ },
+ {
+  "args": {
+   "claim_id": "F-0202"
+  },
+  "response": {
+   "attachments": [
+    {
+     "id": "F-0202-A1",
+     "type": "photo",
+     "text": "",
+     "image_ref": "img://F-0202"
+    },
+    {
+     "id": "F-0202-Q1",
+     "type": "quote",
+     "text": "Quote total 882 €",
+     "image_ref": null
+    }
+   ]
+  }
+ },
+ {
+  "args": {
+   "claim_id": "F-0203"
+  },
+  "response": {
+   "attachments": [
+    {
+     "id": "F-0203-A1",
+     "type": "photo",
+     "text": "",
+     "image_ref": "img://F-0203"
+    },
+    {
+     "id": "F-0203-Q1",
+     "type": "quote",
+     "text": "Quote total 512 €",
+     "image_ref": null
+    }
+   ]
+  }
+ },
+ {
+  "args": {
+   "claim_id": "F-0204"
+  },
+  "response": {
+   "attachments": [
+    {
+     "id": "F-0204-A1",
+     "type": "photo",
+     "text": "",
+     "image_ref": "img://F-0204"
+    },
+    {
+     "id": "F-0204-Q1",
+     "type": "quote",
+     "text": "Quote total 383 €",
+     "image_ref": null
+    }
+   ]
+  }
+ },
+ {
+  "args": {
+   "claim_id": "F-0205"
+  },
+  "response": {
+   "attachments": [
+    {
+     "id": "F-0205-A1",
+     "type": "photo",
+     "text": "",
+     "image_ref": "img://F-0205"
+    },
+    {
+     "id": "F-0205-Q1",
+     "type": "quote",
+     "text": "Quote total 865 €",
+     "image_ref": null
+    }
+   ]
+  }
+ },
+ {
+  "args": {
+   "claim_id": "F-0206"
+  },
+  "response": {
+   "attachments": [
+    {
+     "id": "F-0206-A1",
+     "type": "photo",
+     "text": "",
+     "image_ref": "img://F-0206"
+    },
+    {
+     "id": "F-0206-Q1",
+     "type": "quote",
+     "text": "Quote total 718 €",
+     "image_ref": null
+    }
+   ]
+  }
+ },
+ {
+  "args": {
+   "claim_id": "F-0207"
+  },
+  "response": {
+   "attachments": [
+    {
+     "id": "F-0207-A1",
+     "type": "photo",
+     "text": "",
+     "image_ref": "img://F-0207"
+    },
+    {
+     "id": "F-0207-Q1",
+     "type": "quote",
+     "text": "Quote total 598 €",
+     "image_ref": null
+    }
+   ]
+  }
+ },
+ {
+  "args": {
+   "claim_id": "F-0208"
+  },
+  "response": {
+   "attachments": [
+    {
+     "id": "F-0208-A1",
+     "type": "photo",
+     "text": "",
+     "image_ref": "img://F-0208"
+    },
+    {
+     "id": "F-0208-Q1",
+     "type": "quote",
+     "text": "Quote total 589 €",
+     "image_ref": null
+    }
+   ]
+  }
+ },
+ {
+  "args": {
+   "claim_id": "F-0209"
+  },
+  "response": {
+   "attachments": [
+    {
+     "id": "F-0209-A1",
+     "type": "photo",
+     "text": "",
+     "image_ref": "img://F-0209"
+    },
+    {
+     "id": "F-0209-Q1",
+     "type": "quote",
+     "text": "Quote total 372 €",
+     "image_ref": null
+    }
+   ]
+  }
+ },
+ {
+  "args": {
+   "claim_id": "F-0210"
+  },
+  "response": {
+   "attachments": [
+    {
+     "id": "F-0210-A1",
+     "type": "photo",
+     "text": "",
+     "image_ref": "img://F-0210"
+    },
+    {
+     "id": "F-0210-Q1",
+     "type": "quote",
+     "text": "Quote total 940 €",
+     "image_ref": null
+    }
+   ]
+  }
+ },
+ {
+  "args": {
+   "claim_id": "F-0211"
+  },
+  "response": {
+   "attachments": [
+    {
+     "id": "F-0211-A1",
+     "type": "photo",
+     "text": "",
+     "image_ref": "img://F-0211"
+    },
+    {
+     "id": "F-0211-Q1",
+     "type": "quote",
+     "text": "Quote total 1020 €",
+     "image_ref": null
+    }
+   ]
+  }
+ },
+ {
+  "args": {
+   "claim_id": "F-0212"
+  },
+  "response": {
+   "attachments": [
+    {
+     "id": "F-0212-A1",
+     "type": "photo",
+     "text": "",
+     "image_ref": "img://F-0212"
+    },
+    {
+     "id": "F-0212-Q1",
+     "type": "quote",
+     "text": "Quote total 1476 €",
+     "image_ref": null
+    }
+   ]
+  }
+ },
+ {
+  "args": {
+   "claim_id": "F-0213"
+  },
+  "response": {
+   "attachments": [
+    {
+     "id": "F-0213-A1",
+     "type": "photo",
+     "text": "",
+     "image_ref": "img://F-0213"
+    },
+    {
+     "id": "F-0213-Q1",
+     "type": "quote",
+     "text": "Quote total 296 €",
+     "image_ref": null
+    }
+   ]
+  }
+ },
+ {
+  "args": {
+   "claim_id": "F-0214"
+  },
+  "response": {
+   "attachments": [
+    {
+     "id": "F-0214-A1",
+     "type": "photo",
+     "text": "",
+     "image_ref": "img://F-0214"
+    },
+    {
+     "id": "F-0214-Q1",
+     "type": "quote",
+     "text": "Quote total 1368 €",
+     "image_ref": null
+    }
+   ]
+  }
+ },
+ {
+  "args": {
+   "claim_id": "F-0215"
+  },
+  "response": {
+   "attachments": [
+    {
+     "id": "F-0215-A1",
+     "type": "photo",
+     "text": "",
+     "image_ref": "img://F-0215"
+    },
+    {
+     "id": "F-0215-Q1",
+     "type": "quote",
+     "text": "Quote total 1049 €",
+     "image_ref": null
+    }
+   ]
+  }
+ },
+ {
+  "args": {
+   "claim_id": "F-0216"
+  },
+  "response": {
+   "attachments": [
+    {
+     "id": "F-0216-A1",
+     "type": "photo",
+     "text": "",
+     "image_ref": "img://F-0216"
+    },
+    {
+     "id": "F-0216-Q1",
+     "type": "quote",
+     "text": "Quote total 1583 €",
+     "image_ref": null
+    }
+   ]
+  }
+ },
+ {
+  "args": {
+   "claim_id": "F-0217"
+  },
+  "response": {
+   "attachments": [
+    {
+     "id": "F-0217-A1",
+     "type": "photo",
+     "text": "",
+     "image_ref": "img://F-0217"
+    },
+    {
+     "id": "F-0217-Q1",
+     "type": "quote",
+     "text": "Quote total 1046 €",
+     "image_ref": null
+    }
+   ]
+  }
+ },
+ {
+  "args": {
+   "claim_id": "F-0218"
+  },
+  "response": {
+   "attachments": [
+    {
+     "id": "F-0218-A1",
+     "type": "photo",
+     "text": "",
+     "image_ref": "img://F-0218"
+    },
+    {
+     "id": "F-0218-Q1",
+     "type": "quote",
+     "text": "Quote total 1034 €",
+     "image_ref": null
+    }
+   ]
+  }
+ },
+ {
+  "args": {
+   "claim_id": "F-0219"
+  },
+  "response": {
+   "attachments": [
+    {
+     "id": "F-0219-A1",
+     "type": "photo",
+     "text": "",
+     "image_ref": "img://F-0219"
+    },
+    {
+     "id": "F-0219-Q1",
+     "type": "quote",
+     "text": "Quote total 202 €",
+     "image_ref": null
+    }
+   ]
+  }
+ },
+ {
+  "args": {
+   "claim_id": "F-0220"
+  },
+  "response": {
+   "attachments": [
+    {
+     "id": "F-0220-A1",
+     "type": "photo",
+     "text": "",
+     "image_ref": "img://F-0220"
+    },
+    {
+     "id": "F-0220-Q1",
+     "type": "quote",
+     "text": "Quote total 1716 €",
+     "image_ref": null
+    }
+   ]
+  }
+ },
+ {
+  "args": {
+   "claim_id": "F-0221"
+  },
+  "response": {
+   "attachments": [
+    {
+     "id": "F-0221-A1",
+     "type": "photo",
+     "text": "",
+     "image_ref": "img://F-0221"
+    },
+    {
+     "id": "F-0221-Q1",
+     "type": "quote",
+     "text": "Quote total 1330 €",
+     "image_ref": null
+    }
+   ]
+  }
+ },
+ {
+  "args": {
+   "claim_id": "F-0222"
+  },
+  "response": {
+   "attachments": [
+    {
+     "id": "F-0222-A1",
+     "type": "photo",
+     "text": "",
+     "image_ref": "img://F-0222"
+    },
+    {
+     "id": "F-0222-Q1",
+     "type": "quote",
+     "text": "Quote total 1113 €",
+     "image_ref": null
+    }
+   ]
+  }
+ },
+ {
+  "args": {
+   "claim_id": "F-0223"
+  },
+  "response": {
+   "attachments": [
+    {
+     "id": "F-0223-A1",
+     "type": "photo",
+     "text": "",
+     "image_ref": "img://F-0223"
+    },
+    {
+     "id": "F-0223-Q1",
+     "type": "quote",
+     "text": "Quote total 719 €",
+     "image_ref": null
+    }
+   ]
+  }
+ },
+ {
+  "args": {
+   "claim_id": "F-0224"
+  },
+  "response": {
+   "attachments": [
+    {
+     "id": "F-0224-A1",
+     "type": "photo",
+     "text": "",
+     "image_ref": "img://F-0224"
+    },
+    {
+     "id": "F-0224-Q1",
+     "type": "quote",
+     "text": "Quote total 1450 €",
+     "image_ref": null
+    }
+   ]
+  }
+ },
+ {
+  "args": {
+   "claim_id": "F-0225"
+  },
+  "response": {
+   "attachments": [
+    {
+     "id": "F-0225-A1",
+     "type": "photo",
+     "text": "",
+     "image_ref": "img://F-0225"
+    },
+    {
+     "id": "F-0225-Q1",
+     "type": "quote",
+     "text": "Quote total 862 €",
+     "image_ref": null
+    }
+   ]
+  }
+ },
+ {
+  "args": {
+   "claim_id": "F-0226"
+  },
+  "response": {
+   "attachments": [
+    {
+     "id": "F-0226-A1",
+     "type": "photo",
+     "text": "",
+     "image_ref": "img://F-0226"
+    },
+    {
+     "id": "F-0226-Q1",
+     "type": "quote",
+     "text": "Quote total 1522 €",
+     "image_ref": null
+    }
+   ]
+  }
+ },
+ {
+  "args": {
+   "claim_id": "F-0227"
+  },
+  "response": {
+   "attachments": [
+    {
+     "id": "F-0227-A1",
+     "type": "photo",
+     "text": "",
+     "image_ref": "img://F-0227"
+    },
+    {
+     "id": "F-0227-Q1",
+     "type": "quote",
+     "text": "Quote total 825 €",
+     "image_ref": null
+    }
+   ]
+  }
+ },
+ {
+  "args": {
+   "claim_id": "F-0228"
+  },
+  "response": {
+   "attachments": [
+    {
+     "id": "F-0228-A1",
+     "type": "photo",
+     "text": "",
+     "image_ref": "img://F-0228"
+    },
+    {
+     "id": "F-0228-Q1",
+     "type": "quote",
+     "text": "Quote total 740 €",
+     "image_ref": null
+    }
+   ]
+  }
+ },
+ {
+  "args": {
+   "claim_id": "F-0229"
+  },
+  "response": {
+   "attachments": [
+    {
+     "id": "F-0229-A1",
+     "type": "photo",
+     "text": "",
+     "image_ref": "img://F-0229"
+    },
+    {
+     "id": "F-0229-Q1",
+     "type": "quote",
+     "text": "Quote total 1081 €",
+     "image_ref": null
+    }
+   ]
+  }
+ },
+ {
+  "args": {
+   "claim_id": "F-0230"
+  },
+  "response": {
+   "attachments": [
+    {
+     "id": "F-0230-A1",
+     "type": "photo",
+     "text": "",
+     "image_ref": "img://F-0230"
+    },
+    {
+     "id": "F-0230-Q1",
+     "type": "quote",
+     "text": "Quote total 812 €",
+     "image_ref": null
+    }
+   ]
+  }
+ },
+ {
+  "args": {
+   "claim_id": "F-0231"
+  },
+  "response": {
+   "attachments": [
+    {
+     "id": "F-0231-A1",
+     "type": "photo",
+     "text": "",
+     "image_ref": "img://F-0231"
+    },
+    {
+     "id": "F-0231-Q1",
+     "type": "quote",
+     "text": "Quote total 5215 €",
+     "image_ref": null
+    }
+   ]
+  }
+ },
+ {
+  "args": {
+   "claim_id": "F-0232"
+  },
+  "response": {
+   "attachments": [
+    {
+     "id": "F-0232-A1",
+     "type": "photo",
+     "text": "",
+     "image_ref": "img://F-0232"
+    },
+    {
+     "id": "F-0232-Q1",
+     "type": "quote",
+     "text": "Quote total 4385 €",
+     "image_ref": null
+    }
+   ]
+  }
+ },
+ {
+  "args": {
+   "claim_id": "F-0233"
+  },
+  "response": {
+   "attachments": [
+    {
+     "id": "F-0233-A1",
+     "type": "photo",
+     "text": "",
+     "image_ref": "img://F-0233"
+    },
+    {
+     "id": "F-0233-Q1",
+     "type": "quote",
+     "text": "Quote total 5083 €",
+     "image_ref": null
+    }
+   ]
+  }
+ },
+ {
+  "args": {
+   "claim_id": "F-0234"
+  },
+  "response": {
+   "attachments": [
+    {
+     "id": "F-0234-A1",
+     "type": "photo",
+     "text": "",
+     "image_ref": "img://F-0234"
+    },
+    {
+     "id": "F-0234-Q1",
+     "type": "quote",
+     "text": "Quote total 2667 €",
+     "image_ref": null
+    }
+   ]
+  }
+ },
+ {
+  "args": {
+   "claim_id": "F-0235"
+  },
+  "response": {
+   "attachments": [
+    {
+     "id": "F-0235-A1",
+     "type": "photo",
+     "text": "",
+     "image_ref": "img://F-0235"
+    },
+    {
+     "id": "F-0235-Q1",
+     "type": "quote",
+     "text": "Quote total 3359 €",
+     "image_ref": null
+    }
+   ]
+  }
+ },
+ {
+  "args": {
+   "claim_id": "F-0236"
+  },
+  "response": {
+   "attachments": [
+    {
+     "id": "F-0236-A1",
+     "type": "photo",
+     "text": "",
+     "image_ref": "img://F-0236"
+    },
+    {
+     "id": "F-0236-Q1",
+     "type": "quote",
+     "text": "Quote total 1994 €",
+     "image_ref": null
+    }
+   ]
+  }
+ },
+ {
+  "args": {
+   "claim_id": "F-0237"
+  },
+  "response": {
+   "attachments": [
+    {
+     "id": "F-0237-A1",
+     "type": "photo",
+     "text": "",
+     "image_ref": "img://F-0237"
+    },
+    {
+     "id": "F-0237-Q1",
+     "type": "quote",
+     "text": "Quote total 2297 €",
+     "image_ref": null
+    }
+   ]
+  }
+ },
+ {
+  "args": {
+   "claim_id": "F-0238"
+  },
+  "response": {
+   "attachments": [
+    {
+     "id": "F-0238-A1",
+     "type": "photo",
+     "text": "",
+     "image_ref": "img://F-0238"
+    },
+    {
+     "id": "F-0238-Q1",
+     "type": "quote",
+     "text": "Quote total 5524 €",
+     "image_ref": null
+    }
+   ]
+  }
+ },
+ {
+  "args": {
+   "claim_id": "F-0239"
+  },
+  "response": {
+   "attachments": [
+    {
+     "id": "F-0239-A1",
+     "type": "photo",
+     "text": "",
+     "image_ref": "img://F-0239"
+    },
+    {
+     "id": "F-0239-Q1",
+     "type": "quote",
+     "text": "Quote total 1929 €",
+     "image_ref": null
+    }
+   ]
+  }
+ },
+ {
+  "args": {
+   "claim_id": "F-0240"
+  },
+  "response": {
+   "attachments": [
+    {
+     "id": "F-0240-A1",
+     "type": "photo",
+     "text": "",
+     "image_ref": "img://F-0240"
+    },
+    {
+     "id": "F-0240-Q1",
+     "type": "quote",
+     "text": "Quote total 5082 €",
+     "image_ref": null
+    }
+   ]
+  }
+ },
+ {
+  "args": {
+   "claim_id": "F-0241"
+  },
+  "response": {
+   "attachments": [
+    {
+     "id": "F-0241-A1",
+     "type": "photo",
+     "text": "",
+     "image_ref": "img://F-0241"
+    },
+    {
+     "id": "F-0241-Q1",
+     "type": "quote",
+     "text": "Quote total 4403 €",
+     "image_ref": null
+    }
+   ]
+  }
+ },
+ {
+  "args": {
+   "claim_id": "F-0242"
+  },
+  "response": {
+   "attachments": [
+    {
+     "id": "F-0242-A1",
+     "type": "photo",
+     "text": "",
+     "image_ref": "img://F-0242"
+    },
+    {
+     "id": "F-0242-Q1",
+     "type": "quote",
+     "text": "Quote total 4741 €",
+     "image_ref": null
+    }
+   ]
+  }
+ },
+ {
+  "args": {
+   "claim_id": "F-0243"
+  },
+  "response": {
+   "attachments": [
+    {
+     "id": "F-0243-A1",
+     "type": "photo",
+     "text": "",
+     "image_ref": "img://F-0243"
+    },
+    {
+     "id": "F-0243-Q1",
+     "type": "quote",
+     "text": "Quote total 2561 €",
+     "image_ref": null
+    }
+   ]
+  }
+ },
+ {
+  "args": {
+   "claim_id": "F-0244"
+  },
+  "response": {
+   "attachments": [
+    {
+     "id": "F-0244-A1",
+     "type": "photo",
+     "text": "",
+     "image_ref": "img://F-0244"
+    },
+    {
+     "id": "F-0244-Q1",
+     "type": "quote",
+     "text": "Quote total 1571 €",
+     "image_ref": null
+    }
+   ]
+  }
+ },
+ {
+  "args": {
+   "claim_id": "F-0245"
+  },
+  "response": {
+   "attachments": [
+    {
+     "id": "F-0245-A1",
+     "type": "photo",
+     "text": "",
+     "image_ref": "img://F-0245"
+    },
+    {
+     "id": "F-0245-Q1",
+     "type": "quote",
+     "text": "Quote total 3784 €",
+     "image_ref": null
+    }
+   ]
+  }
+ },
+ {
+  "args": {
+   "claim_id": "F-0246"
+  },
+  "response": {
+   "attachments": [
+    {
+     "id": "F-0246-A1",
+     "type": "photo",
+     "text": "",
+     "image_ref": "img://F-0246"
+    },
+    {
+     "id": "F-0246-Q1",
+     "type": "quote",
+     "text": "Quote total 601 €",
+     "image_ref": null
+    }
+   ]
+  }
+ },
+ {
+  "args": {
+   "claim_id": "F-0247"
+  },
+  "response": {
+   "attachments": [
+    {
+     "id": "F-0247-A1",
+     "type": "photo",
+     "text": "",
+     "image_ref": "img://F-0247"
+    },
+    {
+     "id": "F-0247-Q1",
+     "type": "quote",
+     "text": "Quote total 752 €",
+     "image_ref": null
+    }
+   ]
+  }
+ },
+ {
+  "args": {
+   "claim_id": "F-0248"
+  },
+  "response": {
+   "attachments": [
+    {
+     "id": "F-0248-A1",
+     "type": "photo",
+     "text": "",
+     "image_ref": "img://F-0248"
+    },
+    {
+     "id": "F-0248-Q1",
+     "type": "quote",
+     "text": "Quote total 1951 €",
+     "image_ref": null
+    }
+   ]
+  }
+ },
+ {
+  "args": {
+   "claim_id": "F-0249"
+  },
+  "response": {
+   "attachments": [
+    {
+     "id": "F-0249-A1",
+     "type": "photo",
+     "text": "",
+     "image_ref": "img://F-0249"
+    },
+    {
+     "id": "F-0249-Q1",
+     "type": "quote",
+     "text": "Quote total 904 €",
+     "image_ref": null
+    }
+   ]
+  }
+ },
+ {
+  "args": {
+   "claim_id": "F-0250"
+  },
+  "response": {
+   "attachments": [
+    {
+     "id": "F-0250-A1",
+     "type": "photo",
+     "text": "",
+     "image_ref": "img://F-0250"
+    },
+    {
+     "id": "F-0250-Q1",
+     "type": "quote",
+     "text": "Quote total 1591 €",
+     "image_ref": null
+    }
+   ]
+  }
+ },
+ {
+  "args": {
+   "claim_id": "F-0251"
+  },
+  "response": {
+   "attachments": [
+    {
+     "id": "F-0251-A1",
+     "type": "photo",
+     "text": "",
+     "image_ref": "img://F-0251"
+    },
+    {
+     "id": "F-0251-Q1",
+     "type": "quote",
+     "text": "Quote total 1730 €",
+     "image_ref": null
+    }
+   ]
+  }
+ },
+ {
+  "args": {
+   "claim_id": "F-0252"
+  },
+  "response": {
+   "attachments": [
+    {
+     "id": "F-0252-A1",
+     "type": "photo",
+     "text": "",
+     "image_ref": "img://F-0252"
+    },
+    {
+     "id": "F-0252-Q1",
+     "type": "quote",
+     "text": "Quote total 1532 €",
+     "image_ref": null
+    }
+   ]
+  }
+ },
+ {
+  "args": {
+   "claim_id": "F-0253"
+  },
+  "response": {
+   "attachments": [
+    {
+     "id": "F-0253-A1",
+     "type": "photo",
+     "text": "",
+     "image_ref": "img://F-0253"
+    },
+    {
+     "id": "F-0253-Q1",
+     "type": "quote",
+     "text": "Quote total 986 €",
+     "image_ref": null
+    }
+   ]
+  }
+ },
+ {
+  "args": {
+   "claim_id": "F-0254"
+  },
+  "response": {
+   "attachments": [
+    {
+     "id": "F-0254-A1",
+     "type": "photo",
+     "text": "",
+     "image_ref": "img://F-0254"
+    },
+    {
+     "id": "F-0254-Q1",
+     "type": "quote",
+     "text": "Quote total 1771 €",
+     "image_ref": null
+    }
+   ]
+  }
+ },
+ {
+  "args": {
+   "claim_id": "F-0255"
+  },
+  "response": {
+   "attachments": [
+    {
+     "id": "F-0255-A1",
+     "type": "photo",
+     "text": "",
+     "image_ref": "img://F-0255"
+    },
+    {
+     "id": "F-0255-Q1",
+     "type": "quote",
+     "text": "Quote total 2353 €",
+     "image_ref": null
+    }
+   ]
+  }
+ },
+ {
+  "args": {
+   "claim_id": "F-0256"
+  },
+  "response": {
+   "attachments": [
+    {
+     "id": "F-0256-A1",
+     "type": "photo",
+     "text": "",
+     "image_ref": "img://F-0256"
+    },
+    {
+     "id": "F-0256-Q1",
+     "type": "quote",
+     "text": "Quote total 1251 €",
+     "image_ref": null
+    }
+   ]
+  }
+ },
+ {
+  "args": {
+   "claim_id": "F-0257"
+  },
+  "response": {
+   "attachments": [
+    {
+     "id": "F-0257-A1",
+     "type": "photo",
+     "text": "",
+     "image_ref": "img://F-0257"
+    },
+    {
+     "id": "F-0257-Q1",
+     "type": "quote",
+     "text": "Quote total 2044 €",
+     "image_ref": null
+    }
+   ]
+  }
+ },
+ {
+  "args": {
+   "claim_id": "F-0258"
+  },
+  "response": {
+   "attachments": [
+    {
+     "id": "F-0258-A1",
+     "type": "photo",
+     "text": "",
+     "image_ref": "img://F-0258"
+    },
+    {
+     "id": "F-0258-Q1",
+     "type": "quote",
+     "text": "Quote total 1959 €",
+     "image_ref": null
+    }
+   ]
+  }
+ },
+ {
+  "args": {
+   "claim_id": "F-0259"
+  },
+  "response": {
+   "attachments": [
+    {
+     "id": "F-0259-A1",
+     "type": "photo",
+     "text": "",
+     "image_ref": "img://F-0259"
+    },
+    {
+     "id": "F-0259-Q1",
+     "type": "quote",
+     "text": "Quote total 1614 €",
+     "image_ref": null
+    }
+   ]
+  }
+ },
+ {
+  "args": {
+   "claim_id": "F-0260"
+  },
+  "response": {
+   "attachments": [
+    {
+     "id": "F-0260-A1",
+     "type": "photo",
+     "text": "",
+     "image_ref": "img://F-0260"
+    },
+    {
+     "id": "F-0260-Q1",
+     "type": "quote",
+     "text": "Quote total 1628 €",
+     "image_ref": null
+    }
+   ]
+  }
+ },
+ {
+  "default": true,
+  "response": {
+   "attachments": []
+  }
+ }
 ]
