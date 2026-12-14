@@ -10,6 +10,9 @@ The path is a structured reading of three sources. Step guides paraphrase them; 
 | S4 | Anthropic, *Building effective agents* (2024) | Workflow vs agent patterns referenced in step 03 |
 | S6 | Claude Hub, *Des idées aux agents IA : la méthode Anthropic*, https://www.claudehub.fr/veille/des-idees-aux-agents-ia-methode-anthropic/ | French terminology; reading of Redirect / Backlog and the quadrant labels of the technical × commercial grid |
 | S7 | Anthropic Partners, *Claude FDE learning path* (Skilljar), https://anthropic-partners.skilljar.com/path/claude-fde | Training path for FDEs (platform, Claude Code, MCP, Agent Skills, Delivery Methodology, enterprise adoption); recommended onboarding |
+| S8 | Shashikant (DevWithData), *What a Forward Deployed Engineer actually does*, applied AI career map, Dec 2026 (infographic, built from Palantir's engineering blog and OpenAI and Anthropic FDE job pages) | FDE vs solutions engineer vs ML engineer, competency families (build, ship, client, learn), one-deployment loop with first eval and feedback to product, three misconceptions, how to prepare → `docs/fde-role.md` |
+| S9 | *Atlas AI FDE: complete architecture diagram* (shared diagram, author not stated) | Layers of a production RAG and agent system (guardrails in and out, ingestion, vector index, HITL approvals, observability), made vendor-neutral → `docs/reference-architecture.md` |
+| S10 | *LLM Eval Metrics Map* (shared infographic, author not stated) | Metrics per layer (retrieval, generation, safety, agent behaviour, operations) with code / model / human graders; pick 4–6, score by layer, calibrate judges, report by slice → `docs/eval-metrics-map.md` |
 | S5 | Agent Skills specification, https://agentskills.io/specification | Skill packaging format used for every skill |
 
 ## Mapping
