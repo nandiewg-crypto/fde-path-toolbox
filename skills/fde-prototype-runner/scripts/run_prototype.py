@@ -191,6 +191,26 @@ class GeminiProvider(Provider):
 PROVIDERS = {"replay": ReplayProvider, "anthropic": AnthropicProvider, "openai": OpenAIProvider, "gemini": GeminiProvider}
 
 
+MASKS = {"email": re.compile(r"[\w.+-]+@[\w-]+\.[\w.]+"), "phone": re.compile(r"(?<!\w)\+?\d[\d .-]{8,}\d(?!\w)"),
+         "iban": re.compile(r"\b[A-Z]{2}\d{2}[A-Z0-9]{11,30}\b")}
+
+
+def apply_output_guardrails(spec, step_id, out):
+    """Code output guardrails (reference architecture, layer 4b): mask patterns in declared fields. Returns events."""
+    events = []
+    for g in spec.get("output_guardrails") or []:
+        if step_id not in (g.get("steps") or []):
+            continue
+        n = 0
+        for field in g.get("fields") or []:
+            if isinstance(out.get(field), str):
+                for kind in g.get("mask") or []:
+                    out[field], k = MASKS[kind].subn("[masked]", out[field])
+                    n += k
+        events.append({"type": "guardrail", "step": step_id, "guardrail": g.get("id"), "masked": n})
+    return events
+
+
 def parse_json(text):
     m = re.search(r"\{.*\}", text or "", re.S)
     if not m:
@@ -220,9 +240,11 @@ async def run_case(case, spec, prompts, hooks, tools, provider):
                 for k in usage:
                     usage_total[k] += usage[k]
                 out = parse_json(text)
+                guard_events = apply_output_guardrails(spec, sid, out)
                 missing = [f for f in (st.get("output_schema") or {}) if f not in out]
                 tools.events.append({"type": "agent_step", "step": sid, "model": model, "output": out, "usage": usage,
                                      "missing_fields": missing})
+                tools.events.extend(guard_events)
                 state[sid] = out
                 if missing:
                     status = f"invalid output at {sid}"
@@ -257,6 +279,8 @@ def trace_md(r):
                 L.append(f"  - _Reasons_: {reasons}")
             if e["missing_fields"]:
                 L.append(f"  - ❌ missing fields: {e['missing_fields']}")
+        elif e["type"] == "guardrail" and e.get("masked"):
+            L.append(f"- 🛡️ **{e['step']}** output guardrail {e['guardrail']}: {e['masked']} value(s) masked")
         elif e["type"] == "pending_review":
             L.append(f"- 👤 **{e['step']}** pending review by {e.get('reviewer')}")
         elif e["type"] == "error":

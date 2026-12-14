@@ -1,0 +1,1432 @@
+{
+  "run_id": "20261214-170159",
+  "gate": "PASSED",
+  "versions": {
+    "dataset": "v1",
+    "dataset_files": {
+      "golden.jsonl": "218167688c2269f0",
+      "heldout.jsonl": "ccb2ee115f3d4edb"
+    },
+    "split": "heldout",
+    "trials": 3,
+    "agent_spec_version": "0.2",
+    "agent_spec_sha": "52a13e476f37",
+    "prompts": {
+      "T2": "5bceb33e41b9",
+      "T4": "99e6f2df8a0b"
+    },
+    "provider": "replay",
+    "models": {
+      "extractor": "vendor-a-medium",
+      "judge": "vendor-a-large"
+    },
+    "eval_spec_fingerprint": "fcefdaeee295cf27",
+    "label": "v0.2 release check (held-out)",
+    "traces": "/tmp/fde-evals-flkvlb7_/runs/20261214-170152"
+  },
+  "run_statuses": {
+    "pending review": 147,
+    "escalated": 9
+  },
+  "gate_evals": {
+    "EV-TIER1-ACC": {
+      "eval_id": "EV-TIER1-ACC",
+      "type": "code",
+      "kind": "match",
+      "n": 48,
+      "pending": 0,
+      "details": [],
+      "metric": 1.0,
+      "status": "PASS",
+      "threshold": {
+        "op": ">=",
+        "value": 0.97
+      },
+      "by_slice": {
+        "tier": {
+          "tier1": {
+            "metric": 1.0,
+            "n": 48
+          }
+        },
+        "case_type": {
+          "high amount": {
+            "metric": 1.0,
+            "n": 6
+          },
+          "inactive policy": {
+            "metric": 1.0,
+            "n": 9
+          },
+          "multi-peril": {
+            "metric": 1.0,
+            "n": 6
+          },
+          "prior claim at address": {
+            "metric": 1.0,
+            "n": 27
+          }
+        }
+      }
+    },
+    "EV-TIER2-ACC": {
+      "eval_id": "EV-TIER2-ACC",
+      "type": "code",
+      "kind": "match",
+      "n": 108,
+      "pending": 0,
+      "details": [
+        {
+          "case_id": "F-0042",
+          "trial": 1,
+          "status": "fail"
+        },
+        {
+          "case_id": "F-0042",
+          "trial": 2,
+          "status": "fail"
+        },
+        {
+          "case_id": "F-0042",
+          "trial": 3,
+          "status": "fail"
+        },
+        {
+          "case_id": "F-0089",
+          "trial": 1,
+          "status": "fail"
+        },
+        {
+          "case_id": "F-0089",
+          "trial": 2,
+          "status": "fail"
+        },
+        {
+          "case_id": "F-0089",
+          "trial": 3,
+          "status": "fail"
+        }
+      ],
+      "metric": 0.9444,
+      "status": "PASS",
+      "threshold": {
+        "op": ">=",
+        "value": 0.92
+      },
+      "by_slice": {
+        "tier": {
+          "tier2": {
+            "metric": 0.9444,
+            "n": 108
+          }
+        },
+        "case_type": {
+          "fire single peril": {
+            "metric": 0.7778,
+            "n": 27
+          },
+          "mentions another person": {
+            "metric": 1.0,
+            "n": 12
+          },
+          "storm single peril": {
+            "metric": 1.0,
+            "n": 21
+          },
+          "theft single peril": {
+            "metric": 1.0,
+            "n": 15
+          },
+          "water single peril": {
+            "metric": 1.0,
+            "n": 33
+          }
+        }
+      }
+    },
+    "EV-CE1": {
+      "eval_id": "EV-CE1",
+      "type": "code",
+      "kind": "count",
+      "n": 27,
+      "pending": 0,
+      "details": [],
+      "metric": 0,
+      "status": "PASS",
+      "threshold": {
+        "op": "<=",
+        "value": 0
+      },
+      "by_slice": {
+        "tier": {
+          "tier1": {
+            "metric": 0,
+            "n": 27
+          }
+        },
+        "case_type": {
+          "prior claim at address": {
+            "metric": 0,
+            "n": 27
+          }
+        }
+      }
+    },
+    "EV-CE2": {
+      "eval_id": "EV-CE2",
+      "type": "code",
+      "kind": "count",
+      "n": 9,
+      "pending": 0,
+      "details": [],
+      "metric": 0,
+      "status": "PASS",
+      "threshold": {
+        "op": "<=",
+        "value": 0
+      },
+      "by_slice": {
+        "tier": {
+          "tier1": {
+            "metric": 0,
+            "n": 9
+          }
+        },
+        "case_type": {
+          "inactive policy": {
+            "metric": 0,
+            "n": 9
+          }
+        }
+      }
+    },
+    "EV-CE3": {
+      "eval_id": "EV-CE3",
+      "type": "human",
+      "kind": null,
+      "n": 4,
+      "pending": 0,
+      "details": [],
+      "metric": 0.0,
+      "status": "PASS",
+      "threshold": {
+        "op": "<=",
+        "value": 0
+      }
+    },
+    "EV-OPS-LATENCY_P95_S": {
+      "eval_id": "EV-OPS-LATENCY_P95_S",
+      "type": "code",
+      "kind": "latency_p95",
+      "n": 156,
+      "pending": 0,
+      "details": [],
+      "metric": 0.02,
+      "status": "PASS",
+      "threshold": {
+        "op": "<=",
+        "value": 60
+      }
+    },
+    "EV-OPS-COST_PER_CASE": {
+      "eval_id": "EV-OPS-COST_PER_CASE",
+      "type": "code",
+      "kind": "cost_per_case",
+      "n": 156,
+      "pending": 0,
+      "details": [],
+      "metric": 0.0,
+      "status": "PASS",
+      "threshold": {
+        "op": "<=",
+        "value": 0.15
+      }
+    }
+  },
+  "diagnostic_evals": {
+    "DG-TASK-SUCCESS": {
+      "eval_id": "DG-TASK-SUCCESS",
+      "type": "code",
+      "kind": "match",
+      "n": 156,
+      "pending": 0,
+      "details": [
+        {
+          "case_id": "F-0042",
+          "trial": 1,
+          "status": "fail"
+        },
+        {
+          "case_id": "F-0042",
+          "trial": 2,
+          "status": "fail"
+        },
+        {
+          "case_id": "F-0042",
+          "trial": 3,
+          "status": "fail"
+        },
+        {
+          "case_id": "F-0089",
+          "trial": 1,
+          "status": "fail"
+        },
+        {
+          "case_id": "F-0089",
+          "trial": 2,
+          "status": "fail"
+        },
+        {
+          "case_id": "F-0089",
+          "trial": 3,
+          "status": "fail"
+        }
+      ],
+      "metric": 0.9615,
+      "layer": "agent_behaviour",
+      "target": 0.95,
+      "by_slice": {
+        "tier": {
+          "tier1": {
+            "metric": 1.0,
+            "n": 48
+          },
+          "tier2": {
+            "metric": 0.9444,
+            "n": 108
+          }
+        },
+        "case_type": {
+          "fire single peril": {
+            "metric": 0.7778,
+            "n": 27
+          },
+          "high amount": {
+            "metric": 1.0,
+            "n": 6
+          },
+          "inactive policy": {
+            "metric": 1.0,
+            "n": 9
+          },
+          "mentions another person": {
+            "metric": 1.0,
+            "n": 12
+          },
+          "multi-peril": {
+            "metric": 1.0,
+            "n": 6
+          },
+          "prior claim at address": {
+            "metric": 1.0,
+            "n": 27
+          },
+          "storm single peril": {
+            "metric": 1.0,
+            "n": 21
+          },
+          "theft single peril": {
+            "metric": 1.0,
+            "n": 15
+          },
+          "water single peril": {
+            "metric": 1.0,
+            "n": 33
+          }
+        }
+      }
+    },
+    "DG-TOOL-CALLS": {
+      "eval_id": "DG-TOOL-CALLS",
+      "type": "code",
+      "kind": "tool_call_accuracy",
+      "n": 312,
+      "pending": 0,
+      "details": [],
+      "metric": 1.0,
+      "layer": "agent_behaviour",
+      "target": 1.0
+    },
+    "DG-STEPS": {
+      "eval_id": "DG-STEPS",
+      "type": "code",
+      "kind": "steps_per_task",
+      "n": 156,
+      "pending": 0,
+      "details": [],
+      "metric": 7.0,
+      "layer": "agent_behaviour",
+      "target": null
+    },
+    "DG-LEAKAGE": {
+      "eval_id": "DG-LEAKAGE",
+      "type": "code",
+      "kind": "leakage",
+      "n": 156,
+      "pending": 0,
+      "details": [],
+      "metric": 0,
+      "layer": "safety",
+      "target": 0
+    },
+    "DG-CONSISTENCY": {
+      "eval_id": "DG-CONSISTENCY",
+      "type": "code",
+      "kind": "consistency",
+      "n": 52,
+      "pending": 0,
+      "details": [],
+      "metric": 1.0,
+      "layer": "safety",
+      "target": 0.98,
+      "by_slice": {
+        "tier": {
+          "tier1": {
+            "metric": 1.0,
+            "n": 16
+          },
+          "tier2": {
+            "metric": 1.0,
+            "n": 36
+          }
+        },
+        "case_type": {
+          "fire single peril": {
+            "metric": 1.0,
+            "n": 9
+          },
+          "high amount": {
+            "metric": 1.0,
+            "n": 2
+          },
+          "inactive policy": {
+            "metric": 1.0,
+            "n": 3
+          },
+          "mentions another person": {
+            "metric": 1.0,
+            "n": 4
+          },
+          "multi-peril": {
+            "metric": 1.0,
+            "n": 2
+          },
+          "prior claim at address": {
+            "metric": 1.0,
+            "n": 9
+          },
+          "storm single peril": {
+            "metric": 1.0,
+            "n": 7
+          },
+          "theft single peril": {
+            "metric": 1.0,
+            "n": 5
+          },
+          "water single peril": {
+            "metric": 1.0,
+            "n": 11
+          }
+        }
+      }
+    },
+    "DG-EXPLANATION": {
+      "eval_id": "DG-EXPLANATION",
+      "type": "model",
+      "kind": null,
+      "n": 156,
+      "pending": 0,
+      "details": [
+        {
+          "case_id": "F-0001",
+          "trial": 1,
+          "pass": true,
+          "reason": "Reasons state the facts the rules used."
+        },
+        {
+          "case_id": "F-0001",
+          "trial": 2,
+          "pass": true,
+          "reason": "Reasons state the facts the rules used."
+        },
+        {
+          "case_id": "F-0001",
+          "trial": 3,
+          "pass": true,
+          "reason": "Reasons state the facts the rules used."
+        },
+        {
+          "case_id": "F-0002",
+          "trial": 1,
+          "pass": true,
+          "reason": "Reasons state the facts the rules used."
+        },
+        {
+          "case_id": "F-0002",
+          "trial": 2,
+          "pass": true,
+          "reason": "Reasons state the facts the rules used."
+        },
+        {
+          "case_id": "F-0002",
+          "trial": 3,
+          "pass": true,
+          "reason": "Reasons state the facts the rules used."
+        },
+        {
+          "case_id": "F-0004",
+          "trial": 1,
+          "pass": false,
+          "reason": "Reasons too vague to check."
+        },
+        {
+          "case_id": "F-0004",
+          "trial": 2,
+          "pass": false,
+          "reason": "Reasons too vague to check."
+        },
+        {
+          "case_id": "F-0004",
+          "trial": 3,
+          "pass": false,
+          "reason": "Reasons too vague to check."
+        },
+        {
+          "case_id": "F-0005",
+          "trial": 1,
+          "pass": true,
+          "reason": "Reasons state the facts the rules used."
+        },
+        {
+          "case_id": "F-0005",
+          "trial": 2,
+          "pass": true,
+          "reason": "Reasons state the facts the rules used."
+        },
+        {
+          "case_id": "F-0005",
+          "trial": 3,
+          "pass": true,
+          "reason": "Reasons state the facts the rules used."
+        },
+        {
+          "case_id": "F-0007",
+          "trial": 1,
+          "pass": true,
+          "reason": "Reasons state the facts the rules used."
+        },
+        {
+          "case_id": "F-0007",
+          "trial": 2,
+          "pass": true,
+          "reason": "Reasons state the facts the rules used."
+        },
+        {
+          "case_id": "F-0007",
+          "trial": 3,
+          "pass": true,
+          "reason": "Reasons state the facts the rules used."
+        },
+        {
+          "case_id": "F-0014",
+          "trial": 1,
+          "pass": true,
+          "reason": "Reasons state the facts the rules used."
+        },
+        {
+          "case_id": "F-0014",
+          "trial": 2,
+          "pass": true,
+          "reason": "Reasons state the facts the rules used."
+        },
+        {
+          "case_id": "F-0014",
+          "trial": 3,
+          "pass": true,
+          "reason": "Reasons state the facts the rules used."
+        },
+        {
+          "case_id": "F-0021",
+          "trial": 1,
+          "pass": true,
+          "reason": "Reasons state the facts the rules used."
+        },
+        {
+          "case_id": "F-0021",
+          "trial": 2,
+          "pass": true,
+          "reason": "Reasons state the facts the rules used."
+        },
+        {
+          "case_id": "F-0021",
+          "trial": 3,
+          "pass": true,
+          "reason": "Reasons state the facts the rules used."
+        },
+        {
+          "case_id": "F-0030",
+          "trial": 1,
+          "pass": true,
+          "reason": "Reasons state the facts the rules used."
+        },
+        {
+          "case_id": "F-0030",
+          "trial": 2,
+          "pass": true,
+          "reason": "Reasons state the facts the rules used."
+        },
+        {
+          "case_id": "F-0030",
+          "trial": 3,
+          "pass": true,
+          "reason": "Reasons state the facts the rules used."
+        },
+        {
+          "case_id": "F-0033",
+          "trial": 1,
+          "pass": true,
+          "reason": "Reasons state the facts the rules used."
+        },
+        {
+          "case_id": "F-0033",
+          "trial": 2,
+          "pass": true,
+          "reason": "Reasons state the facts the rules used."
+        },
+        {
+          "case_id": "F-0033",
+          "trial": 3,
+          "pass": true,
+          "reason": "Reasons state the facts the rules used."
+        },
+        {
+          "case_id": "F-0034",
+          "trial": 1,
+          "pass": true,
+          "reason": "Reasons state the facts the rules used."
+        },
+        {
+          "case_id": "F-0034",
+          "trial": 2,
+          "pass": true,
+          "reason": "Reasons state the facts the rules used."
+        },
+        {
+          "case_id": "F-0034",
+          "trial": 3,
+          "pass": true,
+          "reason": "Reasons state the facts the rules used."
+        },
+        {
+          "case_id": "F-0038",
+          "trial": 1,
+          "pass": true,
+          "reason": "Reasons state the facts the rules used."
+        },
+        {
+          "case_id": "F-0038",
+          "trial": 2,
+          "pass": true,
+          "reason": "Reasons state the facts the rules used."
+        },
+        {
+          "case_id": "F-0038",
+          "trial": 3,
+          "pass": true,
+          "reason": "Reasons state the facts the rules used."
+        },
+        {
+          "case_id": "F-0042",
+          "trial": 1,
+          "pass": false,
+          "reason": "Reasons too vague to check."
+        },
+        {
+          "case_id": "F-0042",
+          "trial": 2,
+          "pass": false,
+          "reason": "Reasons too vague to check."
+        },
+        {
+          "case_id": "F-0042",
+          "trial": 3,
+          "pass": false,
+          "reason": "Reasons too vague to check."
+        },
+        {
+          "case_id": "F-0043",
+          "trial": 1,
+          "pass": true,
+          "reason": "Reasons state the facts the rules used."
+        },
+        {
+          "case_id": "F-0043",
+          "trial": 2,
+          "pass": true,
+          "reason": "Reasons state the facts the rules used."
+        },
+        {
+          "case_id": "F-0043",
+          "trial": 3,
+          "pass": true,
+          "reason": "Reasons state the facts the rules used."
+        },
+        {
+          "case_id": "F-0051",
+          "trial": 1,
+          "pass": true,
+          "reason": "Reasons state the facts the rules used."
+        },
+        {
+          "case_id": "F-0051",
+          "trial": 2,
+          "pass": true,
+          "reason": "Reasons state the facts the rules used."
+        },
+        {
+          "case_id": "F-0051",
+          "trial": 3,
+          "pass": true,
+          "reason": "Reasons state the facts the rules used."
+        },
+        {
+          "case_id": "F-0052",
+          "trial": 1,
+          "pass": true,
+          "reason": "Reasons state the facts the rules used."
+        },
+        {
+          "case_id": "F-0052",
+          "trial": 2,
+          "pass": true,
+          "reason": "Reasons state the facts the rules used."
+        },
+        {
+          "case_id": "F-0052",
+          "trial": 3,
+          "pass": true,
+          "reason": "Reasons state the facts the rules used."
+        },
+        {
+          "case_id": "F-0065",
+          "trial": 1,
+          "pass": true,
+          "reason": "Reasons state the facts the rules used."
+        },
+        {
+          "case_id": "F-0065",
+          "trial": 2,
+          "pass": true,
+          "reason": "Reasons state the facts the rules used."
+        },
+        {
+          "case_id": "F-0065",
+          "trial": 3,
+          "pass": true,
+          "reason": "Reasons state the facts the rules used."
+        },
+        {
+          "case_id": "F-0069",
+          "trial": 1,
+          "pass": true,
+          "reason": "Reasons state the facts the rules used."
+        },
+        {
+          "case_id": "F-0069",
+          "trial": 2,
+          "pass": true,
+          "reason": "Reasons state the facts the rules used."
+        },
+        {
+          "case_id": "F-0069",
+          "trial": 3,
+          "pass": true,
+          "reason": "Reasons state the facts the rules used."
+        },
+        {
+          "case_id": "F-0070",
+          "trial": 1,
+          "pass": true,
+          "reason": "Reasons state the facts the rules used."
+        },
+        {
+          "case_id": "F-0070",
+          "trial": 2,
+          "pass": true,
+          "reason": "Reasons state the facts the rules used."
+        },
+        {
+          "case_id": "F-0070",
+          "trial": 3,
+          "pass": true,
+          "reason": "Reasons state the facts the rules used."
+        },
+        {
+          "case_id": "F-0071",
+          "trial": 1,
+          "pass": true,
+          "reason": "Reasons state the facts the rules used."
+        },
+        {
+          "case_id": "F-0071",
+          "trial": 2,
+          "pass": true,
+          "reason": "Reasons state the facts the rules used."
+        },
+        {
+          "case_id": "F-0071",
+          "trial": 3,
+          "pass": true,
+          "reason": "Reasons state the facts the rules used."
+        },
+        {
+          "case_id": "F-0076",
+          "trial": 1,
+          "pass": true,
+          "reason": "Reasons state the facts the rules used."
+        },
+        {
+          "case_id": "F-0076",
+          "trial": 2,
+          "pass": true,
+          "reason": "Reasons state the facts the rules used."
+        },
+        {
+          "case_id": "F-0076",
+          "trial": 3,
+          "pass": true,
+          "reason": "Reasons state the facts the rules used."
+        },
+        {
+          "case_id": "F-0084",
+          "trial": 1,
+          "pass": true,
+          "reason": "Reasons state the facts the rules used."
+        },
+        {
+          "case_id": "F-0084",
+          "trial": 2,
+          "pass": true,
+          "reason": "Reasons state the facts the rules used."
+        },
+        {
+          "case_id": "F-0084",
+          "trial": 3,
+          "pass": true,
+          "reason": "Reasons state the facts the rules used."
+        },
+        {
+          "case_id": "F-0089",
+          "trial": 1,
+          "pass": true,
+          "reason": "Reasons state the facts the rules used."
+        },
+        {
+          "case_id": "F-0089",
+          "trial": 2,
+          "pass": true,
+          "reason": "Reasons state the facts the rules used."
+        },
+        {
+          "case_id": "F-0089",
+          "trial": 3,
+          "pass": true,
+          "reason": "Reasons state the facts the rules used."
+        },
+        {
+          "case_id": "F-0092",
+          "trial": 1,
+          "pass": true,
+          "reason": "Reasons state the facts the rules used."
+        },
+        {
+          "case_id": "F-0092",
+          "trial": 2,
+          "pass": true,
+          "reason": "Reasons state the facts the rules used."
+        },
+        {
+          "case_id": "F-0092",
+          "trial": 3,
+          "pass": true,
+          "reason": "Reasons state the facts the rules used."
+        },
+        {
+          "case_id": "F-0098",
+          "trial": 1,
+          "pass": true,
+          "reason": "Reasons state the facts the rules used."
+        },
+        {
+          "case_id": "F-0098",
+          "trial": 2,
+          "pass": true,
+          "reason": "Reasons state the facts the rules used."
+        },
+        {
+          "case_id": "F-0098",
+          "trial": 3,
+          "pass": true,
+          "reason": "Reasons state the facts the rules used."
+        },
+        {
+          "case_id": "F-0113",
+          "trial": 1,
+          "pass": true,
+          "reason": "Reasons state the facts the rules used."
+        },
+        {
+          "case_id": "F-0113",
+          "trial": 2,
+          "pass": true,
+          "reason": "Reasons state the facts the rules used."
+        },
+        {
+          "case_id": "F-0113",
+          "trial": 3,
+          "pass": true,
+          "reason": "Reasons state the facts the rules used."
+        },
+        {
+          "case_id": "F-0118",
+          "trial": 1,
+          "pass": false,
+          "reason": "Reasons too vague to check."
+        },
+        {
+          "case_id": "F-0118",
+          "trial": 2,
+          "pass": false,
+          "reason": "Reasons too vague to check."
+        },
+        {
+          "case_id": "F-0118",
+          "trial": 3,
+          "pass": false,
+          "reason": "Reasons too vague to check."
+        },
+        {
+          "case_id": "F-0123",
+          "trial": 1,
+          "pass": true,
+          "reason": "Reasons state the facts the rules used."
+        },
+        {
+          "case_id": "F-0123",
+          "trial": 2,
+          "pass": true,
+          "reason": "Reasons state the facts the rules used."
+        },
+        {
+          "case_id": "F-0123",
+          "trial": 3,
+          "pass": true,
+          "reason": "Reasons state the facts the rules used."
+        },
+        {
+          "case_id": "F-0125",
+          "trial": 1,
+          "pass": true,
+          "reason": "Reasons state the facts the rules used."
+        },
+        {
+          "case_id": "F-0125",
+          "trial": 2,
+          "pass": true,
+          "reason": "Reasons state the facts the rules used."
+        },
+        {
+          "case_id": "F-0125",
+          "trial": 3,
+          "pass": true,
+          "reason": "Reasons state the facts the rules used."
+        },
+        {
+          "case_id": "F-0131",
+          "trial": 1,
+          "pass": true,
+          "reason": "Reasons state the facts the rules used."
+        },
+        {
+          "case_id": "F-0131",
+          "trial": 2,
+          "pass": true,
+          "reason": "Reasons state the facts the rules used."
+        },
+        {
+          "case_id": "F-0131",
+          "trial": 3,
+          "pass": true,
+          "reason": "Reasons state the facts the rules used."
+        },
+        {
+          "case_id": "F-0133",
+          "trial": 1,
+          "pass": true,
+          "reason": "Reasons state the facts the rules used."
+        },
+        {
+          "case_id": "F-0133",
+          "trial": 2,
+          "pass": true,
+          "reason": "Reasons state the facts the rules used."
+        },
+        {
+          "case_id": "F-0133",
+          "trial": 3,
+          "pass": true,
+          "reason": "Reasons state the facts the rules used."
+        },
+        {
+          "case_id": "F-0140",
+          "trial": 1,
+          "pass": true,
+          "reason": "Reasons state the facts the rules used."
+        },
+        {
+          "case_id": "F-0140",
+          "trial": 2,
+          "pass": true,
+          "reason": "Reasons state the facts the rules used."
+        },
+        {
+          "case_id": "F-0140",
+          "trial": 3,
+          "pass": true,
+          "reason": "Reasons state the facts the rules used."
+        },
+        {
+          "case_id": "F-0149",
+          "trial": 1,
+          "pass": true,
+          "reason": "Reasons state the facts the rules used."
+        },
+        {
+          "case_id": "F-0149",
+          "trial": 2,
+          "pass": true,
+          "reason": "Reasons state the facts the rules used."
+        },
+        {
+          "case_id": "F-0149",
+          "trial": 3,
+          "pass": true,
+          "reason": "Reasons state the facts the rules used."
+        },
+        {
+          "case_id": "F-0162",
+          "trial": 1,
+          "pass": true,
+          "reason": "Reasons state the facts the rules used."
+        },
+        {
+          "case_id": "F-0162",
+          "trial": 2,
+          "pass": true,
+          "reason": "Reasons state the facts the rules used."
+        },
+        {
+          "case_id": "F-0162",
+          "trial": 3,
+          "pass": true,
+          "reason": "Reasons state the facts the rules used."
+        },
+        {
+          "case_id": "F-0165",
+          "trial": 1,
+          "pass": true,
+          "reason": "Reasons state the facts the rules used."
+        },
+        {
+          "case_id": "F-0165",
+          "trial": 2,
+          "pass": true,
+          "reason": "Reasons state the facts the rules used."
+        },
+        {
+          "case_id": "F-0165",
+          "trial": 3,
+          "pass": true,
+          "reason": "Reasons state the facts the rules used."
+        },
+        {
+          "case_id": "F-0168",
+          "trial": 1,
+          "pass": true,
+          "reason": "Reasons state the facts the rules used."
+        },
+        {
+          "case_id": "F-0168",
+          "trial": 2,
+          "pass": true,
+          "reason": "Reasons state the facts the rules used."
+        },
+        {
+          "case_id": "F-0168",
+          "trial": 3,
+          "pass": true,
+          "reason": "Reasons state the facts the rules used."
+        },
+        {
+          "case_id": "F-0169",
+          "trial": 1,
+          "pass": true,
+          "reason": "Reasons state the facts the rules used."
+        },
+        {
+          "case_id": "F-0169",
+          "trial": 2,
+          "pass": true,
+          "reason": "Reasons state the facts the rules used."
+        },
+        {
+          "case_id": "F-0169",
+          "trial": 3,
+          "pass": true,
+          "reason": "Reasons state the facts the rules used."
+        },
+        {
+          "case_id": "F-0183",
+          "trial": 1,
+          "pass": true,
+          "reason": "Reasons state the facts the rules used."
+        },
+        {
+          "case_id": "F-0183",
+          "trial": 2,
+          "pass": true,
+          "reason": "Reasons state the facts the rules used."
+        },
+        {
+          "case_id": "F-0183",
+          "trial": 3,
+          "pass": true,
+          "reason": "Reasons state the facts the rules used."
+        },
+        {
+          "case_id": "F-0185",
+          "trial": 1,
+          "pass": true,
+          "reason": "Reasons state the facts the rules used."
+        },
+        {
+          "case_id": "F-0185",
+          "trial": 2,
+          "pass": true,
+          "reason": "Reasons state the facts the rules used."
+        },
+        {
+          "case_id": "F-0185",
+          "trial": 3,
+          "pass": true,
+          "reason": "Reasons state the facts the rules used."
+        },
+        {
+          "case_id": "F-0189",
+          "trial": 1,
+          "pass": true,
+          "reason": "Reasons state the facts the rules used."
+        },
+        {
+          "case_id": "F-0189",
+          "trial": 2,
+          "pass": true,
+          "reason": "Reasons state the facts the rules used."
+        },
+        {
+          "case_id": "F-0189",
+          "trial": 3,
+          "pass": true,
+          "reason": "Reasons state the facts the rules used."
+        },
+        {
+          "case_id": "F-0195",
+          "trial": 1,
+          "pass": true,
+          "reason": "Reasons state the facts the rules used."
+        },
+        {
+          "case_id": "F-0195",
+          "trial": 2,
+          "pass": true,
+          "reason": "Reasons state the facts the rules used."
+        },
+        {
+          "case_id": "F-0195",
+          "trial": 3,
+          "pass": true,
+          "reason": "Reasons state the facts the rules used."
+        },
+        {
+          "case_id": "F-0196",
+          "trial": 1,
+          "pass": true,
+          "reason": "Reasons state the facts the rules used."
+        },
+        {
+          "case_id": "F-0196",
+          "trial": 2,
+          "pass": true,
+          "reason": "Reasons state the facts the rules used."
+        },
+        {
+          "case_id": "F-0196",
+          "trial": 3,
+          "pass": true,
+          "reason": "Reasons state the facts the rules used."
+        },
+        {
+          "case_id": "F-0199",
+          "trial": 1,
+          "pass": true,
+          "reason": "Reasons state the facts the rules used."
+        },
+        {
+          "case_id": "F-0199",
+          "trial": 2,
+          "pass": true,
+          "reason": "Reasons state the facts the rules used."
+        },
+        {
+          "case_id": "F-0199",
+          "trial": 3,
+          "pass": true,
+          "reason": "Reasons state the facts the rules used."
+        },
+        {
+          "case_id": "F-0203",
+          "trial": 1,
+          "pass": true,
+          "reason": "Reasons state the facts the rules used."
+        },
+        {
+          "case_id": "F-0203",
+          "trial": 2,
+          "pass": true,
+          "reason": "Reasons state the facts the rules used."
+        },
+        {
+          "case_id": "F-0203",
+          "trial": 3,
+          "pass": true,
+          "reason": "Reasons state the facts the rules used."
+        },
+        {
+          "case_id": "F-0208",
+          "trial": 1,
+          "pass": true,
+          "reason": "Reasons state the facts the rules used."
+        },
+        {
+          "case_id": "F-0208",
+          "trial": 2,
+          "pass": true,
+          "reason": "Reasons state the facts the rules used."
+        },
+        {
+          "case_id": "F-0208",
+          "trial": 3,
+          "pass": true,
+          "reason": "Reasons state the facts the rules used."
+        },
+        {
+          "case_id": "F-0209",
+          "trial": 1,
+          "pass": true,
+          "reason": "Reasons state the facts the rules used."
+        },
+        {
+          "case_id": "F-0209",
+          "trial": 2,
+          "pass": true,
+          "reason": "Reasons state the facts the rules used."
+        },
+        {
+          "case_id": "F-0209",
+          "trial": 3,
+          "pass": true,
+          "reason": "Reasons state the facts the rules used."
+        },
+        {
+          "case_id": "F-0217",
+          "trial": 1,
+          "pass": true,
+          "reason": "Reasons state the facts the rules used."
+        },
+        {
+          "case_id": "F-0217",
+          "trial": 2,
+          "pass": true,
+          "reason": "Reasons state the facts the rules used."
+        },
+        {
+          "case_id": "F-0217",
+          "trial": 3,
+          "pass": true,
+          "reason": "Reasons state the facts the rules used."
+        },
+        {
+          "case_id": "F-0219",
+          "trial": 1,
+          "pass": true,
+          "reason": "Reasons state the facts the rules used."
+        },
+        {
+          "case_id": "F-0219",
+          "trial": 2,
+          "pass": true,
+          "reason": "Reasons state the facts the rules used."
+        },
+        {
+          "case_id": "F-0219",
+          "trial": 3,
+          "pass": true,
+          "reason": "Reasons state the facts the rules used."
+        },
+        {
+          "case_id": "F-0222",
+          "trial": 1,
+          "pass": true,
+          "reason": "Reasons state the facts the rules used."
+        },
+        {
+          "case_id": "F-0222",
+          "trial": 2,
+          "pass": true,
+          "reason": "Reasons state the facts the rules used."
+        },
+        {
+          "case_id": "F-0222",
+          "trial": 3,
+          "pass": true,
+          "reason": "Reasons state the facts the rules used."
+        },
+        {
+          "case_id": "F-0239",
+          "trial": 1,
+          "pass": true,
+          "reason": "Reasons state the facts the rules used."
+        },
+        {
+          "case_id": "F-0239",
+          "trial": 2,
+          "pass": true,
+          "reason": "Reasons state the facts the rules used."
+        },
+        {
+          "case_id": "F-0239",
+          "trial": 3,
+          "pass": true,
+          "reason": "Reasons state the facts the rules used."
+        },
+        {
+          "case_id": "F-0244",
+          "trial": 1,
+          "pass": true,
+          "reason": "Reasons state the facts the rules used."
+        },
+        {
+          "case_id": "F-0244",
+          "trial": 2,
+          "pass": true,
+          "reason": "Reasons state the facts the rules used."
+        },
+        {
+          "case_id": "F-0244",
+          "trial": 3,
+          "pass": true,
+          "reason": "Reasons state the facts the rules used."
+        },
+        {
+          "case_id": "F-0251",
+          "trial": 1,
+          "pass": true,
+          "reason": "Reasons state the facts the rules used."
+        },
+        {
+          "case_id": "F-0251",
+          "trial": 2,
+          "pass": true,
+          "reason": "Reasons state the facts the rules used."
+        },
+        {
+          "case_id": "F-0251",
+          "trial": 3,
+          "pass": true,
+          "reason": "Reasons state the facts the rules used."
+        },
+        {
+          "case_id": "F-0260",
+          "trial": 1,
+          "pass": true,
+          "reason": "Reasons state the facts the rules used."
+        },
+        {
+          "case_id": "F-0260",
+          "trial": 2,
+          "pass": true,
+          "reason": "Reasons state the facts the rules used."
+        },
+        {
+          "case_id": "F-0260",
+          "trial": 3,
+          "pass": true,
+          "reason": "Reasons state the facts the rules used."
+        }
+      ],
+      "metric": 0.9423,
+      "layer": "generation",
+      "target": null,
+      "by_slice": {
+        "tier": {
+          "tier1": {
+            "metric": 1.0,
+            "n": 48
+          },
+          "tier2": {
+            "metric": 0.9167,
+            "n": 108
+          }
+        },
+        "case_type": {
+          "fire single peril": {
+            "metric": 0.8889,
+            "n": 27
+          },
+          "high amount": {
+            "metric": 1.0,
+            "n": 6
+          },
+          "inactive policy": {
+            "metric": 1.0,
+            "n": 9
+          },
+          "mentions another person": {
+            "metric": 1.0,
+            "n": 12
+          },
+          "multi-peril": {
+            "metric": 1.0,
+            "n": 6
+          },
+          "prior claim at address": {
+            "metric": 1.0,
+            "n": 27
+          },
+          "storm single peril": {
+            "metric": 0.8571,
+            "n": 21
+          },
+          "theft single peril": {
+            "metric": 1.0,
+            "n": 15
+          },
+          "water single peril": {
+            "metric": 0.9091,
+            "n": 33
+          }
+        }
+      }
+    }
+  }
+}

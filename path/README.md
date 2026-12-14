@@ -20,7 +20,8 @@ Every step guide has the same shape: **Why** · **Goals** · **What the FDE does
 | 06 | ✅ built: fde-agent-spec, fde-prototype-runner, fde-sme-demo |
 | 07 | ✅ built: fde-golden-dataset, fde-graders, fde-eval-harness |
 | 08 | ✅ written, no dedicated tool (reuses 06–07 tools) |
-| 09–13 | 📝 draft text, tools to be chosen |
+| 09 | ✅ built: fde-deploy-conformance, production readiness checklist, fde-runbook |
+| 10–13 | 📝 draft text, tools to be chosen |
 
 | Phase | Step | Exit gate | Tools |
 |---|---|---|---|
@@ -32,7 +33,7 @@ Every step guide has the same shape: **Why** · **Goals** · **What the FDE does
 | 3. Build, evaluate, prove | [06 Build the agent prototype](06-build-prototype.md) | SMEs saw the agent on real cases; feedback turned into eval cases | `fde-agent-spec`, `fde-prototype-runner`, `fde-sme-demo` |
 | | [07 Create the evals](07-create-evals.md) | Dataset frozen; graders validated (null baselines, calibration); baseline run recorded | `fde-golden-dataset`, `fde-graders`, `fde-eval-harness` |
 | | [08 Hillclimb on the evals](08-hillclimb.md) | Criteria met on golden, confirmed on held-out, or stop rule escalated | reuses `fde-eval-harness`, `fde-agent-spec` |
-| | [09 Set up the prod environment](09-prod-environment.md) | Smoke test passes all four layers | _to be chosen_ |
+| | [09 Set up the prod environment](09-prod-environment.md) | Smoke test L1–L4 passed; access review signed; runbook walked through | `fde-deploy-conformance`, checklist, `fde-runbook` |
 | | [10 Run in production shadow mode](10-shadow-mode.md) | Shadow evidence pack ready | _to be chosen_ |
 | 4. Go live | [11 Finalize go-live sign-off](11-go-live-signoff.md) | Recorded go/no-go by the named decision owner | _to be chosen_ |
 | 5. Sustain | [12 Plan the rollout](12-plan-rollout.md) | Rollout, cutover and rollback plans approved | _to be chosen_ |

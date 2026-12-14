@@ -1,0 +1,8 @@
+case_id,step,sme_role,verdict,sme_expected,rationale,ard_ref,severity,eval_id
+F-0008,,,,,,,,EV-TIER2-ACC
+F-0008,,,,,,,,DG-TASK-SUCCESS
+F-0023,,,,,,,,DG-EXPLANATION
+F-0061,,,,,,,,DG-EXPLANATION
+F-0080,,,,,,,,DG-EXPLANATION
+F-0099,,,,,,,,DG-EXPLANATION
+F-0137,,,,,,,,DG-EXPLANATION

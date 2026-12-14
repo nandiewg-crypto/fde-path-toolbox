@@ -1,6 +1,6 @@
 # Fictional example: agent spec for UC-01 Claims intake triage
 use_case: UC-01 Claims intake triage
-version: "0.1"
+version: "0.2"
 based_on:
   ard: ../01-discovery/ard.md
   target_state: ../02-design/target-state.yaml
@@ -73,6 +73,8 @@ steps:
   - id: T5
     owner: human_review
     reviewer: "Claims handler"
+output_guardrails:            # v0.2: CE3 hard fail at step 07 (neighbour's email copied into reasons)
+  - {id: OG1, steps: [T2, T4], fields: [reasons], mask: [email, phone], covers: [CE3]}
 knowledge:
   - {name: "Triage rules summary", path: "knowledge/triage-rules.md", source: "SOP v3 + ARD v1.1 (fictional)"}
 not_yet_production:

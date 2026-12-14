@@ -1,0 +1,52 @@
+# Deployment manifest: engagement/03-build/deploy/deployment.yaml (read by fde-deploy-conformance and fde-runbook).
+# Example values from the worked example; replace every value. Secrets only as references (env:, vault:).
+# Remote servers: {transport: http, url: "https://mcp-claims.internal/mcp"}; local: {transport: stdio, command, args, cwd}.
+environment: production
+release:
+  version: "1.0"
+  eval_run: evals/runs/20261214-170146/results.json      # golden run that passed the gate
+  heldout_check: evals/runs/20261214-170159/results.json
+region: eu-west-3
+allowed_regions: [eu-west-3, eu-central-1]               # from the security review (ARD §6: data stays in the EU)
+residency_evidence: "https://example.com/security-review/SEC-311 (fictional)"
+runtime:
+  owner: "IT claims platform team"
+  ops: {start: "systemctl start claims-agent", stop: "systemctl stop claims-agent", health: "curl -fsS https://agent.internal/health", logs: "journalctl -u claims-agent", deploy: "make deploy RELEASE=1.0"}
+servers:
+  claims:
+    transport: stdio
+    command: python3
+    args: [mock_server.py]
+    cwd: mcp-servers/claims
+    owner: "IT claims platform team"
+    health_tool: {name: get_claim_for_triage, args: {claim_id: "C-1042"}}
+    ops: {start: "systemctl start mcp-claims", stop: "systemctl stop mcp-claims", health: "MCP list_tools via conformance_check.py", logs: "journalctl -u mcp-claims"}
+  policy:
+    transport: stdio
+    command: python3
+    args: [mock_server.py]
+    cwd: mcp-servers/policy
+    owner: "Policy admin team"
+    ops: {start: "systemctl start mcp-policy", stop: "systemctl stop mcp-policy", health: "MCP list_tools via conformance_check.py", logs: "journalctl -u mcp-policy"}
+  documents:
+    transport: stdio
+    command: python3
+    args: [mock_server.py]
+    cwd: mcp-servers/documents
+    owner: "IT claims platform team"
+    ops: {start: "systemctl start mcp-documents", stop: "systemctl stop mcp-documents", health: "MCP list_tools via conformance_check.py", logs: "journalctl -u mcp-documents"}
+components:
+  output_guardrails: {owner: "FDE team until hand-over, then claims operations", ops: {start: "part of the agent runtime", stop: "part of the agent runtime", health: "guardrail events in traces", logs: "trace store, event type guardrail"}}
+  hitl_queue: {owner: "Claims operations", ops: {start: "claims system side panel (existing)", stop: "feature flag claims-agent-panel off", health: "pending reviews older than 24 h = 0", logs: "approvals table + audit_events"}}
+  observability: {owner: "IT ops", ops: {start: "OpenTelemetry collector", stop: "n/a", health: "traces received in the last 5 min", logs: "collector logs"}}
+alerts:
+  destination: "#claims-agent-alerts (fictional)"
+  on_call: "IT claims platform on-call"
+rollback:
+  previous_release: "none (first release): rollback = disable the agent panel, handlers triage manually as today"
+  procedure: "1. Turn feature flag claims-agent-panel off. 2. Stop the agent runtime. 3. Announce in #claims-ops. 4. Keep MCP servers up for diagnosis."
+  trigger: null                  # defined in step 12 (rollout plan)
+contacts:
+  - {role: "Business DRI", name: "M. Durand", channel: "#claims-ops"}
+  - {role: "Agent owner", name: "Claims operations lead", channel: "#claims-ops"}
+  - {role: "Platform on-call", name: "IT claims platform on-call", channel: "pager"}

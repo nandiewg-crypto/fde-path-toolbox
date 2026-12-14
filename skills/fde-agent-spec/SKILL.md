@@ -25,6 +25,7 @@ Follow [the spec guide](references/spec-guide.md):
 - **Agent steps**: instructions in the order SMEs work, naming the tool to call at each point; rules with their ARD source; only the tools the target state gives this step; an `output_schema` holding every field the graders in `eval-spec.yaml` check; an `escalate_when` condition; a `model_role` from the model selection.
 - **Global rules** from the ARD guardrails, `never` entitlements and critical errors, each with `covers` listing the critical errors it prevents.
 - **Deterministic rules go to code steps**, not prompts.
+- **Output guardrails** (`output_guardrails`): code masks of personal data (email, phone, IBAN) applied by the runner to declared fields of agent outputs before anyone sees them; they can cover a critical error (`covers`).
 - **Knowledge files**: long reference material (SOP extracts, policy wording) saved under `engagement/03-build/knowledge/` with their source.
 - **not_yet_production**: what the prototype deliberately skips (retries, production credentials, logging…).
 

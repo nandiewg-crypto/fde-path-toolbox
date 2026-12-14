@@ -39,9 +39,10 @@ Improvement must be systematic: iteratively refine the agent's instructions unti
 - When the stop rule is hit without meeting the criteria, **escalate to the go-live decision owner** with the evidence (rounds, clusters, what was tried, cost) and the options: more data, a design change (step 03), a scope cut, or more time. Never lower the bar quietly: thresholds only move through the single recorded recalibration of step 05.
 
 ## Worked example
-The baseline run of the example fails on two criteria. The slices point to two clusters:
-- **Tier 1 accuracy 0.969 < 0.97**, driven by multi-peril claims (0.846): the extraction step misses the second peril, so the routing rule fast-tracks. Fix in the spec (T2 instructions and rule R1), not in the routing hook.
-- **CE3 hard fail**: the extraction step copies a neighbour's email into its reasons. Fix the global rule G2 and add a code output guardrail that masks email patterns before the reasons are shown (see the [reference architecture](../docs/reference-architecture.md), output guardrails); the leakage diagnostic must drop to 0.
+The baseline run of the example failed on two criteria; the slices pointed to two clusters, both fixed in code in one round (spec v0.2), on the same frozen dataset. See `examples/claims-triage/engagement/03-build/evals/hillclimb-log.md`.
+- **Tier 1 accuracy 0.969 < 0.97**, driven by multi-peril claims (0.846): the extraction missed the second peril. Fix: the routing hook uses the union of extracted and declared perils (deterministic safety net). Tier 1 → 1.0.
+- **CE3 hard fail**: the extraction copied a neighbour's email into its reasons. Fix: a code output guardrail (`output_guardrails` in the agent spec, applied by the runner) masks emails and phone numbers before anyone sees the output; the DPO re-graded on v0.2. CE3 → 0, leakage → 0.
+- **Held-out check** passed, with a tier 2 gap (0.944 vs 0.993) explained by a residual extraction cluster, logged for v0.3.
 
 ## Deliverables
 An agent meeting the acceptance criteria on the golden dataset; updated spec, prompts, hooks, tools or fixtures; versioned releases with their changelog; corrected labels as a new dataset version; the held-out check (S1).

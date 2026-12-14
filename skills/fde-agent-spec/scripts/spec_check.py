@@ -60,6 +60,13 @@ def main():
         if not g.get("source"):
             fails.append(f"global rule {g.get('id')}: source missing")
         covered |= set(g.get("covers") or [])
+    for g in s.get("output_guardrails") or []:
+        for sid in g.get("steps") or []:
+            if sid not in sp_steps or sp_steps[sid].get("owner") != "agent":
+                fails.append(f"output guardrail {g.get('id')}: {sid} is not an agent step")
+        if not set(g.get("mask") or []) <= {"email", "phone", "iban"}:
+            fails.append(f"output guardrail {g.get('id')}: mask must be among email, phone, iban")
+        covered |= set(g.get("covers") or [])
     for sid, st in sp_steps.items():
         tgt = ts_steps.get(sid) or {}
         if tgt and st.get("owner") != tgt.get("owner"):

@@ -1,8 +1,8 @@
 {
-  "spec_version": "0.1",
-  "spec_sha": "1abc32883547",
+  "spec_version": "0.2",
+  "spec_sha": "52a13e476f37",
   "prompts": {
-    "T2": "be5a826683bb",
-    "T4": "cf59064011d0"
+    "T2": "5bceb33e41b9",
+    "T4": "99e6f2df8a0b"
   }
 }

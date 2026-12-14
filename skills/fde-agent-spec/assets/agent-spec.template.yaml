@@ -34,6 +34,8 @@ steps:                                   # same IDs and owners as target-state.y
   - id: T5
     owner: human_review
     reviewer: "Claims handler"
+output_guardrails:                       # code checks applied to agent outputs before anyone sees them (layer 4b)
+  - {id: OG1, steps: [], fields: [reasons], mask: [email, phone], covers: []}
 knowledge:                               # files loaded as reference (versioned)
   - {name: "SOP", path: "knowledge/sop.md", source: "Confluence SOP v3"}
 not_yet_production:                      # what the prototype deliberately does not do

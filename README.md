@@ -9,7 +9,7 @@ The path follows the **5 phases and 13 steps** of Anthropic's forward deployed e
 
 One source of truth, installable in **Claude** (Claude Code, Claude apps), **OpenAI** (Codex, ChatGPT) and **Google** (Gemini CLI).
 
-> **Status: v0.8.0.** Steps 01 to 08 are written; 01–07 have dedicated tools, built and tested. Steps 09–13 have draft guides; their tools are being designed step by step (see [Build method](#build-method)).
+> **Status: v0.9.0.** Steps 01 to 09 are written and tested (08 reuses earlier tools). Steps 10–13 have draft guides; their tools are being designed step by step (see [Build method](#build-method)).
 
 ---
 
@@ -25,7 +25,7 @@ One source of truth, installable in **Claude** (Claude Code, Claude apps), **Ope
 | **3 · Build, evaluate & prove in production** | [06 Build the agent prototype](path/06-build-prototype.md) | `fde-agent-spec` · `fde-prototype-runner` · `fde-sme-demo` | ✅ Built |
 | | [07 Create the evals](path/07-create-evals.md) | `fde-golden-dataset` · `fde-graders` · `fde-eval-harness` | ✅ Built |
 | | [08 Hillclimb on the evals](path/08-hillclimb.md) | Reuses steps 06–07 tools (no dedicated tool) | ✅ Written |
-| | [09 Set up the prod environment](path/09-prod-environment.md) | to be chosen | 📝 Draft |
+| | [09 Set up the prod environment](path/09-prod-environment.md) | `fde-deploy-conformance` · production readiness checklist · `fde-runbook` | ✅ Built |
 | | [10 Run in production shadow mode](path/10-shadow-mode.md) | to be chosen | 📝 Draft |
 | **4 · Go live** | [11 Finalize go-live sign-off](path/11-go-live-signoff.md) | to be chosen | 📝 Draft |
 | **5 · Sustain** | [12 Plan the rollout](path/12-plan-rollout.md) | to be chosen | 📝 Draft |
@@ -131,7 +131,17 @@ Both output Markdown, plus a Doc on Claude.
 | [`fde-graders`](skills/fde-graders/SKILL.md) | Skill + subagent | Claude Opus 5.5 | **Declarative graders**: gate graders from the eval spec, 4–6 **diagnostic** graders per layer of the metrics map, judge rubrics; validates them with **null baselines** and **judge calibration** |
 | [`fde-eval-harness`](skills/fde-eval-harness/SKILL.md) | Skill + subagent | Claude Sonnet 5.5 | **One command**: N trials per case through the prototype runner, grading, **gate** against locked thresholds, report **by layer and slice**, held-out protection, review sheet for SMEs |
 
-The worked example ships 260 fictional claims: the baseline run **fails** its gate on multi-peril claims and one data leak, which is what step 08 starts from.
+The worked example ships 260 fictional claims: the baseline run **fails** its gate on multi-peril claims and one data leak, which is what step 08 starts from. Spec v0.2 (a code output guardrail and a deterministic safety net on perils) passes the gate on the same frozen dataset and on the held-out check.
+
+## Step 09 at a glance
+
+**Goal:** production runs exactly the evaluated release with the signed tools, stays up, completes a real case, and ops can run it without the FDE.
+
+| Tool | Type | Model | What it does |
+|---|---|---|---|
+| [`fde-deploy-conformance`](skills/fde-deploy-conformance/SKILL.md) | Skill + subagent | Claude Sonnet 5.5 | Connects to the production MCP servers (stdio or HTTP) and runs the **gated smoke-test layers L1 build** (evaluated release, byte-identical spec and prompts), **L2 readiness** (probes over a stability window) and **L4 conformance** (exposed tools vs catalogue and signed entitlements, no `never` tool, region, secrets) |
+| [`09-production-readiness-checklist.md`](checklists/09-production-readiness-checklist.md) | Checklist | — | Identity, integrations, trigger, interface, guardrails, HITL, observability, **L3 behaviour test** (canonical case, injected fault, alert), access review, sign-offs |
+| [`fde-runbook`](skills/fde-runbook/SKILL.md) | Skill + subagent | Claude Sonnet 5.5 | **Operations runbook** generated from the sources: owners, alerts with signed thresholds, start/stop/deploy, rollback, diagnostics per server and symptom, change management |
 
 ---
 

@@ -25,7 +25,9 @@ async def apply_routing_rules(state, call_tool):
     if prior.get("prior_claims"):
         flags.append("prior_claim_at_address")
         applied.append("Fraud rule: prior claim at the same address in 12 months")
-    perils = doc.get("perils") or []
+    # v0.2: union with the perils declared in the claim record. Step 07 showed the extraction can miss a second
+    # peril on multi-peril claims (tier 1 accuracy 0.969 < 0.97); the declared perils are a deterministic safety net.
+    perils = sorted(set(doc.get("perils") or []) | set(claim.get("perils") or []))
     if "water" in perils and (doc.get("days_declared_after_event") or 0) > LATE_WATER_DAYS:
         flags.append("late_declaration")
         applied.append("Late water declaration > 30 days")
