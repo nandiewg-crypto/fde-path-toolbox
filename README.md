@@ -9,7 +9,7 @@ The path follows the **5 phases and 13 steps** of Anthropic's forward deployed e
 
 One source of truth, installable in **Claude** (Claude Code, Claude apps), **OpenAI** (Codex, ChatGPT) and **Google** (Gemini CLI).
 
-> **Status: v0.7.0.** Steps 01 to 07 are built and tested. Steps 08–13 have draft guides; their tools are being designed step by step (see [Build method](#build-method)).
+> **Status: v0.8.0.** Steps 01 to 08 are written; 01–07 have dedicated tools, built and tested. Steps 09–13 have draft guides; their tools are being designed step by step (see [Build method](#build-method)).
 
 ---
 
@@ -24,7 +24,7 @@ One source of truth, installable in **Claude** (Claude Code, Claude apps), **Ope
 | | [05 Design the acceptance criteria](path/05-design-acceptance-criteria.md) | `fde-acceptance-criteria` · `fde-eval-bridge` | ✅ Built |
 | **3 · Build, evaluate & prove in production** | [06 Build the agent prototype](path/06-build-prototype.md) | `fde-agent-spec` · `fde-prototype-runner` · `fde-sme-demo` | ✅ Built |
 | | [07 Create the evals](path/07-create-evals.md) | `fde-golden-dataset` · `fde-graders` · `fde-eval-harness` | ✅ Built |
-| | [08 Hillclimb on the evals](path/08-hillclimb.md) | to be chosen | 📝 Draft |
+| | [08 Hillclimb on the evals](path/08-hillclimb.md) | Reuses steps 06–07 tools (no dedicated tool) | ✅ Written |
 | | [09 Set up the prod environment](path/09-prod-environment.md) | to be chosen | 📝 Draft |
 | | [10 Run in production shadow mode](path/10-shadow-mode.md) | to be chosen | 📝 Draft |
 | **4 · Go live** | [11 Finalize go-live sign-off](path/11-go-live-signoff.md) | to be chosen | 📝 Draft |
