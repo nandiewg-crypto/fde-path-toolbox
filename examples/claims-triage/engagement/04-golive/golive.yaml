@@ -1,0 +1,15 @@
+# Fictional example: go-live decision of UC-01 (step 11). Filled after the decision meeting.
+decided_by: "COO (executive sponsor)"
+decision: go_with_conditions
+date: "2027-03-12"
+rationale: "All signed criteria met offline and in shadow; ops ready. Two case types wait for wave 2."
+governance_docs_updated: "Claims triage SOP v3 annex on the agent and the delegation-of-authority note updated on 2027-03-08 (fictional)"
+waivers: []
+conditions:
+  - "Phased rollout: multi-peril and theft claims excluded until wave 2 entry evidence (rollout.yaml)"
+  - "Review level R0 (every recommendation confirmed by a handler) until Risk and the DRI approve R1"
+signoffs:
+  - {role: Business sponsor, name: "COO", date: "2027-03-12"}
+  - {role: Business DRI, name: "M. Durand", date: "2027-03-12"}
+  - {role: Risk, name: "Head of Risk", date: "2027-03-12"}
+  - {role: Compliance, name: "DPO", date: "2027-03-12"}

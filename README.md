@@ -9,7 +9,7 @@ The path follows the **5 phases and 13 steps** of Anthropic's forward deployed e
 
 One source of truth, installable in **Claude** (Claude Code, Claude apps), **OpenAI** (Codex, ChatGPT) and **Google** (Gemini CLI).
 
-> **Status: v0.9.1.** Steps 01 to 09 are written and tested (08 reuses earlier tools). A scenario forge invents fictional client cases to practise and test the path. Steps 10–13 have draft guides; their tools are being designed step by step (see [Build method](#build-method)).
+> **Status: v1.0.0.** All 13 steps are written and their tools tested end to end on a fictional insurer (step 08 reuses the tools of 06–07). A scenario forge invents fictional client cases to practise and test the path.
 
 ---
 
@@ -26,10 +26,10 @@ One source of truth, installable in **Claude** (Claude Code, Claude apps), **Ope
 | | [07 Create the evals](path/07-create-evals.md) | `fde-golden-dataset` · `fde-graders` · `fde-eval-harness` | ✅ Built |
 | | [08 Hillclimb on the evals](path/08-hillclimb.md) | Reuses steps 06–07 tools (no dedicated tool) | ✅ Written |
 | | [09 Set up the prod environment](path/09-prod-environment.md) | `fde-deploy-conformance` · production readiness checklist · `fde-runbook` | ✅ Built |
-| | [10 Run in production shadow mode](path/10-shadow-mode.md) | to be chosen | 📝 Draft |
-| **4 · Go live** | [11 Finalize go-live sign-off](path/11-go-live-signoff.md) | to be chosen | 📝 Draft |
-| **5 · Sustain** | [12 Plan the rollout](path/12-plan-rollout.md) | to be chosen | 📝 Draft |
-| | [13 Maintain the agent](path/13-maintain-agent.md) | to be chosen | 📝 Draft |
+| | [10 Run in production shadow mode](path/10-shadow-mode.md) | `fde-shadow-report` | ✅ Built |
+| **4 · Go live** | [11 Finalize go-live sign-off](path/11-go-live-signoff.md) | `fde-golive-record` | ✅ Built |
+| **5 · Sustain** | [12 Plan the rollout](path/12-plan-rollout.md) | `fde-rollout-plan` | ✅ Built |
+| | [13 Maintain the agent](path/13-maintain-agent.md) | `fde-agent-monitor` · handoff checklist | ✅ Built |
 
 The path is not strictly linear: integration findings regularly send you back to discovery. Budget for that loop (see [`docs/fde-role.md`](docs/fde-role.md)).
 
@@ -143,6 +143,41 @@ The worked example ships 260 fictional claims: the baseline run **fails** its ga
 | [`fde-deploy-conformance`](skills/fde-deploy-conformance/SKILL.md) | Skill + subagent | Claude Sonnet 5.5 | Connects to the production MCP servers (stdio or HTTP) and runs the **gated smoke-test layers L1 build** (evaluated release, byte-identical spec and prompts), **L2 readiness** (probes over a stability window) and **L4 conformance** (exposed tools vs catalogue and signed entitlements, no `never` tool, region, secrets) |
 | [`09-production-readiness-checklist.md`](checklists/09-production-readiness-checklist.md) | Checklist | — | Identity, integrations, trigger, interface, guardrails, HITL, observability, **L3 behaviour test** (canonical case, injected fault, alert), access review, sign-offs |
 | [`fde-runbook`](skills/fde-runbook/SKILL.md) | Skill + subagent | Claude Sonnet 5.5 | **Operations runbook** generated from the sources: owners, alerts with signed thresholds, start/stop/deploy, rollback, diagnostics per server and symptom, change management |
+
+---
+
+## Step 10 at a glance
+
+**Goal:** live evidence, agent vs current process on the same cases and rubric, before anyone acts on the agent's output.
+
+| Tool | Type | Model | What it does |
+|---|---|---|---|
+| [`fde-shadow-report`](skills/fde-shadow-report/SKILL.md) | Skill + subagent | Claude Sonnet 5.5 | **Blind grading sheet** for SMEs; report of agreement and Cohen's kappa, accuracy of agent and current process vs **SME adjudication**, blind win/tie/loss, critical and integration errors, latency, cost, escalation and override rates **against the locked criteria**; **readiness by case type** for the rollout waves; agent errors exported as eval cases |
+
+## Step 11 at a glance
+
+**Goal:** a near-mechanical go/no-go: the bar set at step 05, its evidence, operations shown ready, one owner who decides.
+
+| Tool | Type | Model | What it does |
+|---|---|---|---|
+| [`fde-golive-record`](skills/fde-golive-record/SKILL.md) | Skill + subagent | Claude Sonnet 5.5 | Each signed criterion with its **offline, held-out and shadow evidence**; **operations readiness** (owner, rollback procedure and trigger, on-call, conformance, checklist, training, governance documents); computes **go / go with conditions / no-go**; validates the recorded decision (single owner, consistent with evidence, critical errors never waived, all approvers signed) |
+
+## Step 12 at a glance
+
+**Goal:** launch where the agent proved itself, reduce review only on evidence, make rollback a reflex.
+
+| Tool | Type | Model | What it does |
+|---|---|---|---|
+| [`fde-rollout-plan`](skills/fde-rollout-plan/SKILL.md) | Skill + subagent | Claude Opus 5.5 | **Waves from shadow readiness** (wave 1 = ready case types only), **review ladder** with evidence and risk/DRI approval, cutover with cases in flight, **rollback trigger** checked for actionability and **written into the deployment manifest** (runbook and monitor use the same), training and change management per role |
+
+## Step 13 at a glance
+
+**Goal:** keep the agent working and in step with the SOP, and let the client's team run and change it.
+
+| Tool | Type | Model | What it does |
+|---|---|---|---|
+| [`fde-agent-monitor`](skills/fde-agent-monitor/SKILL.md) | Skill + subagent | Claude Sonnet 5.5 | **Weekly health check** (🟢 OK / 🟠 WARN / 🔴 ROLLBACK): the on-call trigger, signed thresholds, sampled QA per tier, **input drift** (PSI), **agent/SOP out of step**, override reasons, trend; candidate eval cases; monthly review agenda, post-incident template |
+| [`13-handoff-checklist.md`](checklists/13-handoff-checklist.md) | Checklist | — | Ownership, operate, evaluate, change, knowledge; signed after the receiving team runs one release |
 
 ---
 

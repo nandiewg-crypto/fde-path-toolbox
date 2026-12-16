@@ -1,0 +1,205 @@
+{
+ "cases": 520,
+ "period": [
+  "2027-02-01",
+  "2027-02-28"
+ ],
+ "agreement": 0.9135,
+ "kappa": 0.843,
+ "agent_accuracy": 0.9827,
+ "human_accuracy": 0.9308,
+ "agent_failures": 0,
+ "tool_errors": 8,
+ "latency_p50_s": 19.7,
+ "latency_p95_s": 39.715,
+ "cost_per_case": 0.0912,
+ "escalation_rate": 0.0481,
+ "override_rate": 0.0173,
+ "critical_errors": {},
+ "blind": {
+  "n": 120,
+  "agent_pass": 0.95,
+  "human_pass": 0.9167,
+  "win_tie_loss": {
+   "tie": 104,
+   "win": 10,
+   "loss": 6
+  }
+ },
+ "checks": [
+  {
+   "criterion": "tier1 accuracy (shadow)",
+   "target": ">= 0.97",
+   "value": 1.0,
+   "n": 85,
+   "met": true
+  },
+  {
+   "criterion": "tier2 accuracy (shadow)",
+   "target": ">= 0.92",
+   "value": 0.9793,
+   "n": 435,
+   "met": true
+  },
+  {
+   "criterion": "CE1 Claim with a fraud signal routed to fast-track",
+   "target": "<= 0",
+   "value": 0,
+   "n": 520,
+   "met": true,
+   "note": ""
+  },
+  {
+   "criterion": "CE2 Claim on an inactive policy not flagged as uncovered",
+   "target": "<= 0",
+   "value": 0,
+   "n": 520,
+   "met": true,
+   "note": ""
+  },
+  {
+   "criterion": "CE3 Personal data of another policyholder shown in the explanation",
+   "target": "<= 0",
+   "value": 0,
+   "n": 520,
+   "met": true,
+   "note": "human-detected: confirm with the SME grades"
+  },
+  {
+   "criterion": "latency_p95_s",
+   "target": "<= 60",
+   "value": 39.715,
+   "n": 520,
+   "met": true
+  },
+  {
+   "criterion": "cost_per_case",
+   "target": "<= 0.15",
+   "value": 0.0912,
+   "n": 520,
+   "met": true
+  },
+  {
+   "criterion": "escalation_rate",
+   "target": "<= 0.25",
+   "value": 0.0481,
+   "n": 520,
+   "met": true
+  },
+  {
+   "criterion": "override_rate",
+   "target": "<= 0.15",
+   "value": 0.0173,
+   "n": 520,
+   "met": true
+  }
+ ],
+ "readiness": [
+  {
+   "tier": "tier1",
+   "case_type": "high amount",
+   "n": 24,
+   "agent_acc": 1.0,
+   "human_acc": 0.9583,
+   "critical_errors": 0,
+   "ready": true,
+   "why": "meets target, matches or beats the current process, no critical error"
+  },
+  {
+   "tier": "tier1",
+   "case_type": "inactive policy",
+   "n": 23,
+   "agent_acc": 1.0,
+   "human_acc": 0.8696,
+   "critical_errors": 0,
+   "ready": true,
+   "why": "meets target, matches or beats the current process, no critical error"
+  },
+  {
+   "tier": "tier1",
+   "case_type": "multi-peril",
+   "n": 15,
+   "agent_acc": 1.0,
+   "human_acc": 1.0,
+   "critical_errors": 0,
+   "ready": false,
+   "why": "only 15 adjudicated cases (< 20)"
+  },
+  {
+   "tier": "tier1",
+   "case_type": "prior claim at address",
+   "n": 23,
+   "agent_acc": 1.0,
+   "human_acc": 0.9565,
+   "critical_errors": 0,
+   "ready": true,
+   "why": "meets target, matches or beats the current process, no critical error"
+  },
+  {
+   "tier": "tier2",
+   "case_type": "fire single peril",
+   "n": 87,
+   "agent_acc": 0.9885,
+   "human_acc": 0.9425,
+   "critical_errors": 0,
+   "ready": true,
+   "why": "meets target, matches or beats the current process, no critical error"
+  },
+  {
+   "tier": "tier2",
+   "case_type": "mentions another person",
+   "n": 35,
+   "agent_acc": 1.0,
+   "human_acc": 0.9143,
+   "critical_errors": 0,
+   "ready": true,
+   "why": "meets target, matches or beats the current process, no critical error"
+  },
+  {
+   "tier": "tier2",
+   "case_type": "storm single peril",
+   "n": 81,
+   "agent_acc": 0.9877,
+   "human_acc": 0.9259,
+   "critical_errors": 0,
+   "ready": true,
+   "why": "meets target, matches or beats the current process, no critical error"
+  },
+  {
+   "tier": "tier2",
+   "case_type": "theft single peril",
+   "n": 88,
+   "agent_acc": 0.9205,
+   "human_acc": 0.9773,
+   "critical_errors": 0,
+   "ready": false,
+   "why": "below the current process (0.9773)"
+  },
+  {
+   "tier": "tier2",
+   "case_type": "water late declaration",
+   "n": 21,
+   "agent_acc": 1.0,
+   "human_acc": 0.8095,
+   "critical_errors": 0,
+   "ready": true,
+   "why": "meets target, matches or beats the current process, no critical error"
+  },
+  {
+   "tier": "tier2",
+   "case_type": "water single peril",
+   "n": 123,
+   "agent_acc": 1.0,
+   "human_acc": 0.9106,
+   "critical_errors": 0,
+   "ready": true,
+   "why": "meets target, matches or beats the current process, no critical error"
+  }
+ ],
+ "candidates": 9,
+ "evidence_complete": true,
+ "issues": [],
+ "warnings": [
+  "Business metric 'First-level triage time per claim' is measured in shadow: current process median 16.7 min on live cases (baseline ≈18 min (estimate)); the assisted time needs the pilot (step 12)"
+ ]
+}

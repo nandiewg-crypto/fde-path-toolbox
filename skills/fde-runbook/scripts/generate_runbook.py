@@ -100,7 +100,7 @@ def main():
           f"- **Deploy:** `{(dep.get('runtime') or {}).get('ops', {}).get('deploy', 'see platform repository')}`; only a release whose eval run passed the gate; "
           "then run `conformance_check.py` (L1, L2, L4) and the L3 behaviour check of the production readiness checklist.", "",
           "## 5. Rollback",
-          f"- **Trigger:** {rb.get('trigger') or '**to define in step 12 (rollout plan)**'}",
+          f"- **Trigger:** {(rb['trigger'].get('summary') if isinstance(rb.get('trigger'), dict) else rb.get('trigger')) or '**to define in step 12 (rollout plan)**'}",
           f"- **Previous release:** {rb.get('previous_release', '**missing**')}",
           f"- **Procedure:** {rb.get('procedure', '**missing**')}",
           "- **After rollback:** confirm users are back on the previous process, keep traces for the post-mortem, open an incident, add the failing cases to the next eval dataset version.", "",

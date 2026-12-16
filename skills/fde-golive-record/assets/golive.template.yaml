@@ -1,0 +1,10 @@
+# engagement/04-golive/golive.yaml · go-live decision (step 11)
+# Before the meeting: waivers, conditions, governance_docs_updated. After: decision, decided_by, date, rationale, signoffs.
+decided_by: null                 # must equal decision_owner in acceptance-criteria.yaml
+decision: null                   # go | go_with_conditions | no_go
+date: null
+rationale: null
+governance_docs_updated: null    # which documents now describe the new process, and when (regulated settings)
+waivers: []                      # [{criterion: "operational:latency_p95_s", justification: "…", approved_by: Risk}]; never critical_error:*
+conditions: []                   # ["Phased rollout per rollout.yaml", "Review level R0 until Risk and DRI approve R1"]
+signoffs: []                     # one per approver role of acceptance-criteria.yaml: {role, name, date}

@@ -1,0 +1,109 @@
+{
+ "status": "WARN",
+ "until": "2027-04-25",
+ "week": {
+  "cases": 230,
+  "critical_errors": 0,
+  "override_rate": 0.0783,
+  "escalation_rate": 0.0565,
+  "latency_p95_s": 43.4,
+  "cost_per_case": 0.0911,
+  "agent_failures": 1,
+  "qa_accuracy_tier1": 1.0,
+  "qa_n_tier1": 2,
+  "qa_accuracy_tier2": 1.0,
+  "qa_n_tier2": 11
+ },
+ "rollback": [],
+ "warnings": [
+  "Input mix drift: PSI 0.38 vs shadow baseline (significant): re-check accuracy on the growing case types",
+  "Agent and SOP out of step: 230 cases this week handled on SOP v3 while v4 is in force (since 2027-04-12); 18 of them overridden. Update the agent's instructions through the release process (evals first)"
+ ],
+ "notes": [
+  "Trigger qa_accuracy_tier1: 2 cases < min 30, not evaluated (value 1.0)",
+  "Trigger agent_failures (1 hour) needs timestamps per case; evaluated by the runtime alerting, not by this weekly report",
+  "Only 2 QA samples in tier1 this week: increase the sampling rate"
+ ],
+ "drift_psi": 0.38,
+ "trend": {
+  "2027-W11": {
+   "cases": 160,
+   "critical_errors": 0,
+   "override_rate": 0.0,
+   "escalation_rate": 0.0875,
+   "latency_p95_s": 41.7,
+   "cost_per_case": 0.0893,
+   "agent_failures": 0,
+   "qa_accuracy_tier1": 1.0,
+   "qa_n_tier1": 4,
+   "qa_accuracy_tier2": 1.0,
+   "qa_n_tier2": 14
+  },
+  "2027-W12": {
+   "cases": 160,
+   "critical_errors": 0,
+   "override_rate": 0.0187,
+   "escalation_rate": 0.0625,
+   "latency_p95_s": 43.6,
+   "cost_per_case": 0.0906,
+   "agent_failures": 1,
+   "qa_accuracy_tier1": 1.0,
+   "qa_n_tier1": 1,
+   "qa_accuracy_tier2": 1.0,
+   "qa_n_tier2": 8
+  },
+  "2027-W13": {
+   "cases": 230,
+   "critical_errors": 0,
+   "override_rate": 0.013,
+   "escalation_rate": 0.0783,
+   "latency_p95_s": 39.2,
+   "cost_per_case": 0.0891,
+   "agent_failures": 0,
+   "qa_accuracy_tier1": 1.0,
+   "qa_n_tier1": 1,
+   "qa_accuracy_tier2": 1.0,
+   "qa_n_tier2": 15
+  },
+  "2027-W14": {
+   "cases": 230,
+   "critical_errors": 0,
+   "override_rate": 0.0,
+   "escalation_rate": 0.0522,
+   "latency_p95_s": 39.8,
+   "cost_per_case": 0.0877,
+   "agent_failures": 0,
+   "qa_accuracy_tier1": 1.0,
+   "qa_n_tier1": 1,
+   "qa_accuracy_tier2": 0.96,
+   "qa_n_tier2": 25
+  },
+  "2027-W15": {
+   "cases": 230,
+   "critical_errors": 0,
+   "override_rate": 0.0957,
+   "escalation_rate": 0.0478,
+   "latency_p95_s": 42.9,
+   "cost_per_case": 0.0884,
+   "agent_failures": 1,
+   "qa_accuracy_tier1": 1.0,
+   "qa_n_tier1": 1,
+   "qa_accuracy_tier2": 1.0,
+   "qa_n_tier2": 16
+  },
+  "2027-W16": {
+   "cases": 230,
+   "critical_errors": 0,
+   "override_rate": 0.0783,
+   "escalation_rate": 0.0565,
+   "latency_p95_s": 43.4,
+   "cost_per_case": 0.0911,
+   "agent_failures": 1,
+   "qa_accuracy_tier1": 1.0,
+   "qa_n_tier1": 2,
+   "qa_accuracy_tier2": 1.0,
+   "qa_n_tier2": 11
+  }
+ },
+ "candidates": 47
+}

@@ -21,7 +21,10 @@ Every step guide has the same shape: **Why** · **Goals** · **What the FDE does
 | 07 | ✅ built: fde-golden-dataset, fde-graders, fde-eval-harness |
 | 08 | ✅ written, no dedicated tool (reuses 06–07 tools) |
 | 09 | ✅ built: fde-deploy-conformance, production readiness checklist, fde-runbook |
-| 10–13 | 📝 draft text, tools to be chosen |
+| 10 | ✅ built: fde-shadow-report |
+| 11 | ✅ built: fde-golive-record (+ step 09 checklist as evidence) |
+| 12 | ✅ built: fde-rollout-plan |
+| 13 | ✅ built: fde-agent-monitor, handoff checklist |
 | all | ✅ built: fde-scenario-forge (fictional practice scenarios with sealed answer key and scoring) |
 
 | Phase | Step | Exit gate | Tools |
@@ -35,10 +38,10 @@ Every step guide has the same shape: **Why** · **Goals** · **What the FDE does
 | | [07 Create the evals](07-create-evals.md) | Dataset frozen; graders validated (null baselines, calibration); baseline run recorded | `fde-golden-dataset`, `fde-graders`, `fde-eval-harness` |
 | | [08 Hillclimb on the evals](08-hillclimb.md) | Criteria met on golden, confirmed on held-out, or stop rule escalated | reuses `fde-eval-harness`, `fde-agent-spec` |
 | | [09 Set up the prod environment](09-prod-environment.md) | Smoke test L1–L4 passed; access review signed; runbook walked through | `fde-deploy-conformance`, checklist, `fde-runbook` |
-| | [10 Run in production shadow mode](10-shadow-mode.md) | Shadow evidence pack ready | _to be chosen_ |
-| 4. Go live | [11 Finalize go-live sign-off](11-go-live-signoff.md) | Recorded go/no-go by the named decision owner | _to be chosen_ |
-| 5. Sustain | [12 Plan the rollout](12-plan-rollout.md) | Rollout, cutover and rollback plans approved | _to be chosen_ |
-| | [13 Maintain the agent](13-maintain-agent.md) | Owner named, runbook and alerts live, handoff signed | _to be chosen_ |
+| | [10 Run in production shadow mode](10-shadow-mode.md) | Evidence complete: sample per tier, disagreements adjudicated, blind grades, every criterion measured live | `fde-shadow-report` |
+| 4. Go live | [11 Finalize go-live sign-off](11-go-live-signoff.md) | Go / go with conditions / no-go recorded by the single owner, consistent with the evidence, fully signed | `fde-golive-record` |
+| 5. Sustain | [12 Plan the rollout](12-plan-rollout.md) | Plan approved; wave 1 = ready case types; trigger in the manifest and drilled | `fde-rollout-plan` |
+| | [13 Maintain the agent](13-maintain-agent.md) | Owner named, weekly check live, regression suite on every change, handoff signed | `fde-agent-monitor`, handoff checklist |
 
 ## Timeline guidance
 

@@ -1,0 +1,42 @@
+# engagement/05-sustain/rollout.yaml · rollout plan (step 12)
+use_case: "<UC id and name>"
+mode: phased                      # full | phased | pilot
+waves:
+  - id: W1
+    start: "<date>"
+    case_types: ["<ready in shadow-report.json>"]
+  - id: W2
+    start: "<date>"
+    case_types: ["<not ready yet>"]
+    entry: {evidence: "<what must be true before this wave starts>"}
+excluded: []                      # [{case_type: "<…>", reason: "<…>"}]
+review_ladder:
+  - {level: R0, review: "<HITL level signed at step 05>", from: go-live}
+  - level: R1
+    review: "<smaller review>"
+    when: {weeks_min: 4, critical_errors: 0, metrics: {qa_accuracy_tier2: ">= <target>", override_rate: "<= <threshold>"}}
+    approved_by: [Risk, Business DRI]
+cutover:
+  date: "<date>"
+  in_flight: "<what happens to cases already in progress>"
+  comms: "<briefing, message, FAQ>"
+rollback_trigger:
+  conditions:
+    - {metric: critical_errors, op: ">=", value: 1, window: "any single confirmed case"}
+    - {metric: override_rate, op: ">", value: 0.15, window: "7 days rolling", min_cases: 100}
+  action: "<run the rollback procedure of deployment.yaml now, then inform …>"
+  who: "<on-call role>"
+  drill: {date: null, result: null}
+training:
+  - role: "<role>"
+    what_changes: "<…>"
+    what_stays: "<…>"
+    how_to_override: "<one click + reason; overrides are expected and reviewed>"
+    how_to_report: "<channel>"
+    date: "<date>"
+    trainer: "<role>"
+comms: []
+approvals:
+  - {role: Business DRI, name: null, date: null}
+  - {role: Risk, name: null, date: null}
+  - {role: Operations, name: null, date: null}

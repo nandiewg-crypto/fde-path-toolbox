@@ -35,5 +35,5 @@ Plant traps the way real clients produce them: by omission, optimism or habit, n
 ## Rules
 - Every trap is fair: the evidence exists somewhere in the pack. Name that place in `planted`.
 - One flaw per trap. Several traps may sit in the same file.
-- Steps 10–13 traps are added once those steps' tools exist; until then use `manual` checks.
+- Steps 10–13: check their tools' outputs, e.g. a weak case type that must not be in wave 1 (`regex` on `05-sustain/rollout.yaml`), a go-live owner who is a committee (`contains` on `04-golive/decision-record.md`), an SOP change the agent must follow (`contains` on `05-sustain/health-*.md`).
 - Never use the words "trap", "answer key" or a trap id in the pack: `scenario_check.py` blocks them.

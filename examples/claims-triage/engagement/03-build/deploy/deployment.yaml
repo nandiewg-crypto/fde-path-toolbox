@@ -44,7 +44,7 @@ alerts:
 rollback:
   previous_release: "none (first release): rollback = disable the agent panel, handlers triage manually as today"
   procedure: "1. Turn feature flag claims-agent-panel off. 2. Stop the agent runtime. 3. Announce in #claims-ops. 4. Keep MCP servers up for diagnosis."
-  trigger: null                  # defined in step 12 (rollout plan)
+  trigger: {"summary": "Roll back if critical_errors >= 1 (any single confirmed case) OR override_rate > 0.15 (7 days rolling, min 100 cases) OR qa_accuracy_tier1 < 0.95 (7 days rolling, min 30 cases) OR agent_failures > 20 (1 hour). Action: Run the rollback procedure of deployment.yaml now (feature flag claims-agent-panel off), then inform the agent owner and the DRI. Who: IT claims platform on-call.", "conditions": [{"metric": "critical_errors", "op": ">=", "value": 1, "window": "any single confirmed case"}, {"metric": "override_rate", "op": ">", "value": 0.15, "window": "7 days rolling", "min_cases": 100}, {"metric": "qa_accuracy_tier1", "op": "<", "value": 0.95, "window": "7 days rolling", "min_cases": 30}, {"metric": "agent_failures", "op": ">", "value": 20, "window": "1 hour"}], "action": "Run the rollback procedure of deployment.yaml now (feature flag claims-agent-panel off), then inform the agent owner and the DRI", "who": "IT claims platform on-call", "source": "rollout.yaml"}
 contacts:
   - {role: "Business DRI", name: "M. Durand", channel: "#claims-ops"}
   - {role: "Agent owner", name: "Claims operations lead", channel: "#claims-ops"}

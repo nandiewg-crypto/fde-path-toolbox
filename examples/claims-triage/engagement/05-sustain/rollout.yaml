@@ -1,0 +1,58 @@
+# Fictional example: rollout plan for UC-01 Claims intake triage (step 12)
+use_case: UC-01 Claims intake triage
+mode: phased
+waves:
+  - id: W1
+    start: "2027-03-15"
+    case_types: [water single peril, fire single peril, storm single peril, water late declaration, mentions another person,
+                 prior claim at address, inactive policy, high amount]
+  - id: W2
+    start: "2027-03-29"
+    case_types: [multi-peril, theft single peril]
+    entry:
+      evidence: "Fix released through the gate (v0.3) and 20+ adjudicated live cases per type in shadow at or above the current process"
+review_ladder:
+  - {level: R0, review: "Handler confirms every recommendation (side panel)", from: go-live}
+  - level: R1
+    review: "Tier 1 always reviewed; tier 2 sampled at 10% for QA"
+    when: {weeks_min: 4, critical_errors: 0, metrics: {qa_accuracy_tier2: ">= 0.92", override_rate: "<= 0.15"}}
+    approved_by: [Risk, Business DRI]
+  - level: R2
+    review: "Tier 1 always reviewed; tier 2 sampled at 5%"
+    when: {weeks_min: 12, critical_errors: 0, metrics: {qa_accuracy_tier2: ">= 0.95", qa_accuracy_tier1: ">= 0.97"}}
+    approved_by: [Risk, Business DRI]
+cutover:
+  date: "2027-03-15"
+  in_flight: "Claims already assigned before 08:00 on cutover day stay with their handler; only new claims get a recommendation"
+  comms: "Team briefing on 2027-03-12, message in #claims-ops on the day, FAQ page in the claims knowledge base"
+rollback_trigger:
+  conditions:
+    - {metric: critical_errors, op: ">=", value: 1, window: "any single confirmed case"}
+    - {metric: override_rate, op: ">", value: 0.15, window: "7 days rolling", min_cases: 100}
+    - {metric: qa_accuracy_tier1, op: "<", value: 0.95, window: "7 days rolling", min_cases: 30}
+    - {metric: agent_failures, op: ">", value: 20, window: "1 hour"}
+  action: "Run the rollback procedure of deployment.yaml now (feature flag claims-agent-panel off), then inform the agent owner and the DRI"
+  who: "IT claims platform on-call"
+  drill: {date: "2027-03-10", result: "Flag off in 3 min, handlers back on manual triage, no claim lost"}
+training:
+  - role: "Claims handler"
+    what_changes: "A routing recommendation with its reasons appears in the side panel for new claims"
+    what_stays: "You decide the routing; fraud review and adjuster work are unchanged"
+    how_to_override: "Pick another routing in one click and give a reason: overrides are expected and reviewed weekly to improve the agent"
+    how_to_report: "Report button in the panel, or #claims-agent-feedback"
+    date: "2027-03-11"
+    trainer: "Claims operations lead"
+  - role: "Escalation lead"
+    what_changes: "Weekly override review with the agent owner"
+    what_stays: "Escalation rules and fraud referrals"
+    how_to_override: "Same as handlers"
+    how_to_report: "Weekly review"
+    date: "2027-03-11"
+    trainer: "FDE"
+comms:
+  - "Sponsor note to the claims organisation: what the agent does and does not do (2027-03-08)"
+  - "Weekly 'what we learned from your overrides' message to handlers"
+approvals:
+  - {role: Business DRI, name: "M. Durand", date: "2027-03-09"}
+  - {role: Risk, name: "Head of Risk", date: "2027-03-09"}
+  - {role: Operations, name: "IT claims platform lead", date: "2027-03-10"}

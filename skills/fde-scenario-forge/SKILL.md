@@ -65,4 +65,4 @@ Per trap: ✅ caught, ❌ missed, ⏳ not reached (step not played yet), 👤 to
 - The model writes the story; scripts write the data, the checks and the score.
 - One flaw per trap, fair evidence, no wink in the text.
 - The answer key is sealed before hand-over and kept out of the player's (or agent's) reach.
-- Scenarios exercise the tools as they are: if a check needs a tool output that does not exist yet (steps 10–13), use a `manual` check.
+- Steps 10–13 are checked on their tools' outputs (`03-build/shadow/shadow-report.json`, `04-golive/decision-record.md`, `05-sustain/rollout.yaml`, `05-sustain/health-*.md`); use a `manual` check for anything else.

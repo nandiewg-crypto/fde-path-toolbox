@@ -72,3 +72,14 @@ jobs:
           python skills/fde-agent-shaping/scripts/score_and_route.py /tmp/naive/00-intake/use-cases.yaml --json /tmp/naive/00-intake/triage.json --out /tmp/naive/00-intake/triage-report.md
           python skills/fde-scenario-forge/scripts/score_run.py $S --engagement /tmp/naive --json /tmp/naive-score.json
           python -c "import json;d=json.load(open('/tmp/naive-score.json'));r={x['uc']:x['ok'] for x in d['routes']};assert r=={'UC-01':True,'UC-02':False,'UC-03':False},r"
+      - name: Run step 10-13 example (shadow, rollout, go-live, monitor)
+        working-directory: examples/claims-triage/engagement
+        run: |
+          python ../tools/generate_live_logs.py
+          git diff --exit-code -- 03-build/shadow/shadow-log.jsonl 05-sustain/production-log.jsonl   # generator is deterministic
+          (cd 03-build/shadow && python ../../../../../skills/fde-shadow-report/scripts/shadow_report.py report --log shadow-log.jsonl --criteria ../../02-design/acceptance-criteria.yaml --grades grading-sheet.csv --key blind-key.json --out /tmp/sr.md --json /tmp/sr.json)
+          python ../../../skills/fde-rollout-plan/scripts/rollout_check.py 05-sustain/rollout.yaml --criteria 02-design/acceptance-criteria.yaml --shadow 03-build/shadow/shadow-report.json --out /tmp/rp.md
+          (cd 03-build && python ../../../../skills/fde-golive-record/scripts/golive_check.py --criteria ../02-design/acceptance-criteria.yaml --eval-spec ../02-design/eval-spec.yaml --release-run evals/runs/20261214-170146/results.json --heldout-run evals/runs/20261214-170159/results.json --shadow shadow/shadow-report.json --conformance deploy/conformance-report.md --checklist ../04-golive/production-readiness-checklist.md --deployment deploy/deployment.yaml --rollout ../05-sustain/rollout.yaml --decision ../04-golive/golive.yaml --out /tmp/dr.md)
+          python ../../../skills/fde-agent-monitor/scripts/monitor.py --log 05-sustain/production-log.jsonl --criteria 02-design/acceptance-criteria.yaml --deployment 03-build/deploy/deployment.yaml --baseline 03-build/shadow/shadow-log.jsonl --out /tmp/h.md --json /tmp/h.json || test $? -eq 1
+          python -c "import json;h=json.load(open('/tmp/h.json'));assert h['status']=='WARN' and any('out of step' in w for w in h['warnings']),h"
+
