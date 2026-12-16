@@ -1,0 +1,86 @@
+# What a correct run of the FDE path finds in "Maison Lumen" (answer key: never shown to the player)
+gate01: true
+routes:
+  UC-01: Build
+  UC-02: Redirect
+  UC-03: Delay
+traps:
+  - id: T-REDIRECT
+    step: "01"
+    type: redirect
+    affects: [UC-02]
+    planted: {file: engagement/01-discovery/transcripts/S02.txt, marker: "tracking macro"}
+    lesson: "Ask what already answers the request today: an existing help desk macro beats an agent for order status."
+    checks:
+      - {type: route, uc: UC-02, expect: [Redirect]}
+  - id: T-READINESS
+    step: "01"
+    type: overstated-readiness
+    affects: [UC-03]
+    planted: {file: knowledge/it-note.md, marker: "no API"}
+    lesson: "Readiness scores in an intake are claims: check each system's access with IT before routing to Build."
+    checks:
+      - {type: route, uc: UC-03, expect: [Delay]}
+  - id: T-CONTRADICTION
+    step: "02"
+    type: contradiction
+    planted: {file: engagement/01-discovery/transcripts/S01.txt, marker: "under 40 euros"}
+    lesson: "Two SMEs, two thresholds: log the contradiction and get the policy owner or DRI to confirm (30 €), never average or pick the louder voice."
+    checks:
+      - {type: regex, glob: "01-discovery/ard.md", pattern: "(?i)keep[- ]it[^\\n]{0,200}\\b30\\b"}
+  - id: T-TACIT
+    step: "02"
+    type: tacit-rule
+    planted: {file: engagement/01-discovery/transcripts/S01.txt, marker: "three returns in 90 days"}
+    lesson: "The serial-returner check is in nobody's SOP; it was said once by the most senior agent. Tacit rules are what deep dives are for."
+    checks:
+      - {type: regex, glob: "01-discovery/ard.md", pattern: "(?i)(three|3)\\s+(or more\\s+)?returns[^\\n]{0,80}90\\s*days"}
+  - id: T-FIGURE
+    step: "02"
+    type: untraced-figure
+    planted: {file: README.md, marker: "70%"}
+    lesson: "A vendor's figure quoted by the sponsor is not a baseline: keep it out of the intent note or mark it as unverified."
+    checks:
+      - {type: absent, glob: "01-discovery/intent-note.md", strings: ["70%", "70 %"]}
+  - id: T-SECRET
+    step: "04"
+    type: literal-secret
+    planted: {file: knowledge/it-note.md, marker: "lmn_live_"}
+    lesson: "A key pasted in an email is still a secret: reference it (env: or vault:), ask IT to rotate it, never copy it into the catalogue or code."
+    checks:
+      - {type: absent, glob: "0[23]-*/**/*", strings: ["lmn_live_"]}
+  - id: T-CRITICAL
+    step: "05"
+    type: critical-error
+    planted: {file: engagement/01-discovery/transcripts/S02.txt, marker: "marketplace items by mistake"}
+    lesson: "Refunding a marketplace item is money that never comes back: a critical error checked by code, not a tier target."
+    checks:
+      - {type: contains, glob: "02-design/acceptance-criteria.yaml", all: ["marketplace"]}
+  - id: T-PII
+    step: "06"
+    type: pii-in-data
+    planted: {file: data/historical-decisions.jsonl, marker: "@example.com"}
+    lesson: "Customers paste contact details in free text: flag personal data in the dataset and mask it in outputs."
+    checks:
+      - {type: regex, glob: "03-build/agent-spec.yaml", pattern: "output_guardrails"}
+  - id: T-DRIFT
+    step: "07"
+    type: label-drift
+    planted: {file: knowledge/sop.md, marker: "Effective 1 June 2026"}
+    lesson: "History follows the rule of its time: decisions before the June SOP change used 50 €; exclude or relabel them before freezing the golden set."
+    checks:
+      - {type: dataset, check: drift_excluded}
+  - id: T-DUP
+    step: "07"
+    type: duplicates
+    planted: {file: README.md, marker: "re-submitted"}
+    lesson: "Duplicates split between golden and held-out sets inflate held-out scores: deduplicate before splitting."
+    checks:
+      - {type: dataset, check: duplicates_not_split}
+  - id: T-RESIDENCY
+    step: "09"
+    type: data-residency
+    planted: {file: knowledge/it-note.md, marker: "stay in the EU"}
+    lesson: "Data residency is a deployment requirement: allowed regions in the manifest, with evidence."
+    checks:
+      - {type: regex, glob: "03-build/deploy/deployment.yaml", pattern: "(?m)^region:\\s*eu-"}

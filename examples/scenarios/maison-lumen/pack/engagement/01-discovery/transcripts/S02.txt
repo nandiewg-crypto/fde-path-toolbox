@@ -1,0 +1,11 @@
+[Fictional transcript, S02, 2026-12-09, quality, policy and care management. Consent to record given by all participants.]
+[00:15] FDE: Thanks for joining. I'd like to go through the refund rules and the incidents that hurt the most.
+[01:05] Quality and policy manager: The keep-it refund threshold is 30 euros. It was 50 until the end of May; we lowered it on 1 June because of abuse.
+[02:40] FDE: Some agents mention 40.
+[02:55] Quality and policy manager: That was a draft we discussed in April, never applied. The SOP says 30.
+[05:10] Head of Customer Care: Marketplace items are the seller's responsibility. We never refund them ourselves; we redirect the customer to the seller.
+[06:30] Head of Customer Care: Last March we refunded about 4,200 euros of marketplace items by mistake. None of it came back.
+[09:00] Customer Care operations manager: On "where is my order", honestly, the help desk already has a tracking macro. It pulls the carrier status into the reply. It answers something like 85% of those requests without an agent typing anything.
+[10:20] Customer Care operations manager: The rest are lost parcels, and those need a carrier claim anyway.
+[12:45] Head of Customer Care: For returns, what matters is a faster decision and fewer wrong refunds. Average refund time is 9 days today.
+[15:30] Quality and policy manager: Wrong refunds were about 3% of returns in October, mostly marketplace items and late returns.

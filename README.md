@@ -9,7 +9,7 @@ The path follows the **5 phases and 13 steps** of Anthropic's forward deployed e
 
 One source of truth, installable in **Claude** (Claude Code, Claude apps), **OpenAI** (Codex, ChatGPT) and **Google** (Gemini CLI).
 
-> **Status: v0.9.0.** Steps 01 to 09 are written and tested (08 reuses earlier tools). Steps 10–13 have draft guides; their tools are being designed step by step (see [Build method](#build-method)).
+> **Status: v0.9.1.** Steps 01 to 09 are written and tested (08 reuses earlier tools). A scenario forge invents fictional client cases to practise and test the path. Steps 10–13 have draft guides; their tools are being designed step by step (see [Build method](#build-method)).
 
 ---
 
@@ -42,6 +42,7 @@ The path is not strictly linear: integration findings regularly send you back to
 | Choose what to measure | [`docs/eval-metrics-map.md`](docs/eval-metrics-map.md): metrics per layer and their graders; gate vs diagnostic evals |
 | Install the skills | [`docs/installation.md`](docs/installation.md) |
 | Wire connectors and knowledge | [`docs/harness.md`](docs/harness.md) |
+| Practise the path on a fictional client | [Practice scenarios](#practice-scenarios) and [`examples/scenarios/`](examples/scenarios/README.md) |
 
 ---
 
@@ -145,6 +146,18 @@ The worked example ships 260 fictional claims: the baseline run **fails** its ga
 
 ---
 
+## Practice scenarios
+
+**Goal:** test an FDE, or an agent, on the path before a real client does: invented cases with realistic flaws and a sealed answer key.
+
+| Tool | Type | Model | What it does |
+|---|---|---|---|
+| [`fde-scenario-forge`](skills/fde-scenario-forge/SKILL.md) | Skill + subagent | Claude Opus 5.5 | Invents a **fictional client** for a chosen sector, team, difficulty (easy, realistic, hostile) and size: day-1 brief, sponsor intake, SME transcripts, SOP, IT note, and **generated history data with mock fixtures**. Plants **flaws from a catalogue** (cheaper option, overstated readiness, SME contradiction, tacit rule, untraced figure, pasted key, critical error, label drift, personal data, duplicates, data residency), **seals the answer key**, then **scores the player's engagement files** trap by trap (caught, missed, not reached) |
+
+Worked example: [`examples/scenarios/maison-lumen`](examples/scenarios/README.md), a fictional retailer's returns desk (realistic, 11 flaws over 5 phases). A naive run that trusts the intake scores 0/6 on the steps played; a careful run scores 11/11.
+
+---
+
 ## Install
 
 ```bash
@@ -178,7 +191,7 @@ skills/<skill>/
   assets/             Templates the skill fills in
   scripts/            Deterministic helpers (Python 3.10+, PyYAML, python-pptx)
 agents/               Claude Code subagents pinning a skill to a model
-examples/             Fictional insurer running every script end to end
+examples/             Fictional insurer running every script end to end; practice scenarios (scenarios/)
 docs/                 FDE role, harness, installation, sources
 tools/                validate_skills.py, build_adapters.py
 .claude-plugin/       Claude Code plugin + marketplace manifests  (generated)

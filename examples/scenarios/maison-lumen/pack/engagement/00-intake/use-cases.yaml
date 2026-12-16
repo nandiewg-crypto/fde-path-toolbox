@@ -1,0 +1,66 @@
+# Fictional intake (Maison Lumen), filled in by the COO's chief of staff before discovery
+use_cases:
+  - id: UC-01
+    name: Return and refund decision assistant
+    owner: "Head of Customer Care"
+    business_dri: "C. Morel, Head of Customer Care"
+    description: "Read each return request, check the order, the item and the customer's history, decide refund, keep-it refund, carrier claim, seller redirect or rejection, and prepare the refund"
+    facts:
+      volume: "≈5,200 return requests/month (source: help desk dashboard, Oct-Nov)"
+      error_cost: "Wrong refund avg 85 € (source: finance controller, Nov)"
+      systems: ["Order management system", "Help desk", "Carrier portal"]
+      current_pain: "Refunds take 9 days on average; 22 agents spend most of their time on returns"
+      sources: ["Help desk dashboard", "Returns and refunds SOP v4"]
+    options:
+      existing_product: {fit: "no", motivation: "Help desk has no decision logic beyond tagging", evidence: "Help desk admin console"}
+      plain_code: {fit: partial, motivation: "Window and price rules are codable; condition, comments and abuse signals are not", evidence: "SOP v4"}
+      ml_model: {fit: "no", motivation: "Few labelled decisions, rules changed in June", evidence: ""}
+      solver: {fit: "no", motivation: "Not an optimization problem", evidence: ""}
+      single_call: {fit: "no", motivation: "Needs order, item and history lookups", evidence: ""}
+      ai_workflow: {fit: partial, motivation: "Fixed chain fits standard returns, not exceptions", evidence: ""}
+      agent: {fit: "yes", motivation: "Path varies by item, channel and history; decisions are checkable against past ones", evidence: "Decision history export"}
+    technical: {orchestration: 3, judgment: 2, steerability: 3, verifiable_output: 3, definability: 2}
+    commercial: {business_value: 3, volume: 3, error_tolerance: 2, compensating_controls: 2, durability: 3}
+    readiness: {systems: 2, process_knowledge: 2, data_access: 2, people: 3, security: 2, measurability: 3}
+    access_requests:
+      - {system: "OMS read API", status: filed, ticket: "ITSD-3307", date: "2026-12-07"}
+      - {system: "Help desk export", status: filed, ticket: "ITSD-3308", date: "2026-12-07"}
+    recommendation: {option: agent, rationale: "Agent for the decision, code for window and price checks, agent review on high amounts."}
+    decision: {status: pending, by: null, date: null}
+  - id: UC-02
+    name: 'Where-is-my-order assistant'
+    owner: "Customer Care operations manager"
+    business_dri: "Customer Care operations manager"
+    description: "Answer customers asking where their order is, using the order and carrier status"
+    facts:
+      volume: "≈9,000 requests/month, the largest contact reason (source: help desk dashboard)"
+      systems: ["Order management system", "Carrier portal", "Help desk"]
+      current_pain: "Agents copy carrier status into replies"
+      sources: ["Help desk dashboard"]
+    options:
+      existing_product: {fit: unknown, motivation: "", evidence: ""}
+      plain_code: {fit: unknown, motivation: "", evidence: ""}
+      ai_workflow: {fit: partial, motivation: "Could be a fixed lookup then reply", evidence: ""}
+      agent: {fit: "yes", motivation: "COO wants a conversational AI assistant for customers", evidence: "Kick-off"}
+    technical: {orchestration: 2, judgment: 2, steerability: 3, verifiable_output: 3, definability: 3}
+    commercial: {business_value: 3, volume: 3, error_tolerance: 3, compensating_controls: 2, durability: 2}
+    readiness: {systems: 3, process_knowledge: 3, data_access: 3, people: 2, security: 2, measurability: 3}
+    recommendation: {option: agent, rationale: "Customer-facing AI assistant."}
+  - id: UC-03
+    name: Supplier damage chargebacks
+    owner: "Purchasing quality manager"
+    business_dri: "Purchasing quality manager"
+    description: "Group defective-item returns by supplier and prepare chargeback files with evidence"
+    facts:
+      volume: "≈600 defective returns/month (source: quality report, Oct)"
+      error_cost: "Unclaimed supplier defects estimated 40 k€/quarter (source: purchasing, estimate)"
+      systems: ["Order management system", "Supplier portal"]
+      sources: ["Quality report Oct"]
+    options:
+      plain_code: {fit: partial, motivation: "Grouping is codable; reading defect evidence is not", evidence: ""}
+      ai_workflow: {fit: partial, motivation: "Fixed chain could draft files", evidence: ""}
+      agent: {fit: "yes", motivation: "Evidence differs per supplier contract and defect", evidence: "Purchasing interview"}
+    technical: {orchestration: 2, judgment: 3, steerability: 2, verifiable_output: 2, definability: 2}
+    commercial: {business_value: 3, volume: 2, error_tolerance: 2, compensating_controls: 2, durability: 3}
+    readiness: {systems: 2, process_knowledge: 2, data_access: 3, people: 2, security: 2, measurability: 2}
+    recommendation: {option: agent, rationale: "Agent prepares chargeback files for purchasing review."}

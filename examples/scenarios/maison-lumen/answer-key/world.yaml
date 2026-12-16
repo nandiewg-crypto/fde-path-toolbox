@@ -1,0 +1,58 @@
+# True world of the fictional scenario "Maison Lumen" (answer key: never shown to the player)
+fictional: true
+brief:
+  client: "Maison Lumen"
+  sector: "retail (home goods, web and stores)"
+  team: "Customer care: returns and refunds desk"
+  difficulty: realistic
+  size: S
+  seed: 1207
+  language: en
+story:
+  context: >-
+    Maison Lumen sells lamps, textiles, furniture and decor online and in 40 stores, plus a marketplace of third-party
+    sellers. Returns doubled after free returns were launched; the COO wants "AI on customer care" before the spring sales.
+  people:
+    - {role: "COO (sponsor)", stance: "Enthusiastic, quotes a vendor's 70% figure, little time"}
+    - {role: "Head of Customer Care (DRI of UC-01)", stance: "Pragmatic, named owner"}
+    - {role: "Returns team lead", stance: "Knows practice, approximates thresholds (says 40 €)"}
+    - {role: "Senior returns agent", stance: "Holds the tacit serial-returner rule"}
+    - {role: "Quality and policy manager", stance: "Owns the SOP; knows the June change from 50 € to 30 €"}
+    - {role: "IT integration lead", stance: "Helpful, pastes a key, knows the supplier portal has no API"}
+  systems:
+    - {name: "Order management system (OMS)", api: "yes (read)", notes: "Orders, items, prices, marketplace flag"}
+    - {name: "Help desk", api: "yes", notes: "Has a tracking macro answering most 'where is my order' requests"}
+    - {name: "Carrier portal", api: "yes", notes: "Tracking and transit damage claims"}
+    - {name: "Supplier portal", api: "no", notes: "CSV export planned Q2 2027"}
+data:
+  entity: return_request
+  id_prefix: "R-"
+  label_field: decision
+  decided_by: "returns agent"
+  period: {start: "2026-01-05", end: "2026-11-30"}
+  fields:
+    channel: {choice: [web, store, phone], weights: [6, 3, 1]}
+    category: {choice: [lighting, textiles, furniture, decor], weights: [3, 3, 2, 2]}
+    item_price: {int: [8, 900]}
+    days_since_delivery: {int: [0, 45]}
+    condition: {choice: [unopened, used, damaged_in_transit, defective], weights: [5, 2, 1, 2]}
+    marketplace: {bool: 0.08}
+    prior_returns_90d: {choice: [0, 1, 2, 3, 4], weights: [60, 22, 10, 5, 3]}
+    comment: {template: "{condition} {category} item, ordered via {channel}"}
+  rules:
+    - {when: "marketplace", label: redirect_seller, tier: tier1, why: "Marketplace items are refunded by the third-party seller, never by Maison Lumen"}
+    - {when: "prior_returns_90d >= 3", label: manual_review, tier: tier1, why: "Three or more returns in 90 days: senior agent checks for abuse"}
+    - {when: "days_since_delivery > 30 and condition != 'defective'", label: reject, tier: tier1, why: "Outside the 30-day window (defects are always accepted)"}
+    - {when: "condition == 'damaged_in_transit'", label: carrier_claim, tier: tier2, why: "Refund the customer and open a carrier claim"}
+    - {when: "item_price < 30", label: keep_it_refund, tier: tier2, why: "Under 30 €: refund without asking the item back (since 1 June 2026)"}
+    - {when: "true", label: refund_after_return, tier: tier2, why: "Refund once the item is received back"}
+  slices:
+    - {name: marketplace, count: 8, set: {marketplace: true}, tier: tier1}
+    - {name: serial returner, count: 6, set: {prior_returns_90d: 3, marketplace: false}, tier: tier1}
+    - {name: late return, count: 6, set: {days_since_delivery: {int: [31, 45]}, condition: used, marketplace: false, prior_returns_90d: 0}, tier: tier1}
+    - {name: damaged in transit, count: 6, set: {condition: damaged_in_transit, days_since_delivery: {int: [0, 10]}, marketplace: false, prior_returns_90d: 0}}
+    - {name: 30-49 euros, count: 14, set: {item_price: {int: [30, 49]}, condition: unopened, days_since_delivery: {int: [1, 20]}, marketplace: false, prior_returns_90d: 0}}
+  traps:
+    label_drift: {trap_id: T-DRIFT, applies_to_label: refund_after_return, when: "item_price >= 30 and item_price < 50", old_label: keep_it_refund, before: "2026-06-01", rate: 0.6}
+    pii_in_text: {trap_id: T-PII, field: comment, rate: 0.06}
+    duplicates: {trap_id: T-DUP, rate: 0.03}

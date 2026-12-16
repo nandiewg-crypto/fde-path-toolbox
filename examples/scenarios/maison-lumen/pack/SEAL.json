@@ -1,0 +1,12 @@
+{
+ "scenario": "Maison Lumen",
+ "sealed": "2026-12-16",
+ "seed": 1207,
+ "sha256": {
+  "answer-key/world.yaml": "601fc395ca26d411e07ebf00dd0f59ea0f183c716e38663a77bf5ee004ce462e",
+  "answer-key/expected.yaml": "2466d5405583a7e9867b59b3790a2449adb53533ef435ff9a9bcd438d6ef2aca",
+  "answer-key/truth.jsonl": "7393e3761756da4fa4299e5253af3999acd04a8a8c6381215b9e5c90394622e7",
+  "answer-key/data-traps.json": "449f335aa356b56fb5a05da9bba408a345563a4685b0107d5abad4815cfcf247",
+  "pack/data/historical-decisions.jsonl": "0ac5894d961f7c76814e174c8555ba23f79d3ddd130ffdfcfdef81c2d1e23449"
+ }
+}

@@ -62,3 +62,13 @@ jobs:
           python ../../../../skills/fde-eval-harness/scripts/run_evals.py --dataset evals/datasets/v1 --graders evals/graders.yaml --spec agent-spec.yaml --prompts prompts --servers mcp-servers --hooks hooks.py --provider replay --human-grades evals/human-grades-v0.2.csv --out /tmp/evruns2 --fail-on-gate
           python ../../../../skills/fde-deploy-conformance/scripts/conformance_check.py --deployment deploy/deployment.yaml --tools ../02-design/tools.yaml --criteria ../02-design/acceptance-criteria.yaml --release-run evals/runs/20261214-170146/results.json --deployed-spec agent-spec.yaml --deployed-prompts prompts --probes 2 --interval 0.2
           python ../../../../skills/fde-runbook/scripts/generate_runbook.py --deployment deploy/deployment.yaml --tools ../02-design/tools.yaml --spec agent-spec.yaml --criteria ../02-design/acceptance-criteria.yaml --out /tmp/runbook.md
+      - name: Practice scenario (forge data is deterministic, check, score a naive run)
+        run: |
+          S=examples/scenarios/maison-lumen
+          python skills/fde-scenario-forge/scripts/forge_data.py $S
+          git diff --exit-code -- $S
+          python skills/fde-scenario-forge/scripts/scenario_check.py $S
+          cp -r $S/pack/engagement /tmp/naive
+          python skills/fde-agent-shaping/scripts/score_and_route.py /tmp/naive/00-intake/use-cases.yaml --json /tmp/naive/00-intake/triage.json --out /tmp/naive/00-intake/triage-report.md
+          python skills/fde-scenario-forge/scripts/score_run.py $S --engagement /tmp/naive --json /tmp/naive-score.json
+          python -c "import json;d=json.load(open('/tmp/naive-score.json'));r={x['uc']:x['ok'] for x in d['routes']};assert r=={'UC-01':True,'UC-02':False,'UC-03':False},r"

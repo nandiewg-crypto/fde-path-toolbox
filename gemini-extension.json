@@ -1,6 +1,6 @@
 {
   "name": "fde-toolbox",
-  "version": "0.9.0",
+  "version": "0.9.1",
   "description": "Forward Deployed Engineer path and toolbox: step-by-step skills to take an enterprise AI agent from idea to production.",
   "contextFileName": "GEMINI.md"
 }

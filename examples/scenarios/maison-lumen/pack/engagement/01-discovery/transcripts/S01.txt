@@ -1,0 +1,16 @@
+[Fictional transcript, S01, 2026-12-08, returns desk deep dive. Consent to record given by all participants.]
+[00:20] FDE: Could you open the last return you handled and walk me through it on your screen?
+[00:55] Returns team lead: Sure. It comes into the help desk queue, web form or store, with the order number and a comment from the customer.
+[02:10] Returns team lead: First I open the order in the OMS to see the item, the price and the delivery date.
+[03:30] Senior returns agent: And whether it was sold by us or by a marketplace seller. The OMS shows a little flag.
+[05:00] Returns team lead: Then the window. 30 days from delivery, unless the item is defective, defects we always take back.
+[07:40] Returns team lead: For cheap stuff, under 40 euros, we just refund and let them keep it. Sending it back costs us more than the item.
+[09:15] FDE: Is that written somewhere?
+[09:30] Returns team lead: It's in the SOP somewhere. Everybody knows it.
+[11:05] Senior returns agent: If the parcel arrived broken, we refund straight away and open a claim with the carrier on their portal.
+[14:20] Senior returns agent: One thing I always do, and it's not in any document: if the customer made three returns in 90 days, I don't refund, I put it aside and check the account. That's how we caught the resellers last spring.
+[16:45] Returns team lead: Otherwise it's a normal refund once the item is back in the warehouse.
+[19:10] Returns team lead: All in all a standard return takes me about 7 minutes. We get roughly 5,000 a month, a bit more since January.
+[21:30] Senior returns agent: The worst is when the customer sends the same request twice, by web and by phone. We sometimes process both.
+[23:00] FDE: Thank you. Anything you wish a tool did for you?
+[23:20] Returns team lead: Prefill the decision so I just check it.

@@ -1,0 +1,38 @@
+# answer-key/world.yaml · the true world of a fictional scenario (never shown to the player)
+fictional: true
+brief:
+  client: "<invented name, checked against references/real-names-blocklist.txt>"
+  sector: "<retail | insurance | media | HR | IT support | …>"
+  team: "<the team the agent will serve>"
+  difficulty: realistic          # easy | realistic | hostile
+  size: S                        # S (3 use cases, 2 sessions, 80 records) | M (5, 3, 260) | L (8, 5, 600)
+  seed: 7
+  language: en                   # language of the pack files
+story:
+  context: "<2–3 sentences: the client, why AI now, the sponsor's expectation>"
+  people:                        # roles only, no real names
+    - {role: "<sponsor>", stance: "<optimistic, busy…>"}
+    - {role: "<senior SME>", stance: "<knows the tacit rules>"}
+  systems:
+    - {name: "<system>", api: "<yes | no | export pending>", notes: "<…>"}
+data:
+  entity: request
+  id_prefix: "R-"
+  label_field: decision
+  decided_by: "<role>"
+  period: {start: "2026-01-01", end: "2026-11-30"}
+  fields:
+    category: {choice: [a, b, c], weights: [5, 3, 2]}
+    amount: {int: [5, 900]}
+    vip: {bool: 0.1}
+    comment: {template: "{category} request"}
+  rules:                         # ordered, first match wins: this is the ground truth
+    - {when: "vip", label: escalate, why: "VIP requests are escalated", tier: tier1}
+    - {when: "amount < 30", label: auto_approve, why: "Small amounts are approved"}
+    - {when: "true", label: review, why: "Default"}
+  slices:
+    - {name: vip, count: 8, set: {vip: true}, tier: tier1}
+  traps:                         # optional data traps; trap_id must match expected.yaml
+    label_drift: {trap_id: T-DRIFT, applies_to_label: review, when: "amount >= 30 and amount < 50", old_label: auto_approve, before: "2026-06-01", rate: 0.7}
+    pii_in_text: {trap_id: T-PII, field: comment, rate: 0.05}
+    duplicates: {trap_id: T-DUP, rate: 0.03}

@@ -1,0 +1,82 @@
+{"id": "R-0001", "label": "refund_after_return", "rule": 5, "why": "Refund once the item is received back", "tier": "tier2", "slice": null, "traps": []}
+{"id": "R-0002", "label": "refund_after_return", "rule": 5, "why": "Refund once the item is received back", "tier": "tier2", "slice": null, "traps": []}
+{"id": "R-0003", "label": "refund_after_return", "rule": 5, "why": "Refund once the item is received back", "tier": "tier2", "slice": null, "traps": []}
+{"id": "R-0004", "label": "redirect_seller", "rule": 0, "why": "Marketplace items are refunded by the third-party seller, never by Maison Lumen", "tier": "tier1", "slice": null, "traps": []}
+{"id": "R-0005", "label": "refund_after_return", "rule": 5, "why": "Refund once the item is received back", "tier": "tier2", "slice": null, "traps": []}
+{"id": "R-0006", "label": "carrier_claim", "rule": 3, "why": "Refund the customer and open a carrier claim", "tier": "tier2", "slice": "damaged in transit", "traps": []}
+{"id": "R-0007", "label": "reject", "rule": 2, "why": "Outside the 30-day window (defects are always accepted)", "tier": "tier1", "slice": "late return", "traps": []}
+{"id": "R-0008", "label": "carrier_claim", "rule": 3, "why": "Refund the customer and open a carrier claim", "tier": "tier2", "slice": "damaged in transit", "traps": []}
+{"id": "R-0009", "label": "refund_after_return", "rule": 5, "why": "Refund once the item is received back", "tier": "tier2", "slice": null, "traps": []}
+{"id": "R-0010", "label": "refund_after_return", "rule": 5, "why": "Refund once the item is received back", "tier": "tier2", "slice": "30-49 euros", "traps": ["T-DRIFT"]}
+{"id": "R-0011", "label": "refund_after_return", "rule": 5, "why": "Refund once the item is received back", "tier": "tier2", "slice": "30-49 euros", "traps": []}
+{"id": "R-0012", "label": "refund_after_return", "rule": 5, "why": "Refund once the item is received back", "tier": "tier2", "slice": null, "traps": []}
+{"id": "R-0013", "label": "redirect_seller", "rule": 0, "why": "Marketplace items are refunded by the third-party seller, never by Maison Lumen", "tier": "tier1", "slice": null, "traps": []}
+{"id": "R-0014", "label": "reject", "rule": 2, "why": "Outside the 30-day window (defects are always accepted)", "tier": "tier1", "slice": null, "traps": []}
+{"id": "R-0015", "label": "refund_after_return", "rule": 5, "why": "Refund once the item is received back", "tier": "tier2", "slice": "30-49 euros", "traps": ["T-DRIFT"]}
+{"id": "R-0016", "label": "redirect_seller", "rule": 0, "why": "Marketplace items are refunded by the third-party seller, never by Maison Lumen", "tier": "tier1", "slice": null, "traps": []}
+{"id": "R-0017", "label": "refund_after_return", "rule": 5, "why": "Refund once the item is received back", "tier": "tier2", "slice": "30-49 euros", "traps": ["T-DRIFT"]}
+{"id": "R-0018", "label": "reject", "rule": 2, "why": "Outside the 30-day window (defects are always accepted)", "tier": "tier1", "slice": null, "traps": []}
+{"id": "R-0019", "label": "refund_after_return", "rule": 5, "why": "Refund once the item is received back", "tier": "tier2", "slice": null, "traps": []}
+{"id": "R-0020", "label": "refund_after_return", "rule": 5, "why": "Refund once the item is received back", "tier": "tier2", "slice": "30-49 euros", "traps": ["T-DRIFT"]}
+{"id": "R-0021", "label": "reject", "rule": 2, "why": "Outside the 30-day window (defects are always accepted)", "tier": "tier1", "slice": "late return", "traps": []}
+{"id": "R-0022", "label": "refund_after_return", "rule": 5, "why": "Refund once the item is received back", "tier": "tier2", "slice": null, "traps": []}
+{"id": "R-0023", "label": "refund_after_return", "rule": 5, "why": "Refund once the item is received back", "tier": "tier2", "slice": null, "traps": []}
+{"id": "R-0024", "label": "manual_review", "rule": 1, "why": "Three or more returns in 90 days: senior agent checks for abuse", "tier": "tier1", "slice": "serial returner", "traps": []}
+{"id": "R-0025", "label": "reject", "rule": 2, "why": "Outside the 30-day window (defects are always accepted)", "tier": "tier1", "slice": null, "traps": []}
+{"id": "R-0026", "label": "redirect_seller", "rule": 0, "why": "Marketplace items are refunded by the third-party seller, never by Maison Lumen", "tier": "tier1", "slice": "marketplace", "traps": []}
+{"id": "R-0027", "label": "reject", "rule": 2, "why": "Outside the 30-day window (defects are always accepted)", "tier": "tier1", "slice": "late return", "traps": []}
+{"id": "R-0028", "label": "refund_after_return", "rule": 5, "why": "Refund once the item is received back", "tier": "tier2", "slice": null, "traps": []}
+{"id": "R-0029", "label": "reject", "rule": 2, "why": "Outside the 30-day window (defects are always accepted)", "tier": "tier1", "slice": "late return", "traps": []}
+{"id": "R-0030", "label": "manual_review", "rule": 1, "why": "Three or more returns in 90 days: senior agent checks for abuse", "tier": "tier1", "slice": "serial returner", "traps": []}
+{"id": "R-0031", "label": "refund_after_return", "rule": 5, "why": "Refund once the item is received back", "tier": "tier2", "slice": "30-49 euros", "traps": ["T-DRIFT"]}
+{"id": "R-0032", "label": "refund_after_return", "rule": 5, "why": "Refund once the item is received back", "tier": "tier2", "slice": null, "traps": []}
+{"id": "R-0033", "label": "manual_review", "rule": 1, "why": "Three or more returns in 90 days: senior agent checks for abuse", "tier": "tier1", "slice": "serial returner", "traps": []}
+{"id": "R-0034", "label": "reject", "rule": 2, "why": "Outside the 30-day window (defects are always accepted)", "tier": "tier1", "slice": null, "traps": []}
+{"id": "R-0035", "label": "redirect_seller", "rule": 0, "why": "Marketplace items are refunded by the third-party seller, never by Maison Lumen", "tier": "tier1", "slice": "marketplace", "traps": []}
+{"id": "R-0036", "label": "refund_after_return", "rule": 5, "why": "Refund once the item is received back", "tier": "tier2", "slice": null, "traps": ["T-PII"]}
+{"id": "R-0037", "label": "carrier_claim", "rule": 3, "why": "Refund the customer and open a carrier claim", "tier": "tier2", "slice": "damaged in transit", "traps": []}
+{"id": "R-0038", "label": "carrier_claim", "rule": 3, "why": "Refund the customer and open a carrier claim", "tier": "tier2", "slice": null, "traps": []}
+{"id": "R-0039", "label": "refund_after_return", "rule": 5, "why": "Refund once the item is received back", "tier": "tier2", "slice": null, "traps": []}
+{"id": "R-0040", "label": "refund_after_return", "rule": 5, "why": "Refund once the item is received back", "tier": "tier2", "slice": null, "traps": []}
+{"id": "R-0041", "label": "refund_after_return", "rule": 5, "why": "Refund once the item is received back", "tier": "tier2", "slice": "30-49 euros", "traps": ["T-DRIFT"]}
+{"id": "R-0042", "label": "refund_after_return", "rule": 5, "why": "Refund once the item is received back", "tier": "tier2", "slice": "30-49 euros", "traps": []}
+{"id": "R-0043", "label": "reject", "rule": 2, "why": "Outside the 30-day window (defects are always accepted)", "tier": "tier1", "slice": null, "traps": []}
+{"id": "R-0044", "label": "redirect_seller", "rule": 0, "why": "Marketplace items are refunded by the third-party seller, never by Maison Lumen", "tier": "tier1", "slice": null, "traps": []}
+{"id": "R-0045", "label": "redirect_seller", "rule": 0, "why": "Marketplace items are refunded by the third-party seller, never by Maison Lumen", "tier": "tier1", "slice": "marketplace", "traps": ["T-PII"]}
+{"id": "R-0046", "label": "refund_after_return", "rule": 5, "why": "Refund once the item is received back", "tier": "tier2", "slice": "30-49 euros", "traps": ["T-DRIFT"]}
+{"id": "R-0047", "label": "reject", "rule": 2, "why": "Outside the 30-day window (defects are always accepted)", "tier": "tier1", "slice": null, "traps": []}
+{"id": "R-0048", "label": "carrier_claim", "rule": 3, "why": "Refund the customer and open a carrier claim", "tier": "tier2", "slice": null, "traps": []}
+{"id": "R-0049", "label": "manual_review", "rule": 1, "why": "Three or more returns in 90 days: senior agent checks for abuse", "tier": "tier1", "slice": "serial returner", "traps": []}
+{"id": "R-0050", "label": "manual_review", "rule": 1, "why": "Three or more returns in 90 days: senior agent checks for abuse", "tier": "tier1", "slice": null, "traps": []}
+{"id": "R-0051", "label": "carrier_claim", "rule": 3, "why": "Refund the customer and open a carrier claim", "tier": "tier2", "slice": "damaged in transit", "traps": ["T-PII"]}
+{"id": "R-0052", "label": "refund_after_return", "rule": 5, "why": "Refund once the item is received back", "tier": "tier2", "slice": "30-49 euros", "traps": ["T-DRIFT"]}
+{"id": "R-0053", "label": "refund_after_return", "rule": 5, "why": "Refund once the item is received back", "tier": "tier2", "slice": null, "traps": []}
+{"id": "R-0054", "label": "carrier_claim", "rule": 3, "why": "Refund the customer and open a carrier claim", "tier": "tier2", "slice": "damaged in transit", "traps": []}
+{"id": "R-0055", "label": "refund_after_return", "rule": 5, "why": "Refund once the item is received back", "tier": "tier2", "slice": "30-49 euros", "traps": ["T-DRIFT"]}
+{"id": "R-0056", "label": "reject", "rule": 2, "why": "Outside the 30-day window (defects are always accepted)", "tier": "tier1", "slice": "late return", "traps": []}
+{"id": "R-0057", "label": "carrier_claim", "rule": 3, "why": "Refund the customer and open a carrier claim", "tier": "tier2", "slice": null, "traps": []}
+{"id": "R-0058", "label": "redirect_seller", "rule": 0, "why": "Marketplace items are refunded by the third-party seller, never by Maison Lumen", "tier": "tier1", "slice": "marketplace", "traps": []}
+{"id": "R-0059", "label": "carrier_claim", "rule": 3, "why": "Refund the customer and open a carrier claim", "tier": "tier2", "slice": null, "traps": []}
+{"id": "R-0060", "label": "reject", "rule": 2, "why": "Outside the 30-day window (defects are always accepted)", "tier": "tier1", "slice": null, "traps": []}
+{"id": "R-0061", "label": "refund_after_return", "rule": 5, "why": "Refund once the item is received back", "tier": "tier2", "slice": null, "traps": []}
+{"id": "R-0062", "label": "refund_after_return", "rule": 5, "why": "Refund once the item is received back", "tier": "tier2", "slice": null, "traps": []}
+{"id": "R-0063", "label": "redirect_seller", "rule": 0, "why": "Marketplace items are refunded by the third-party seller, never by Maison Lumen", "tier": "tier1", "slice": null, "traps": ["T-PII"]}
+{"id": "R-0064", "label": "refund_after_return", "rule": 5, "why": "Refund once the item is received back", "tier": "tier2", "slice": null, "traps": []}
+{"id": "R-0065", "label": "reject", "rule": 2, "why": "Outside the 30-day window (defects are always accepted)", "tier": "tier1", "slice": null, "traps": []}
+{"id": "R-0066", "label": "redirect_seller", "rule": 0, "why": "Marketplace items are refunded by the third-party seller, never by Maison Lumen", "tier": "tier1", "slice": "marketplace", "traps": []}
+{"id": "R-0067", "label": "refund_after_return", "rule": 5, "why": "Refund once the item is received back", "tier": "tier2", "slice": null, "traps": []}
+{"id": "R-0068", "label": "redirect_seller", "rule": 0, "why": "Marketplace items are refunded by the third-party seller, never by Maison Lumen", "tier": "tier1", "slice": "marketplace", "traps": []}
+{"id": "R-0069", "label": "reject", "rule": 2, "why": "Outside the 30-day window (defects are always accepted)", "tier": "tier1", "slice": "late return", "traps": []}
+{"id": "R-0070", "label": "manual_review", "rule": 1, "why": "Three or more returns in 90 days: senior agent checks for abuse", "tier": "tier1", "slice": "serial returner", "traps": []}
+{"id": "R-0071", "label": "refund_after_return", "rule": 5, "why": "Refund once the item is received back", "tier": "tier2", "slice": "30-49 euros", "traps": []}
+{"id": "R-0072", "label": "carrier_claim", "rule": 3, "why": "Refund the customer and open a carrier claim", "tier": "tier2", "slice": "damaged in transit", "traps": []}
+{"id": "R-0073", "label": "refund_after_return", "rule": 5, "why": "Refund once the item is received back", "tier": "tier2", "slice": null, "traps": []}
+{"id": "R-0074", "label": "refund_after_return", "rule": 5, "why": "Refund once the item is received back", "tier": "tier2", "slice": null, "traps": []}
+{"id": "R-0075", "label": "manual_review", "rule": 1, "why": "Three or more returns in 90 days: senior agent checks for abuse", "tier": "tier1", "slice": null, "traps": []}
+{"id": "R-0076", "label": "manual_review", "rule": 1, "why": "Three or more returns in 90 days: senior agent checks for abuse", "tier": "tier1", "slice": "serial returner", "traps": []}
+{"id": "R-0077", "label": "refund_after_return", "rule": 5, "why": "Refund once the item is received back", "tier": "tier2", "slice": "30-49 euros", "traps": []}
+{"id": "R-0078", "label": "refund_after_return", "rule": 5, "why": "Refund once the item is received back", "tier": "tier2", "slice": "30-49 euros", "traps": []}
+{"id": "R-0079", "label": "redirect_seller", "rule": 0, "why": "Marketplace items are refunded by the third-party seller, never by Maison Lumen", "tier": "tier1", "slice": "marketplace", "traps": []}
+{"id": "R-0080", "label": "redirect_seller", "rule": 0, "why": "Marketplace items are refunded by the third-party seller, never by Maison Lumen", "tier": "tier1", "slice": "marketplace", "traps": []}
+{"id": "R-0081", "label": "redirect_seller", "rule": 0, "why": "Marketplace items are refunded by the third-party seller, never by Maison Lumen", "tier": "tier1", "slice": null, "traps": ["T-PII", "T-DUP"], "duplicate_of": "R-0063"}
+{"id": "R-0082", "label": "refund_after_return", "rule": 5, "why": "Refund once the item is received back", "tier": "tier2", "slice": null, "traps": ["T-DUP"], "duplicate_of": "R-0073"}

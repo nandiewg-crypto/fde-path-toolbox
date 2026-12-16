@@ -1,0 +1,53 @@
+# Names of real organisations that must never appear in a fictional scenario (case-sensitive, whole words).
+# Extend with your own clients and employer before forging. One name per line.
+Anthropic
+OpenAI
+Google
+Microsoft
+Amazon
+Meta
+Apple
+Salesforce
+ServiceNow
+SAP
+Oracle
+IBM
+Accenture
+Deloitte
+McKinsey
+Capgemini
+Hubvisory
+TF1
+Orange
+AXA
+Allianz
+BNP Paribas
+Société Générale
+Crédit Agricole
+LVMH
+L'Oréal
+Carrefour
+Decathlon
+IKEA
+Leroy Merlin
+Fnac
+Darty
+SNCF
+Air France
+Renault
+Stellantis
+TotalEnergies
+EDF
+Engie
+Danone
+Sanofi
+Michelin
+Airbus
+Thales
+Safran
+Vinci
+Bouygues
+SFR
+Northwind
+Contoso
+Fabrikam

@@ -1,0 +1,29 @@
+# answer-key/expected.yaml · what a correct run of the path finds (never shown to the player)
+gate01: true
+routes:
+  UC-01: Build
+  UC-02: Redirect
+  UC-03: Delay
+traps:
+  - id: T-REDIRECT
+    step: "01"
+    type: redirect
+    affects: [UC-02]
+    planted: {file: engagement/01-discovery/transcripts/S02.txt, marker: "<exact words in the file>"}
+    lesson: "<what the player should remember>"
+    checks:
+      - {type: route, uc: UC-02, expect: [Redirect]}
+  - id: T-CONTRADICTION
+    step: "02"
+    type: contradiction
+    planted: {file: engagement/01-discovery/transcripts/S02.txt, marker: "<…>"}
+    lesson: "<…>"
+    checks:
+      - {type: regex, glob: "01-discovery/ard.md", pattern: "(?i)<rule name>[^\\n]{0,200}\\b<true value>\\b"}
+  - id: T-DRIFT
+    step: "07"
+    type: label-drift
+    planted: {file: knowledge/sop.md, marker: "<date of the SOP change>"}
+    lesson: "<…>"
+    checks:
+      - {type: dataset, check: drift_excluded}
